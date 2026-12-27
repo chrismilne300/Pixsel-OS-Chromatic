@@ -1,0 +1,20 @@
+test_bad_entry (__main__.Tests.test_bad_entry) ... ok
+test_bad_geometries (__main__.Tests.test_bad_geometries) ... ok
+test_bad_short_name (__main__.Tests.test_bad_short_name) ... ok
+test_budget (__main__.Tests.test_budget) ... ok
+test_capacity (__main__.Tests.test_capacity) ... ok
+test_cross_cluster (__main__.Tests.test_cross_cluster) ... ok
+test_deleted_lfn_label (__main__.Tests.test_deleted_lfn_label) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_invalid_links (__main__.Tests.test_invalid_links) ... ok
+test_kind_required (__main__.Tests.test_kind_required) ... ok
+test_mbr (__main__.Tests.test_mbr) ... ok
+test_mirror_disagree (__main__.Tests.test_mirror_disagree) ... ok
+test_other_format (__main__.Tests.test_other_format) ... ok
+test_pair_disagree (__main__.Tests.test_pair_disagree) ... ok
+test_superfloppy (__main__.Tests.test_superfloppy) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.008s
+
+OK
