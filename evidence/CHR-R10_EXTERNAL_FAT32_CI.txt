@@ -1,0 +1,16 @@
+CHR-R10 independent FAT32 fixture — hosted job 161250677438, run 52147564031
+Source commit 5f2fde37c1f608d879cba72ecaf1ee9d236f3897
+Verbatim selected log lines:
+2026-12-27T17:48:39.6034986Z dosfstools	4.2-1.1build1
+2026-12-27T17:48:39.6035862Z mtools	4.0.43-1build1
+2026-12-27T17:48:39.6047662Z Python 3.12.3
+2026-12-27T17:48:39.6188203Z diagnostics/chr_r02_sector_model.py: OK
+2026-12-27T17:48:39.6202321Z diagnostics/chr_r06_fat32_model.py: OK
+2026-12-27T17:48:39.6216579Z diagnostics/chr_r09_file_digest.py: OK
+2026-12-27T17:48:39.6677739Z Ran 20 tests in 0.005s
+2026-12-27T17:48:39.6688009Z OK
+2026-12-27T17:48:39.7161858Z Ran 15 tests in 0.007s
+2026-12-27T17:48:39.7162591Z OK
+2026-12-27T17:48:39.7830234Z Ran 21 tests in 0.022s
+2026-12-27T17:48:39.7831421Z OK
+2026-12-27T17:48:39.9758166Z R10_EXTERNAL_FAT32_PASS {"after_sha256": "03ac5a8be6156304f50b5f8c8ab77d20e9628cb6014d7ab6b8b604b5f26f7411", "before_sha256": "03ac5a8be6156304f50b5f8c8ab77d20e9628cb6014d7ab6b8b604b5f26f7411", "geometry": {"clusters": 129022, "end": 131072, "fatsz": 1009, "reserved": 32, "root": 2, "spc": 1, "start": 0}, "image_bytes": 67108864, "independent_file_extraction_sha256": "a2b9f0ec7402afcbe19ecc5728f692137c91d79e22c13e324c2941e8e18e2e29", "physical_device_operations": 0, "prefix_sectors": 2178, "receipt": {"bytes_read": 1103, "clusters": 3, "data_sectors": 3, "digest": "a2b9f0ec7402afcbe19ecc5728f692137c91d79e22c13e324c2941e8e18e2e29", "read_pairs": 17}, "wrong_digest_rejected": true}
