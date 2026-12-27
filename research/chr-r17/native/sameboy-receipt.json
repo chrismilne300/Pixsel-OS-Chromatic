@@ -1,6 +1,6 @@
 {
   "rom": "R17_FIXTURE_ONLY.gb",
-  "rom_sha256": "dcad5a02e623e0c4364ffa25f4107785ba707afda467efcbfacdcd1396226c13",
+  "rom_sha256": "915f9d723a1fc48cb4c55e63269c9a7e7deb9fe0ce7953aa35ab1c4f1d763863",
   "rom_size": 32768,
   "header_check": "PASS",
   "mapper": 0,
@@ -9,6 +9,9 @@
   "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
   "models": {
     "dmg": {
+      "observed_high_wram_min": "0xdf11",
+      "observed_high_wram_max": "0xdfff",
+      "observed_high_wram_unique": 239,
       "frames": 966,
       "receipt": "52313746380000000002772a10160002a5",
       "assertions": 56,
@@ -26,6 +29,9 @@
       "bootstrap_sha256": "8e72c49b2960c6cdca1844378ee0b3bb403113e2e0c263947f9a0ca4ba5a7cd0"
     },
     "cgb": {
+      "observed_high_wram_min": "0xdf11",
+      "observed_high_wram_max": "0xdfff",
+      "observed_high_wram_unique": 239,
       "frames": 966,
       "receipt": "52313746380000000002772a10160002a5",
       "assertions": 56,
