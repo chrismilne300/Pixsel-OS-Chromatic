@@ -1,0 +1,1242 @@
+{
+  "rom": "Pixsel_OS_Chromatic_R15.gb",
+  "rom_sha256": "0d2b983efe6643e260c3fa916d2771ad1d17d71b27f22bda0607de8a9718d6ac",
+  "size": 32768,
+  "header": {
+    "mapper": 0,
+    "rom_size": 0,
+    "ram_size": 0,
+    "cgb_flag": 0,
+    "header_checksum": "pass",
+    "global_checksum": "pass"
+  },
+  "sameboy_upstream": "LIJI32/SameBoy",
+  "sameboy_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+  "sameboy_lib_sha256": "dca4b1d6e8dd7180317ef0e21e7bdc428ac68d916cdedad2827111aaedd84879",
+  "boot": "Original minimal bootstrap, no retail boot ROM; CGB grayscale initialized then DMG mode",
+  "bus_trace": "SameBoy CPU memory-write callback uses return True (does not suppress writes); includes bootstrap",
+  "boundary": "wrap",
+  "simultaneous_direction_test": "SameBoy GB_set_allow_illegal_inputs enabled; chords atomic using key mask with contact bounce disabled; ordinary inputs use bounce",
+  "models": {
+    "dmg": {
+      "mode": "DMG",
+      "frames": 734,
+      "events": [
+        {
+          "label": "cold boot",
+          "selection": 0,
+          "page": 0,
+          "frame": 24
+        },
+        {
+          "label": "non-menu button 0 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 31
+        },
+        {
+          "label": "non-menu button 1 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 38
+        },
+        {
+          "label": "non-menu button 5 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 45
+        },
+        {
+          "label": "non-menu button 6 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 52
+        },
+        {
+          "label": "non-menu button 7 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 59
+        },
+        {
+          "label": "held Down exactly one step",
+          "selection": 1,
+          "page": 0,
+          "frame": 89
+        },
+        {
+          "label": "release Down",
+          "selection": 1,
+          "page": 0,
+          "frame": 93
+        },
+        {
+          "label": "Up returns to first",
+          "selection": 0,
+          "page": 0,
+          "frame": 100
+        },
+        {
+          "label": "Up wraps to last",
+          "selection": 4,
+          "page": 0,
+          "frame": 107
+        },
+        {
+          "label": "Down wraps to first",
+          "selection": 0,
+          "page": 0,
+          "frame": 114
+        },
+        {
+          "label": "opposing directions cancel",
+          "selection": 0,
+          "page": 0,
+          "frame": 118
+        },
+        {
+          "label": "simultaneous A+Down opens current",
+          "selection": 0,
+          "page": 1,
+          "frame": 134
+        },
+        {
+          "label": "simultaneous B+Up goes back, no move",
+          "selection": 0,
+          "page": 0,
+          "frame": 150
+        },
+        {
+          "label": "Game Library highlighted",
+          "selection": 0,
+          "page": 0,
+          "frame": 154
+        },
+        {
+          "label": "Game Library held A opened",
+          "selection": 0,
+          "page": 1,
+          "frame": 174
+        },
+        {
+          "label": "Game Library release A",
+          "selection": 0,
+          "page": 1,
+          "frame": 178
+        },
+        {
+          "label": "Game Library detail inert button 0",
+          "selection": 0,
+          "page": 1,
+          "frame": 185
+        },
+        {
+          "label": "Game Library detail inert button 1",
+          "selection": 0,
+          "page": 1,
+          "frame": 192
+        },
+        {
+          "label": "Game Library detail inert button 2",
+          "selection": 0,
+          "page": 1,
+          "frame": 199
+        },
+        {
+          "label": "Game Library detail inert button 3",
+          "selection": 0,
+          "page": 1,
+          "frame": 206
+        },
+        {
+          "label": "Game Library detail inert button 4",
+          "selection": 0,
+          "page": 1,
+          "frame": 213
+        },
+        {
+          "label": "Game Library detail inert button 6",
+          "selection": 0,
+          "page": 1,
+          "frame": 220
+        },
+        {
+          "label": "Game Library detail inert button 7",
+          "selection": 0,
+          "page": 1,
+          "frame": 227
+        },
+        {
+          "label": "Game Library held B returns",
+          "selection": 0,
+          "page": 0,
+          "frame": 247
+        },
+        {
+          "label": "Game Library B release",
+          "selection": 0,
+          "page": 0,
+          "frame": 251
+        },
+        {
+          "label": "File Manager highlighted",
+          "selection": 1,
+          "page": 0,
+          "frame": 258
+        },
+        {
+          "label": "File Manager held A opened",
+          "selection": 1,
+          "page": 1,
+          "frame": 278
+        },
+        {
+          "label": "File Manager release A",
+          "selection": 1,
+          "page": 1,
+          "frame": 282
+        },
+        {
+          "label": "File Manager detail inert button 0",
+          "selection": 1,
+          "page": 1,
+          "frame": 289
+        },
+        {
+          "label": "File Manager detail inert button 1",
+          "selection": 1,
+          "page": 1,
+          "frame": 296
+        },
+        {
+          "label": "File Manager detail inert button 2",
+          "selection": 1,
+          "page": 1,
+          "frame": 303
+        },
+        {
+          "label": "File Manager detail inert button 3",
+          "selection": 1,
+          "page": 1,
+          "frame": 310
+        },
+        {
+          "label": "File Manager detail inert button 4",
+          "selection": 1,
+          "page": 1,
+          "frame": 317
+        },
+        {
+          "label": "File Manager detail inert button 6",
+          "selection": 1,
+          "page": 1,
+          "frame": 324
+        },
+        {
+          "label": "File Manager detail inert button 7",
+          "selection": 1,
+          "page": 1,
+          "frame": 331
+        },
+        {
+          "label": "File Manager held B returns",
+          "selection": 1,
+          "page": 0,
+          "frame": 351
+        },
+        {
+          "label": "File Manager B release",
+          "selection": 1,
+          "page": 0,
+          "frame": 355
+        },
+        {
+          "label": "Wireless Transfer highlighted",
+          "selection": 2,
+          "page": 0,
+          "frame": 362
+        },
+        {
+          "label": "Wireless Transfer held A opened",
+          "selection": 2,
+          "page": 1,
+          "frame": 382
+        },
+        {
+          "label": "Wireless Transfer release A",
+          "selection": 2,
+          "page": 1,
+          "frame": 386
+        },
+        {
+          "label": "Wireless Transfer detail inert button 0",
+          "selection": 2,
+          "page": 1,
+          "frame": 393
+        },
+        {
+          "label": "Wireless Transfer detail inert button 1",
+          "selection": 2,
+          "page": 1,
+          "frame": 400
+        },
+        {
+          "label": "Wireless Transfer detail inert button 2",
+          "selection": 2,
+          "page": 1,
+          "frame": 407
+        },
+        {
+          "label": "Wireless Transfer detail inert button 3",
+          "selection": 2,
+          "page": 1,
+          "frame": 414
+        },
+        {
+          "label": "Wireless Transfer detail inert button 4",
+          "selection": 2,
+          "page": 1,
+          "frame": 421
+        },
+        {
+          "label": "Wireless Transfer detail inert button 6",
+          "selection": 2,
+          "page": 1,
+          "frame": 428
+        },
+        {
+          "label": "Wireless Transfer detail inert button 7",
+          "selection": 2,
+          "page": 1,
+          "frame": 435
+        },
+        {
+          "label": "Wireless Transfer held B returns",
+          "selection": 2,
+          "page": 0,
+          "frame": 455
+        },
+        {
+          "label": "Wireless Transfer B release",
+          "selection": 2,
+          "page": 0,
+          "frame": 459
+        },
+        {
+          "label": "Photo Gallery highlighted",
+          "selection": 3,
+          "page": 0,
+          "frame": 466
+        },
+        {
+          "label": "Photo Gallery held A opened",
+          "selection": 3,
+          "page": 1,
+          "frame": 486
+        },
+        {
+          "label": "Photo Gallery release A",
+          "selection": 3,
+          "page": 1,
+          "frame": 490
+        },
+        {
+          "label": "Photo Gallery detail inert button 0",
+          "selection": 3,
+          "page": 1,
+          "frame": 497
+        },
+        {
+          "label": "Photo Gallery detail inert button 1",
+          "selection": 3,
+          "page": 1,
+          "frame": 504
+        },
+        {
+          "label": "Photo Gallery detail inert button 2",
+          "selection": 3,
+          "page": 1,
+          "frame": 511
+        },
+        {
+          "label": "Photo Gallery detail inert button 3",
+          "selection": 3,
+          "page": 1,
+          "frame": 518
+        },
+        {
+          "label": "Photo Gallery detail inert button 4",
+          "selection": 3,
+          "page": 1,
+          "frame": 525
+        },
+        {
+          "label": "Photo Gallery detail inert button 6",
+          "selection": 3,
+          "page": 1,
+          "frame": 532
+        },
+        {
+          "label": "Photo Gallery detail inert button 7",
+          "selection": 3,
+          "page": 1,
+          "frame": 539
+        },
+        {
+          "label": "Photo Gallery held B returns",
+          "selection": 3,
+          "page": 0,
+          "frame": 559
+        },
+        {
+          "label": "Photo Gallery B release",
+          "selection": 3,
+          "page": 0,
+          "frame": 563
+        },
+        {
+          "label": "System Settings highlighted",
+          "selection": 4,
+          "page": 0,
+          "frame": 570
+        },
+        {
+          "label": "System Settings held A opened",
+          "selection": 4,
+          "page": 1,
+          "frame": 590
+        },
+        {
+          "label": "System Settings release A",
+          "selection": 4,
+          "page": 1,
+          "frame": 594
+        },
+        {
+          "label": "System Settings detail inert button 0",
+          "selection": 4,
+          "page": 1,
+          "frame": 601
+        },
+        {
+          "label": "System Settings detail inert button 1",
+          "selection": 4,
+          "page": 1,
+          "frame": 608
+        },
+        {
+          "label": "System Settings detail inert button 2",
+          "selection": 4,
+          "page": 1,
+          "frame": 615
+        },
+        {
+          "label": "System Settings detail inert button 3",
+          "selection": 4,
+          "page": 1,
+          "frame": 622
+        },
+        {
+          "label": "System Settings detail inert button 4",
+          "selection": 4,
+          "page": 1,
+          "frame": 629
+        },
+        {
+          "label": "System Settings detail inert button 6",
+          "selection": 4,
+          "page": 1,
+          "frame": 636
+        },
+        {
+          "label": "System Settings detail inert button 7",
+          "selection": 4,
+          "page": 1,
+          "frame": 643
+        },
+        {
+          "label": "System Settings held B returns",
+          "selection": 4,
+          "page": 0,
+          "frame": 663
+        },
+        {
+          "label": "System Settings B release",
+          "selection": 4,
+          "page": 0,
+          "frame": 667
+        },
+        {
+          "label": "Down wraps first",
+          "selection": 0,
+          "page": 0,
+          "frame": 674
+        },
+        {
+          "label": "idle stabilized",
+          "selection": 0,
+          "page": 0,
+          "frame": 734
+        }
+      ],
+      "home_restored": true,
+      "all_five_distinct_pages": true,
+      "cart_write_count": 0,
+      "serial_write_count": 0,
+      "total_cpu_writes": 15135,
+      "unique_written_addresses": 4113,
+      "captures": {
+        "00-home": {
+          "native_rgb_sha256": "65a4ac6e3cc976aff3007ed602b75589e276d36be9b5ed51197650dfb59cd473",
+          "png_sha256": "65dd6f013c2555d77f96310511178435765f8d367b8e5122acaaa1fe32629fa9",
+          "colors": 4,
+          "frame": 24
+        },
+        "chord-restored": {
+          "native_rgb_sha256": "65a4ac6e3cc976aff3007ed602b75589e276d36be9b5ed51197650dfb59cd473",
+          "png_sha256": "65dd6f013c2555d77f96310511178435765f8d367b8e5122acaaa1fe32629fa9",
+          "colors": 4,
+          "frame": 154
+        },
+        "01-highlight-0": {
+          "native_rgb_sha256": "65a4ac6e3cc976aff3007ed602b75589e276d36be9b5ed51197650dfb59cd473",
+          "png_sha256": "65dd6f013c2555d77f96310511178435765f8d367b8e5122acaaa1fe32629fa9",
+          "colors": 4,
+          "frame": 154
+        },
+        "02-page-0": {
+          "native_rgb_sha256": "00eb7bebfa294154d69e39ded02206d82a5ce1bc9de29c771cadb67da0d5238f",
+          "png_sha256": "247f9c523c3ae63a40e6bf0cf6d7d0871761fe16c9cb85c12d29a07b23eafcec",
+          "colors": 4,
+          "frame": 178
+        },
+        "page-0-verified": {
+          "native_rgb_sha256": "00eb7bebfa294154d69e39ded02206d82a5ce1bc9de29c771cadb67da0d5238f",
+          "png_sha256": "247f9c523c3ae63a40e6bf0cf6d7d0871761fe16c9cb85c12d29a07b23eafcec",
+          "colors": 4,
+          "frame": 227
+        },
+        "back-0": {
+          "native_rgb_sha256": "65a4ac6e3cc976aff3007ed602b75589e276d36be9b5ed51197650dfb59cd473",
+          "png_sha256": "65dd6f013c2555d77f96310511178435765f8d367b8e5122acaaa1fe32629fa9",
+          "colors": 4,
+          "frame": 251
+        },
+        "03-highlight-1": {
+          "native_rgb_sha256": "00f97f1871689fd7c36c4f59615a49a8b0590c5f4815da114efc8bfd75976dc0",
+          "png_sha256": "e1720b2bd8abd48a5be0ec5f0cfa381b1bbd808f0babc9e8f6cd8b9422846710",
+          "colors": 4,
+          "frame": 258
+        },
+        "04-page-1": {
+          "native_rgb_sha256": "16f7eaa8101e41733c1ab7c0132bd14c1f53561a98ba703cc2d816c6d0f93d83",
+          "png_sha256": "f2b38532be04dad873af399d7149f6322180e47a85269561a3368675338b4e3f",
+          "colors": 4,
+          "frame": 282
+        },
+        "page-1-verified": {
+          "native_rgb_sha256": "16f7eaa8101e41733c1ab7c0132bd14c1f53561a98ba703cc2d816c6d0f93d83",
+          "png_sha256": "f2b38532be04dad873af399d7149f6322180e47a85269561a3368675338b4e3f",
+          "colors": 4,
+          "frame": 331
+        },
+        "back-1": {
+          "native_rgb_sha256": "00f97f1871689fd7c36c4f59615a49a8b0590c5f4815da114efc8bfd75976dc0",
+          "png_sha256": "e1720b2bd8abd48a5be0ec5f0cfa381b1bbd808f0babc9e8f6cd8b9422846710",
+          "colors": 4,
+          "frame": 355
+        },
+        "05-highlight-2": {
+          "native_rgb_sha256": "b26da38cf2ade475061338c70e126e321d2c496c658216ea1c736b9ff7446208",
+          "png_sha256": "c368f48e4462388bc8e592e4f7e4ee446372b0a14a2872353c3262735eb183fd",
+          "colors": 4,
+          "frame": 362
+        },
+        "06-page-2": {
+          "native_rgb_sha256": "ae663f0eab0f2e5292836b5c72fb98c6c45a9bf5f59dd93f55f1dbfd2ee50a1d",
+          "png_sha256": "86944732ff923ff8ed4911ff2ce49d654b4242fc7819534a1647ceaa7bff6f9d",
+          "colors": 4,
+          "frame": 386
+        },
+        "page-2-verified": {
+          "native_rgb_sha256": "ae663f0eab0f2e5292836b5c72fb98c6c45a9bf5f59dd93f55f1dbfd2ee50a1d",
+          "png_sha256": "86944732ff923ff8ed4911ff2ce49d654b4242fc7819534a1647ceaa7bff6f9d",
+          "colors": 4,
+          "frame": 435
+        },
+        "back-2": {
+          "native_rgb_sha256": "b26da38cf2ade475061338c70e126e321d2c496c658216ea1c736b9ff7446208",
+          "png_sha256": "c368f48e4462388bc8e592e4f7e4ee446372b0a14a2872353c3262735eb183fd",
+          "colors": 4,
+          "frame": 459
+        },
+        "07-highlight-3": {
+          "native_rgb_sha256": "fe3e45306998f15efc1d08276c735217ec1517ee775a2c657936061ba9d07148",
+          "png_sha256": "3a04df74dab6ff31fcb770a7da9ecb805d2ac4a2381feb3fa9afe0974350cc66",
+          "colors": 4,
+          "frame": 466
+        },
+        "08-page-3": {
+          "native_rgb_sha256": "ad2fdb34c5971aa2433eb8c4bf70e451006ff863bfe1f1e37915be521b2373db",
+          "png_sha256": "c5cfd105a68f0b6969479d6f1320faccff700ea88ec054a503d5f9da7faaf92d",
+          "colors": 4,
+          "frame": 490
+        },
+        "page-3-verified": {
+          "native_rgb_sha256": "ad2fdb34c5971aa2433eb8c4bf70e451006ff863bfe1f1e37915be521b2373db",
+          "png_sha256": "c5cfd105a68f0b6969479d6f1320faccff700ea88ec054a503d5f9da7faaf92d",
+          "colors": 4,
+          "frame": 539
+        },
+        "back-3": {
+          "native_rgb_sha256": "fe3e45306998f15efc1d08276c735217ec1517ee775a2c657936061ba9d07148",
+          "png_sha256": "3a04df74dab6ff31fcb770a7da9ecb805d2ac4a2381feb3fa9afe0974350cc66",
+          "colors": 4,
+          "frame": 563
+        },
+        "09-highlight-4": {
+          "native_rgb_sha256": "1d60263e1630466349c29e832dd3d0bb7c2ea98580ebdda872efc5d5d46e56fc",
+          "png_sha256": "97608a225d6a401ad57b5f587d1d84ca409fabcb8239bd95d90be1bb09458b40",
+          "colors": 4,
+          "frame": 570
+        },
+        "10-page-4": {
+          "native_rgb_sha256": "3c7ab78aabdddb5360008aa3968c5eec35d626ad175d816a48049f62bcfce6d1",
+          "png_sha256": "50a6a0f9b199fda576cd3d6dec161054e9160ed2d9467bffe45d0f1236adc18f",
+          "colors": 4,
+          "frame": 594
+        },
+        "page-4-verified": {
+          "native_rgb_sha256": "3c7ab78aabdddb5360008aa3968c5eec35d626ad175d816a48049f62bcfce6d1",
+          "png_sha256": "50a6a0f9b199fda576cd3d6dec161054e9160ed2d9467bffe45d0f1236adc18f",
+          "colors": 4,
+          "frame": 643
+        },
+        "back-4": {
+          "native_rgb_sha256": "1d60263e1630466349c29e832dd3d0bb7c2ea98580ebdda872efc5d5d46e56fc",
+          "png_sha256": "97608a225d6a401ad57b5f587d1d84ca409fabcb8239bd95d90be1bb09458b40",
+          "colors": 4,
+          "frame": 667
+        },
+        "restored": {
+          "native_rgb_sha256": "65a4ac6e3cc976aff3007ed602b75589e276d36be9b5ed51197650dfb59cd473",
+          "png_sha256": "65dd6f013c2555d77f96310511178435765f8d367b8e5122acaaa1fe32629fa9",
+          "colors": 4,
+          "frame": 674
+        }
+      },
+      "bus_trace_sha256": "683d7c25a08c61884feb2460474fee5e82e0fc207bd2f58d8866c76d1533da0b",
+      "bootstrap_sha256": "8e72c49b2960c6cdca1844378ee0b3bb403113e2e0c263947f9a0ca4ba5a7cd0"
+    },
+    "cgb": {
+      "mode": "DMG compatibility",
+      "frames": 734,
+      "events": [
+        {
+          "label": "cold boot",
+          "selection": 0,
+          "page": 0,
+          "frame": 24
+        },
+        {
+          "label": "non-menu button 0 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 31
+        },
+        {
+          "label": "non-menu button 1 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 38
+        },
+        {
+          "label": "non-menu button 5 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 45
+        },
+        {
+          "label": "non-menu button 6 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 52
+        },
+        {
+          "label": "non-menu button 7 on home",
+          "selection": 0,
+          "page": 0,
+          "frame": 59
+        },
+        {
+          "label": "held Down exactly one step",
+          "selection": 1,
+          "page": 0,
+          "frame": 89
+        },
+        {
+          "label": "release Down",
+          "selection": 1,
+          "page": 0,
+          "frame": 93
+        },
+        {
+          "label": "Up returns to first",
+          "selection": 0,
+          "page": 0,
+          "frame": 100
+        },
+        {
+          "label": "Up wraps to last",
+          "selection": 4,
+          "page": 0,
+          "frame": 107
+        },
+        {
+          "label": "Down wraps to first",
+          "selection": 0,
+          "page": 0,
+          "frame": 114
+        },
+        {
+          "label": "opposing directions cancel",
+          "selection": 0,
+          "page": 0,
+          "frame": 118
+        },
+        {
+          "label": "simultaneous A+Down opens current",
+          "selection": 0,
+          "page": 1,
+          "frame": 134
+        },
+        {
+          "label": "simultaneous B+Up goes back, no move",
+          "selection": 0,
+          "page": 0,
+          "frame": 150
+        },
+        {
+          "label": "Game Library highlighted",
+          "selection": 0,
+          "page": 0,
+          "frame": 154
+        },
+        {
+          "label": "Game Library held A opened",
+          "selection": 0,
+          "page": 1,
+          "frame": 174
+        },
+        {
+          "label": "Game Library release A",
+          "selection": 0,
+          "page": 1,
+          "frame": 178
+        },
+        {
+          "label": "Game Library detail inert button 0",
+          "selection": 0,
+          "page": 1,
+          "frame": 185
+        },
+        {
+          "label": "Game Library detail inert button 1",
+          "selection": 0,
+          "page": 1,
+          "frame": 192
+        },
+        {
+          "label": "Game Library detail inert button 2",
+          "selection": 0,
+          "page": 1,
+          "frame": 199
+        },
+        {
+          "label": "Game Library detail inert button 3",
+          "selection": 0,
+          "page": 1,
+          "frame": 206
+        },
+        {
+          "label": "Game Library detail inert button 4",
+          "selection": 0,
+          "page": 1,
+          "frame": 213
+        },
+        {
+          "label": "Game Library detail inert button 6",
+          "selection": 0,
+          "page": 1,
+          "frame": 220
+        },
+        {
+          "label": "Game Library detail inert button 7",
+          "selection": 0,
+          "page": 1,
+          "frame": 227
+        },
+        {
+          "label": "Game Library held B returns",
+          "selection": 0,
+          "page": 0,
+          "frame": 247
+        },
+        {
+          "label": "Game Library B release",
+          "selection": 0,
+          "page": 0,
+          "frame": 251
+        },
+        {
+          "label": "File Manager highlighted",
+          "selection": 1,
+          "page": 0,
+          "frame": 258
+        },
+        {
+          "label": "File Manager held A opened",
+          "selection": 1,
+          "page": 1,
+          "frame": 278
+        },
+        {
+          "label": "File Manager release A",
+          "selection": 1,
+          "page": 1,
+          "frame": 282
+        },
+        {
+          "label": "File Manager detail inert button 0",
+          "selection": 1,
+          "page": 1,
+          "frame": 289
+        },
+        {
+          "label": "File Manager detail inert button 1",
+          "selection": 1,
+          "page": 1,
+          "frame": 296
+        },
+        {
+          "label": "File Manager detail inert button 2",
+          "selection": 1,
+          "page": 1,
+          "frame": 303
+        },
+        {
+          "label": "File Manager detail inert button 3",
+          "selection": 1,
+          "page": 1,
+          "frame": 310
+        },
+        {
+          "label": "File Manager detail inert button 4",
+          "selection": 1,
+          "page": 1,
+          "frame": 317
+        },
+        {
+          "label": "File Manager detail inert button 6",
+          "selection": 1,
+          "page": 1,
+          "frame": 324
+        },
+        {
+          "label": "File Manager detail inert button 7",
+          "selection": 1,
+          "page": 1,
+          "frame": 331
+        },
+        {
+          "label": "File Manager held B returns",
+          "selection": 1,
+          "page": 0,
+          "frame": 351
+        },
+        {
+          "label": "File Manager B release",
+          "selection": 1,
+          "page": 0,
+          "frame": 355
+        },
+        {
+          "label": "Wireless Transfer highlighted",
+          "selection": 2,
+          "page": 0,
+          "frame": 362
+        },
+        {
+          "label": "Wireless Transfer held A opened",
+          "selection": 2,
+          "page": 1,
+          "frame": 382
+        },
+        {
+          "label": "Wireless Transfer release A",
+          "selection": 2,
+          "page": 1,
+          "frame": 386
+        },
+        {
+          "label": "Wireless Transfer detail inert button 0",
+          "selection": 2,
+          "page": 1,
+          "frame": 393
+        },
+        {
+          "label": "Wireless Transfer detail inert button 1",
+          "selection": 2,
+          "page": 1,
+          "frame": 400
+        },
+        {
+          "label": "Wireless Transfer detail inert button 2",
+          "selection": 2,
+          "page": 1,
+          "frame": 407
+        },
+        {
+          "label": "Wireless Transfer detail inert button 3",
+          "selection": 2,
+          "page": 1,
+          "frame": 414
+        },
+        {
+          "label": "Wireless Transfer detail inert button 4",
+          "selection": 2,
+          "page": 1,
+          "frame": 421
+        },
+        {
+          "label": "Wireless Transfer detail inert button 6",
+          "selection": 2,
+          "page": 1,
+          "frame": 428
+        },
+        {
+          "label": "Wireless Transfer detail inert button 7",
+          "selection": 2,
+          "page": 1,
+          "frame": 435
+        },
+        {
+          "label": "Wireless Transfer held B returns",
+          "selection": 2,
+          "page": 0,
+          "frame": 455
+        },
+        {
+          "label": "Wireless Transfer B release",
+          "selection": 2,
+          "page": 0,
+          "frame": 459
+        },
+        {
+          "label": "Photo Gallery highlighted",
+          "selection": 3,
+          "page": 0,
+          "frame": 466
+        },
+        {
+          "label": "Photo Gallery held A opened",
+          "selection": 3,
+          "page": 1,
+          "frame": 486
+        },
+        {
+          "label": "Photo Gallery release A",
+          "selection": 3,
+          "page": 1,
+          "frame": 490
+        },
+        {
+          "label": "Photo Gallery detail inert button 0",
+          "selection": 3,
+          "page": 1,
+          "frame": 497
+        },
+        {
+          "label": "Photo Gallery detail inert button 1",
+          "selection": 3,
+          "page": 1,
+          "frame": 504
+        },
+        {
+          "label": "Photo Gallery detail inert button 2",
+          "selection": 3,
+          "page": 1,
+          "frame": 511
+        },
+        {
+          "label": "Photo Gallery detail inert button 3",
+          "selection": 3,
+          "page": 1,
+          "frame": 518
+        },
+        {
+          "label": "Photo Gallery detail inert button 4",
+          "selection": 3,
+          "page": 1,
+          "frame": 525
+        },
+        {
+          "label": "Photo Gallery detail inert button 6",
+          "selection": 3,
+          "page": 1,
+          "frame": 532
+        },
+        {
+          "label": "Photo Gallery detail inert button 7",
+          "selection": 3,
+          "page": 1,
+          "frame": 539
+        },
+        {
+          "label": "Photo Gallery held B returns",
+          "selection": 3,
+          "page": 0,
+          "frame": 559
+        },
+        {
+          "label": "Photo Gallery B release",
+          "selection": 3,
+          "page": 0,
+          "frame": 563
+        },
+        {
+          "label": "System Settings highlighted",
+          "selection": 4,
+          "page": 0,
+          "frame": 570
+        },
+        {
+          "label": "System Settings held A opened",
+          "selection": 4,
+          "page": 1,
+          "frame": 590
+        },
+        {
+          "label": "System Settings release A",
+          "selection": 4,
+          "page": 1,
+          "frame": 594
+        },
+        {
+          "label": "System Settings detail inert button 0",
+          "selection": 4,
+          "page": 1,
+          "frame": 601
+        },
+        {
+          "label": "System Settings detail inert button 1",
+          "selection": 4,
+          "page": 1,
+          "frame": 608
+        },
+        {
+          "label": "System Settings detail inert button 2",
+          "selection": 4,
+          "page": 1,
+          "frame": 615
+        },
+        {
+          "label": "System Settings detail inert button 3",
+          "selection": 4,
+          "page": 1,
+          "frame": 622
+        },
+        {
+          "label": "System Settings detail inert button 4",
+          "selection": 4,
+          "page": 1,
+          "frame": 629
+        },
+        {
+          "label": "System Settings detail inert button 6",
+          "selection": 4,
+          "page": 1,
+          "frame": 636
+        },
+        {
+          "label": "System Settings detail inert button 7",
+          "selection": 4,
+          "page": 1,
+          "frame": 643
+        },
+        {
+          "label": "System Settings held B returns",
+          "selection": 4,
+          "page": 0,
+          "frame": 663
+        },
+        {
+          "label": "System Settings B release",
+          "selection": 4,
+          "page": 0,
+          "frame": 667
+        },
+        {
+          "label": "Down wraps first",
+          "selection": 0,
+          "page": 0,
+          "frame": 674
+        },
+        {
+          "label": "idle stabilized",
+          "selection": 0,
+          "page": 0,
+          "frame": 734
+        }
+      ],
+      "home_restored": true,
+      "all_five_distinct_pages": true,
+      "cart_write_count": 0,
+      "serial_write_count": 0,
+      "total_cpu_writes": 15126,
+      "unique_written_addresses": 4117,
+      "captures": {
+        "00-home": {
+          "native_rgb_sha256": "07b87a76c9b3c375038e8a1382aa4e1d6dc9ca96a0976d31f1330bd4c6b511e6",
+          "png_sha256": "29081d3a08af28b91ef0d3424755af3cb18f06ded7d66f8d1b19f5d2e8bfc3dd",
+          "colors": 4,
+          "frame": 24
+        },
+        "chord-restored": {
+          "native_rgb_sha256": "07b87a76c9b3c375038e8a1382aa4e1d6dc9ca96a0976d31f1330bd4c6b511e6",
+          "png_sha256": "29081d3a08af28b91ef0d3424755af3cb18f06ded7d66f8d1b19f5d2e8bfc3dd",
+          "colors": 4,
+          "frame": 154
+        },
+        "01-highlight-0": {
+          "native_rgb_sha256": "07b87a76c9b3c375038e8a1382aa4e1d6dc9ca96a0976d31f1330bd4c6b511e6",
+          "png_sha256": "29081d3a08af28b91ef0d3424755af3cb18f06ded7d66f8d1b19f5d2e8bfc3dd",
+          "colors": 4,
+          "frame": 154
+        },
+        "02-page-0": {
+          "native_rgb_sha256": "07d73a0d1dad1f533a06785691e0c73f5c0be2e92f8fd9f504009ce7c0601336",
+          "png_sha256": "7a86c3741d98a194c4411a2f9bf536efda4480a7c7b6b7ebae52dd24798e3aaa",
+          "colors": 4,
+          "frame": 178
+        },
+        "page-0-verified": {
+          "native_rgb_sha256": "07d73a0d1dad1f533a06785691e0c73f5c0be2e92f8fd9f504009ce7c0601336",
+          "png_sha256": "7a86c3741d98a194c4411a2f9bf536efda4480a7c7b6b7ebae52dd24798e3aaa",
+          "colors": 4,
+          "frame": 227
+        },
+        "back-0": {
+          "native_rgb_sha256": "07b87a76c9b3c375038e8a1382aa4e1d6dc9ca96a0976d31f1330bd4c6b511e6",
+          "png_sha256": "29081d3a08af28b91ef0d3424755af3cb18f06ded7d66f8d1b19f5d2e8bfc3dd",
+          "colors": 4,
+          "frame": 251
+        },
+        "03-highlight-1": {
+          "native_rgb_sha256": "5729371a3696b911f9f84c6da1f679055f446cb950f5417f8f8704dcfce8ab54",
+          "png_sha256": "e5acc68d347a551f3bf7b46c4a5c4e57fd3a6830cb3dc64f3750a15fd967ef8e",
+          "colors": 4,
+          "frame": 258
+        },
+        "04-page-1": {
+          "native_rgb_sha256": "edeee11bdfc9135d6844de294df2f441fe7bb612ffbb8dd903ff514e6736a8d2",
+          "png_sha256": "376a6389539f5d6055789cdd16d501bcba2b89025aee681480de6191af3f15e7",
+          "colors": 4,
+          "frame": 282
+        },
+        "page-1-verified": {
+          "native_rgb_sha256": "edeee11bdfc9135d6844de294df2f441fe7bb612ffbb8dd903ff514e6736a8d2",
+          "png_sha256": "376a6389539f5d6055789cdd16d501bcba2b89025aee681480de6191af3f15e7",
+          "colors": 4,
+          "frame": 331
+        },
+        "back-1": {
+          "native_rgb_sha256": "5729371a3696b911f9f84c6da1f679055f446cb950f5417f8f8704dcfce8ab54",
+          "png_sha256": "e5acc68d347a551f3bf7b46c4a5c4e57fd3a6830cb3dc64f3750a15fd967ef8e",
+          "colors": 4,
+          "frame": 355
+        },
+        "05-highlight-2": {
+          "native_rgb_sha256": "595aa176c15cb78eafe46ab1206921a8ff96fe5b1833b510d1436df752e03622",
+          "png_sha256": "fa6acbda5cc50dd16876928421649dbcb315304c42bd7ad010b26e4c83ba0635",
+          "colors": 4,
+          "frame": 362
+        },
+        "06-page-2": {
+          "native_rgb_sha256": "c73305e8d49f42bcac300356fdaf7a56f3d6a60265a02e1fda0c2f859070077a",
+          "png_sha256": "e690c98150f893f5b26723a5aaa29cef306eeedf33b2380ba39dd206ca437d7b",
+          "colors": 4,
+          "frame": 386
+        },
+        "page-2-verified": {
+          "native_rgb_sha256": "c73305e8d49f42bcac300356fdaf7a56f3d6a60265a02e1fda0c2f859070077a",
+          "png_sha256": "e690c98150f893f5b26723a5aaa29cef306eeedf33b2380ba39dd206ca437d7b",
+          "colors": 4,
+          "frame": 435
+        },
+        "back-2": {
+          "native_rgb_sha256": "595aa176c15cb78eafe46ab1206921a8ff96fe5b1833b510d1436df752e03622",
+          "png_sha256": "fa6acbda5cc50dd16876928421649dbcb315304c42bd7ad010b26e4c83ba0635",
+          "colors": 4,
+          "frame": 459
+        },
+        "07-highlight-3": {
+          "native_rgb_sha256": "179af6dea21fe36f38663bd565508fbbd95985ffc8af24806582ad274b2edd06",
+          "png_sha256": "80f73213548263e1600f0e2679dacf5984a64c11e1639d50fddfb2d5105cca83",
+          "colors": 4,
+          "frame": 466
+        },
+        "08-page-3": {
+          "native_rgb_sha256": "ec4e8fe5112562c22d91322d8f9f76f9568f8e1339ea0df1c2e0421a891b5ce5",
+          "png_sha256": "cba128e2ee4cebbfd0ac444c024bb02aa8c0cf8765ec3b2e901c828dc3b57a09",
+          "colors": 4,
+          "frame": 490
+        },
+        "page-3-verified": {
+          "native_rgb_sha256": "ec4e8fe5112562c22d91322d8f9f76f9568f8e1339ea0df1c2e0421a891b5ce5",
+          "png_sha256": "cba128e2ee4cebbfd0ac444c024bb02aa8c0cf8765ec3b2e901c828dc3b57a09",
+          "colors": 4,
+          "frame": 539
+        },
+        "back-3": {
+          "native_rgb_sha256": "179af6dea21fe36f38663bd565508fbbd95985ffc8af24806582ad274b2edd06",
+          "png_sha256": "80f73213548263e1600f0e2679dacf5984a64c11e1639d50fddfb2d5105cca83",
+          "colors": 4,
+          "frame": 563
+        },
+        "09-highlight-4": {
+          "native_rgb_sha256": "823bd4bdc389f604a2824f25f5e5eef9ce12911032767a9395e1a4721e77cd94",
+          "png_sha256": "fa13223f5fe2164c16bd95af38cb20cce5de35a3f175bcf32a5d6294469bf1c2",
+          "colors": 4,
+          "frame": 570
+        },
+        "10-page-4": {
+          "native_rgb_sha256": "83e106034f8c7936a69f8ec2c498eb0858b5c6861ad1ff4213e179e0ecbaf9b2",
+          "png_sha256": "92c62dcdb4144c0182e06101827d4bfc2bd206f1efa695c074d83852b707b684",
+          "colors": 4,
+          "frame": 594
+        },
+        "page-4-verified": {
+          "native_rgb_sha256": "83e106034f8c7936a69f8ec2c498eb0858b5c6861ad1ff4213e179e0ecbaf9b2",
+          "png_sha256": "92c62dcdb4144c0182e06101827d4bfc2bd206f1efa695c074d83852b707b684",
+          "colors": 4,
+          "frame": 643
+        },
+        "back-4": {
+          "native_rgb_sha256": "823bd4bdc389f604a2824f25f5e5eef9ce12911032767a9395e1a4721e77cd94",
+          "png_sha256": "fa13223f5fe2164c16bd95af38cb20cce5de35a3f175bcf32a5d6294469bf1c2",
+          "colors": 4,
+          "frame": 667
+        },
+        "restored": {
+          "native_rgb_sha256": "07b87a76c9b3c375038e8a1382aa4e1d6dc9ca96a0976d31f1330bd4c6b511e6",
+          "png_sha256": "29081d3a08af28b91ef0d3424755af3cb18f06ded7d66f8d1b19f5d2e8bfc3dd",
+          "colors": 4,
+          "frame": 674
+        }
+      },
+      "bus_trace_sha256": "6d99e53a0c7e1300170f0660493925f78192a4bcc8e226294a3d598c7677f6d5",
+      "bootstrap_sha256": "b5b459fc90adbea237eed54455359f5b930326d5430a52b3aa19753093367555"
+    }
+  }
+}
