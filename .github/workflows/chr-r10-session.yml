@@ -50,3 +50,18 @@ jobs:
             "$t/crc8_sae_j1850.c" "$pp/pad.c" "$tx/tx_policy.c" "$sup/supervisor.c" "$rec/receiver_gate.c" \
             research/chr_r10_session/session.c research/chr_r10_session/test_session.c -o "$t/test"
           ASAN_OPTIONS=detect_leaks=0 "$t/test"
+          for pair in \
+            research/chr_r10_md/md_transport.c:f6b5d31c5d2fa0b74d23f4708492802814473b47 \
+            research/chr_r10_md/md_transport.h:69df009d2e66e57ea08ec9ae7c23fecb5d79432d \
+            research/chr_r09_bluetooth/md_hat.c:641b1e61decee9392cd675c81d9494477a84cd20 \
+            research/chr_r09_bluetooth/md_hat.h:e04567e0135db8f4ecae6540735cbf95c19d5ff6; do
+            path="${pair%:*}"; expected="${pair#*:}"
+            test "$(git hash-object "$path")" = "$expected"
+          done
+          echo "R10_SESSION_MD_HASH_GATES_PASS four_transport_hat_blobs"
+          md=research/chr_r10_md
+          cc -std=c11 -Wall -Wextra -Werror -Wno-error=sign-compare -fsanitize=address,undefined -g \
+            -I"$t" -I"$pp" -I"$tx" -I"$sup" -I"$rec" -I"$md" -Iresearch/chr_r10_session \
+            "$t/crc8_sae_j1850.c" "$pp/pad.c" "$tx/tx_policy.c" "$sup/supervisor.c" "$rec/receiver_gate.c" \
+            "$rec/md_hat.c" "$md/md_transport.c" research/chr_r10_session/session.c research/chr_r10_session/test_md_session.c -o "$t/test-md"
+          ASAN_OPTIONS=detect_leaks=0 "$t/test-md"

@@ -245,4 +245,5 @@ int main(void){
     assert(idle());
     printf("R10_SESSION_HOST_PASS samples=%u native=%u fault_frames=%u malformed_observations=%u parser_errors=%u v1=%u v2=%u\n",
         samples,native,fault_frames,malformed,errors,v1,v2);
+    return 0;
 }
