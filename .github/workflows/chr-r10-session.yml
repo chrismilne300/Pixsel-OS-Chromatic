@@ -1,0 +1,52 @@
+name: CHR-R10 exact-parser host session qualification
+on:
+  push:
+    branches: [dev/chr-r10]
+    paths:
+      - '.github/workflows/chr-r10-session.yml'
+      - 'research/chr_r10_session/**'
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact recovered prior gates and stock decoder, no hardware
+        run: |
+          set -euo pipefail
+          cc --version | head -1
+          for pair in \
+            research/chr_r04_pad/pad.c:95c6a9bf10c26f87cb137c73aa2d09dbb032dfe2 \
+            research/chr_r04_pad/pad.h:e43ad57974287f2ebaec6e88a1f7e5ebe4dce83f \
+            research/chr_r05_hid/tx_policy.c:6ac4313c68fb12bfd9ff77ccda00a0b81e260d9f \
+            research/chr_r05_hid/tx_policy.h:5850e8aa0485cfae6a5edb4a54155740198efe44 \
+            research/chr_r06_telemetry/supervisor.c:9c537648273162b778f453aa04e4a0316e756b49 \
+            research/chr_r06_telemetry/supervisor.h:4390f2fec98359442d50b3664236d2200a00c5c8 \
+            research/chr_r09_bluetooth/receiver_gate.c:388b756d148ba80dcc6a9848aa5809601555fa0a \
+            research/chr_r09_bluetooth/receiver_gate.h:e38cfd9baf70d7c1656637a51487bad2d06fa28f \
+            tools/chr_r09_mcu_parser_extract.py:657c15050ae459e4da94aa25efeed7647762d424; do
+            path="${pair%:*}"; expected="${pair#*:}"
+            test "$(git hash-object "$path")" = "$expected"
+          done
+          echo "R10_PRIOR_HASH_GATES_PASS nine_R09_final_blobs"
+          t=$(mktemp -d)
+          trap 'rm -rf "$t"' EXIT
+          git clone --no-checkout --filter=blob:none https://github.com/ModRetro/oss-chromatic-console-mcu.git "$t/repo"
+          mcu=63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+          for p in main/fpga_rx.c main/fpga_common.h components/crc/crc8_sae_j1850.c components/crc/crc8_sae_j1850.h; do
+            git -C "$t/repo" show "$mcu:$p" > "$t/${p##*/}"
+          done
+          python3 tools/chr_r09_mcu_parser_extract.py "$t" "$t/parser.inc"
+          pp=research/chr_r04_pad
+          tx=research/chr_r05_hid
+          sup=research/chr_r06_telemetry
+          rec=research/chr_r09_bluetooth
+          cc -std=c11 -Wall -Wextra -Werror -Wno-error=sign-compare -fsanitize=address,undefined -g \
+            -I"$t" -I"$pp" -I"$tx" -I"$sup" -I"$rec" -Iresearch/chr_r10_session \
+            "$t/crc8_sae_j1850.c" "$pp/pad.c" "$tx/tx_policy.c" "$sup/supervisor.c" "$rec/receiver_gate.c" \
+            research/chr_r10_session/session.c research/chr_r10_session/test_session.c -o "$t/test"
+          ASAN_OPTIONS=detect_leaks=0 "$t/test"
