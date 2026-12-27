@@ -1,0 +1,4 @@
+dmg PASS 76 assertions, 734 frames, 15135 CPU writes, 0 cart/serial
+cgb PASS 76 assertions, 734 frames, 15126 CPU writes, 0 cart/serial
+PASS entire suite
+Program is running, use 'interrupt' to stop execution.
