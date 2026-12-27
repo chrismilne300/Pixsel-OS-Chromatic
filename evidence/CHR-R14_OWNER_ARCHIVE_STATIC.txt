@@ -1,0 +1,14 @@
+R08_KAICO_CFG_SELFTEST_PASS
+R14_NAME_REFERENCE_SELFTEST_PASS 2 fixture cases
+R14_ARCHIVE_GATE_PASS 25753 c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455
+R14_OS_GATE_PASS 32768 a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae ZIP_DATE (2021, 8, 19, 10, 50, 14)
+R14_SAVE_METADATA 12 SIZE32K 12 DATE_20161216 11 OWNER_FILENAME_INTERSECTION 0
+R14_SETUP_NOTE_SHA256 1c3d7472b82310e21f6464209974b81b865ea37b5d555d368cf0bb55dc96156d EDGB_ROOT_INSTRUCTIONS True
+R14_HEADER CGB=80 TYPE=00 ROM_SIZE=00 RAM_SIZE=00 VERSION=00 HEADER_VALID=True GLOBAL_STORED=FFFF GLOBAL_COMPUTED=1BBE
+R14_STATIC_LITERAL gbos_prefix {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 2, "start_pointer_loads": 0, "walk_starts": 19057}
+R14_STATIC_LITERAL gbos_padded_prefix {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 1, "start_pointer_loads": 0, "walk_starts": 19057}
+R14_STATIC_LITERAL gbos_full_83 {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 0, "start_pointer_loads": 0, "walk_starts": 19057}
+R14_STATIC_LITERAL gbos_dot {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 0, "start_pointer_loads": 0, "walk_starts": 19057}
+R14_STATIC_LITERAL edgb {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 4, "start_pointer_loads": 0, "walk_starts": 19057}
+R14_STATIC_LITERAL auth_error_marker {"conflicting_starts": 0, "interior_pointer_loads": 0, "marker_bytes_in_walk": 0, "occurrences": 1, "start_pointer_loads": 1, "walk_starts": 19057}
+R14_STATIC_PASS_NO_BOOT_CONTRACT_NO_DEVICE_IO
