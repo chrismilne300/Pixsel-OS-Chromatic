@@ -1,0 +1,31 @@
+name: CHR-R11 recovered Pixsel Link photo codec
+on:
+  push:
+    branches: [dev/chr-r11]
+    paths:
+      - 'recovered/pixsel-link/PLM01/photo/**'
+      - '.github/workflows/chr-r11-plm01-photo.yml'
+permissions:
+  contents: read
+jobs:
+  plm01:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify byte-identical user-owned recovery and rerun existing test
+        run: |
+          set -euo pipefail
+          p=recovered/pixsel-link/PLM01/photo
+          test "$(git hash-object "$p/pl_photo.c")" = 38dfa400c46ccea49a24ed07b4b5e3eb2b4bb412
+          test "$(git hash-object "$p/pl_photo.h")" = eaef5a141136d73cbee318bec4f150d241f49b05
+          test "$(git hash-object "$p/test_photo.py")" = 499bd99b4d0dd1cfc127317aa37cfd0f6d8e1fc8
+          echo 'R11_PLM01_EXACT_BLOB_GATES_PASS 3'
+          cc --version | head -1
+          python3 --version
+          t=$(mktemp -d)
+          trap 'rm -rf "$t"' EXIT
+          cc -std=c11 -Wall -Wextra -Werror -shared -fPIC "$p/pl_photo.c" -o "$t/pl_photo.so"
+          python3 "$p/test_photo.py" "$t/pl_photo.so"
