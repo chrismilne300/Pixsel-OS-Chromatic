@@ -1,0 +1,33 @@
+name: CHR-R10 independent FAT32 fixture
+on:
+  push:
+    branches: [dev/chr-r10]
+    paths:
+      - 'diagnostics/chr_r10_external_fat32.py'
+      - '.github/workflows/chr-r10-external-fat32.yml'
+permissions:
+  contents: read
+jobs:
+  independent-fat32:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install host-only filesystem fixture tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends dosfstools mtools
+          dpkg-query -W dosfstools mtools
+          python3 --version
+      - name: Verify inherited implementations and test external image
+        run: |
+          set -euo pipefail
+          echo "ea4de4badaa48390fcdde8d0c12b0c7e4566dfaf8a29eb1e3bbdc862cd13459d  diagnostics/chr_r02_sector_model.py" | sha256sum -c -
+          echo "739a9025a12b897c7646aec5e3c1696e43ec8cf09d763ace401689e0e039c806  diagnostics/chr_r06_fat32_model.py" | sha256sum -c -
+          echo "bc47ada550f4d92662bbe8da62136bcf9d1dc45d953d69a0503de5be6cb7718d  diagnostics/chr_r09_file_digest.py" | sha256sum -c -
+          python3 diagnostics/chr_r02_sector_model.py
+          python3 diagnostics/chr_r06_fat32_model.py
+          python3 diagnostics/chr_r09_file_digest.py
+          python3 diagnostics/chr_r10_external_fat32.py
