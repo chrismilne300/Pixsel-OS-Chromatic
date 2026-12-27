@@ -9,7 +9,7 @@
 #include "r17_catalogue.h"
 #include "r17_fixture.h"
 #define MAX_READS 512u
-static uint8_t active,online=1,sticky,mode,init,drifted;
+static uint8_t active,online=1,sticky,inject_mode,init,drifted;
 static uint16_t epoch,reads,maxreads;
 static uint16_t assertions,failure;
 static R17Page page;
@@ -24,7 +24,7 @@ DRESULT disk_readp(uint8_t *dest,uint32_t lba,uint16_t offset,uint16_t count){
     if(!init||!online||!dest||!count||offset>=512u||count>512u-offset||lba>=c->cap)return fault();
     if(reads>=MAX_READS)return fault();
     reads++;if(reads>maxreads)maxreads=reads;
-    if(lba==c->fault&&offset>=256u){if(mode==1u)return fault();if(mode==2u&&!drifted){epoch++;drifted=1;}}
+    if(lba==c->fault&&offset>=256u){if(inject_mode==1u)return fault();if(inject_mode==2u&&!drifted){epoch++;drifted=1;}}
     for(i=0;i<c->count;i++){
         s=c->sectors+i;
         if(s->lba!=lba)continue;
@@ -50,7 +50,7 @@ static uint8_t named(uint8_t i,const char *n,uint8_t k,uint32_t b){
 static void test(void){
     uint32_t fp;
     for(active=0;active<2;active++){
-        epoch=(uint16_t)active+1u;mode=0;online=1;
+        epoch=(uint16_t)active+1u;inject_mode=0;online=1;
         CHECK(r17_catalogue_page("",0,&page)==R17_OK);
         CHECK(page.valid==1&&page.total==4&&page.count==4&&!page.more);
         CHECK(named(0,"PXR15A.GB",R17_ROM,32768UL));
@@ -77,11 +77,11 @@ static void test(void){
         reads=0;CHECK(r17_catalogue_page("GB/../GBC",0,&page)==R17_PATH&&clear_page()&&!reads);
         reads=0;CHECK(r17_catalogue_page("GBC",43,&page)==R17_PAGE_RANGE&&clear_page()&&!reads);
         online=0;CHECK(r17_catalogue_page("",0,&page)==R17_NOT_READY&&clear_page()&&!reads);
-        online=1;mode=1;
+        online=1;inject_mode=1;
         CHECK(r17_catalogue_page("GBC",0,&page)==R17_IO&&sticky&&clear_page());
-        mode=2;CHECK(r17_catalogue_page("GBC",0,&page)==R17_IO&&drifted&&clear_page());
+        inject_mode=2;CHECK(r17_catalogue_page("GBC",0,&page)==R17_IO&&drifted&&clear_page());
     }
-    active=2;mode=0;epoch=3;
+    active=2;inject_mode=0;epoch=3;
     CHECK(r17_catalogue_page("GB",0,&page)!=R17_OK&&clear_page());
     CHECK(reads<=MAX_READS);
 }
