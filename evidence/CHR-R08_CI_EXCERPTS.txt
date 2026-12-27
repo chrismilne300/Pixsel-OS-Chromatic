@@ -1,0 +1,30 @@
+Full FPGA simulation — run 52143192149 job 161236688986
+2026-12-27T17:13:01.8339556Z Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+2026-12-27T17:13:02.8522279Z R08_RTL_HASH_GATE_PASS
+2026-12-27T17:13:02.8749914Z R08_SNAPSHOT_GENERATE_PASS exact_source_two_modules_no_bitstream
+2026-12-27T17:13:13.2080183Z R08_ACTUAL_MONITOR_WITNESS stock=0208 candidate=0200 expected=0200
+2026-12-27T17:13:13.2081037Z R08_MONITOR_PASS frames=74 buttons=48 closed=3 open=45 other=26 crc_checks=148 changed=41 rx_requests=4 coalesced=1
+
+Kaico CFG — run 52143407363 job 161237390421
+2026-12-27T17:14:40.8307220Z R08_OPCODES_COMMIT=376f61c86fdac2048f7ce5fe838ae756b306017e
+2026-12-27T17:14:41.0877029Z R08_KAICO_CFG_SELFTEST_PASS
+2026-12-27T17:14:41.0909444Z KAICO_ARCHIVE_BYTES 25753 SHA256 c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455
+2026-12-27T17:14:41.0925779Z OS_CANDIDATE EDGB/GBOS.GB SHA256 a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae
+2026-12-27T17:14:41.0985977Z KAICO_ARCHIVE_INVENTORY_PASS_NOT_COMPATIBILITY
+2026-12-27T17:14:41.0987691Z R08_KAICO_CFG_HASH_GATE_PASS a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae
+2026-12-27T17:14:41.0989065Z R08_KAICO_CFG_COVERAGE instructions 19057 conflicting_starts 0 unique_marked_bytes 27773
+2026-12-27T17:14:41.0990159Z R08_KAICO_CFG_STOPS [('conditional_return', 4), ('outside_or_header', 1), ('ret', 181), ('stop', 1)]
+2026-12-27T17:14:41.0991677Z R08_KAICO_CFG_CANDIDATE A000 aligned_read=0 aligned_write=1 aligned_pointer_loads=14 raw_read=2 raw_write=1
+2026-12-27T17:14:41.0992910Z R08_KAICO_CFG_CANDIDATE BD00 aligned_read=0 aligned_write=0 aligned_pointer_loads=0 raw_read=0 raw_write=0
+2026-12-27T17:14:41.0994188Z R08_KAICO_CFG_CANDIDATE BD01 aligned_read=0 aligned_write=0 aligned_pointer_loads=0 raw_read=0 raw_write=0
+2026-12-27T17:14:41.0995596Z R08_KAICO_CFG_CANDIDATE BD0A aligned_read=0 aligned_write=0 aligned_pointer_loads=0 raw_read=0 raw_write=0
+2026-12-27T17:14:41.0997031Z R08_KAICO_CFG_CANDIDATE BE00 aligned_read=6 aligned_write=7 aligned_pointer_loads=3 raw_read=6 raw_write=7
+2026-12-27T17:14:41.0998521Z R08_KAICO_CFG_CANDIDATE BE80 aligned_read=2 aligned_write=4 aligned_pointer_loads=2 raw_read=2 raw_write=4
+2026-12-27T17:14:41.0999738Z R08_KAICO_CFG_CANDIDATE BF00 aligned_read=4 aligned_write=18 aligned_pointer_loads=0 raw_read=7 raw_write=21
+2026-12-27T17:14:41.1001101Z R08_KAICO_CFG_CANDIDATE BF80 aligned_read=1 aligned_write=18 aligned_pointer_loads=0 raw_read=1 raw_write=25
+2026-12-27T17:14:41.1002156Z R08_KAICO_CFG_PASS_NOT_REGISTER_MAP
+
+Local host memory gate (synthetic exclusively)
+cc (Debian 14.2.0-19) 14.2.0
+R08_MEMORY_GATE_HOST_PASS checks=111 synthetic_only=1
+
