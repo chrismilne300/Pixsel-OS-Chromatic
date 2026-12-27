@@ -4,7 +4,9 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R09 (27 December 2026)
+## Research checkpoint: CHR-R10 (27 December 2026)
+
+- [CHR-R10 parallel qualification and R11 handover](docs/CHR-R10_PARALLEL_QUALIFICATION.md)
 
 - [CHR-R09 parallel qualification and R10 handover](docs/CHR-R09_PARALLEL_QUALIFICATION.md)
 - [CHR-R08 atomic snapshot and memory qualification](docs/CHR-R08_ATOMIC_SNAPSHOT_AND_MEMORY_QUALIFICATION.md)

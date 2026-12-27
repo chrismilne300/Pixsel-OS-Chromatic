@@ -1,0 +1,8 @@
+Local host runner 27 December 2026; cc (Debian 14.2.0-19) 14.2.0
+ASAN_OPTIONS=detect_leaks=0 python tools/chr_r10_md_host.py idf --prior-root dry/research
+Exit 0; actual pinned ESP-IDF report-map parser and public HIDD headers; API operations mocked. No NimBLE/radio/GATT execution.
+R10_HOST_SOURCE_GATE_PASS prior=10 idf=4
+R10_MD_HOST_PASS raw_states=256 invalid_status_cases=769 descriptor_parses=32 checks=46400 exact neutral=0008 report_id=1 value_bytes=2 fault_routes=PASS
+Local matched-build generator source gate and bash -n passed:
+R10_PRIOR_SOURCE_GATE_PASS files=10
+No local target build claimed.

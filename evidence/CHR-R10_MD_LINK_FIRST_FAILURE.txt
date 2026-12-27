@@ -1,0 +1,17 @@
+GitHub run 52147490063 job 161250441682 failure, commit 33393372ed17d65ffba49a531a176b28ede8440d. Target compiler enum comparison error; no target app/size result. Minimal correction casts both enum values to int retaining equality assertion, removes host enum warning suppression.
+2026-12-27T17:48:51.3737465Z R10_PRIOR_SOURCE_GATE_PASS files=10
+2026-12-27T17:48:58.6268482Z R08_LINK_ONLY_MEMORY_PROBE_ADDED
+2026-12-27T17:48:58.6327753Z R10_MD_LINK_ONLY_REPLACED_BLE_ROOT
+2026-12-27T17:49:05.7950665Z STRICT_LOCK_PASS
+2026-12-27T17:49:06.2486541Z LVGL_CONTENT_HASH_PASS=d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53
+2026-12-27T17:52:22.4718351Z [1503/1524] Building C object esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/esp_adapter.c.obj
+2026-12-27T17:52:23.3166161Z [1510/1524] Building C object esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/receiver_gate.c.obj
+2026-12-27T17:52:23.4143296Z [1512/1524] Building C object esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/md_hat.c.obj
+2026-12-27T17:52:23.4161836Z [1514/1524] Building C object esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/supervisor.c.obj
+2026-12-27T17:52:23.4776869Z [1515/1524] Building C object esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/md_transport.c.obj
+2026-12-27T17:52:23.4778324Z FAILED: esp-idf/chr_r05_hid/CMakeFiles/__idf_chr_r05_hid.dir/md_transport.c.obj 
+2026-12-27T17:52:23.4929337Z /tmp/tmp.vABkbIbYgl/project/components/chr_r05_hid/md_transport.c:3:33: error: comparison between 'enum <anonymous>' and 'enum <anonymous>' [-Werror=enum-compare]
+2026-12-27T17:52:23.6345003Z BUILD_EXIT=2
+2026-12-27T17:52:23.6398733Z STRICT_LOCK_PASS
+2026-12-27T17:52:24.0821313Z LVGL_CONTENT_HASH_PASS=d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53
+2026-12-27T17:52:24.1368838Z R07_TRACKED_DIFF_GATE_PASS ['components/images/CMakeLists.txt', 'components/images/menu_controls.c', 'components/images/menu_display.c', 'components/images/menu_palette.c', 'components/images/menu_palette_gbc.c', 'components/images/menu_status.c', 'components/images/menu_system.c', 'main/main.c', 'sdkconfig.defaults']
