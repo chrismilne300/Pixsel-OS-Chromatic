@@ -1,0 +1,7 @@
+dmg hold flash [0, 1, 2, 3, 4, 5, 6, 7] tone [0, 1, 2, 3, 4, 5, 6]
+dmg PASS {'rom_sha256': '5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c', 'all_eight_indicators': True, 'hold_flash_frames': [0, 1, 2, 3, 4, 5, 6, 7], 'hold_tone_frames': [0, 1, 2, 3, 4, 5, 6], 'second_flash_frames': [0, 1, 2, 3, 4, 5, 6, 7], 'second_tone_frames': [0, 1, 2, 3, 4, 5, 6], 'marker_idle_luma_sum': 0, 'marker_active_luma_sum': 765, 'estimated_hz': 512.0, 'sample_count': 68270, 'sample_rate': 48000, 'peak_pcm': 4815}
+dmg BUS TRACE {'origin': 'SameBoy memory-write callback, including minimal bootstrap', 'total_writes': 2424, 'unique_addresses': 1381, 'cart_write_count': 0, 'serial_write_count': 0}
+cgb hold flash [1, 2, 3, 4, 5, 6, 7, 8] tone [1, 2, 3, 4, 5, 6, 7]
+cgb PASS {'rom_sha256': '9625194e4cd042e9da23a8b396d0e3f740f0f37035536c92ca55b4f6f2b80dd1', 'all_eight_indicators': True, 'hold_flash_frames': [1, 2, 3, 4, 5, 6, 7, 8], 'hold_tone_frames': [1, 2, 3, 4, 5, 6, 7], 'second_flash_frames': [1, 2, 3, 4, 5, 6, 7, 8], 'second_tone_frames': [1, 2, 3, 4, 5, 6, 7], 'marker_idle_luma_sum': 0, 'marker_active_luma_sum': 765, 'estimated_hz': 512.0, 'sample_count': 67938, 'sample_rate': 48000, 'peak_pcm': 4855}
+cgb BUS TRACE {'origin': 'SameBoy memory-write callback, including minimal bootstrap', 'total_writes': 3451, 'unique_addresses': 1384, 'cart_write_count': 0, 'serial_write_count': 0}
+Program is running, use 'interrupt' to stop execution.
