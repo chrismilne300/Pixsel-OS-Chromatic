@@ -1,0 +1,7 @@
+cc (Debian 14.2.0-19) 14.2.0
+R09_BLUERETRO_SOURCE_GATE_PASS files=15 prior_files=7
+R09_BLUERETRO_OLD_MAP_WITNESS mapped=4 select_mask=40000000 start_mask=00010000 expected_select=00200000 expected_start=00100000
+R09_BLUERETRO_NEUTRAL_WITNESS consumed=2 calibration_x=-127 released_x=-127
+R09_BLUERETRO_CANDIDATE_PASS descriptor_bytes=55 generic_states=256 payload_bytes=3 report_id=1
+R09_RECEIVER_GATE_PASS local_only_drop blocked; independent proof required; stale epochs, stop/drain, send failure, link loss, unsolicited prime reply blocked
+R09_ESP_IDF_CANDIDATE_PASS parse_free_iterations=32 descriptor_bytes=55 payload_bytes=3 report_id=1

@@ -1,0 +1,37 @@
+name: CHR-R09 source-gated Bluetooth receiver
+on:
+  push:
+    branches: [dev/chr-r09]
+    paths:
+      - .github/workflows/chr-r09-bluetooth.yml
+      - tools/chr_r09_bluetooth_repro.py
+      - research/chr_r09_bluetooth/**
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch pinned source files and run host tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d)
+          trap 'rm -rf "$work"' EXIT
+          blue=e1a9831a875f5313a923160a1379a7ebbfaa2b11
+          idf=e0991facf5ecb362af6aac1fae972139eb38d2e4
+          printf 'BLUERETRO_COMMIT=%s\nESP_IDF_COMMIT=%s\n' "$blue" "$idf"
+          python3 -c 'import runpy; print("\n".join(runpy.run_path("tools/chr_r09_bluetooth_repro.py")["UPSTREAM"]))' > "$work/blue.paths"
+          while IFS= read -r path; do
+            mkdir -p "$work/blue/$(dirname "$path")"
+            curl -fLsS --retry 3 --max-time 30 "https://raw.githubusercontent.com/darthcloud/BlueRetro/$blue/$path" -o "$work/blue/$path"
+          done < "$work/blue.paths"
+          for path in components/esp_hid/include/esp_hid_common.h components/esp_hid/src/esp_hid_common.c; do
+            mkdir -p "$work/idf/$(dirname "$path")"
+            curl -fLsS --retry 3 --max-time 30 "https://raw.githubusercontent.com/espressif/esp-idf/$idf/$path" -o "$work/idf/$path"
+          done
+          cc --version | head -1
+          ASAN_OPTIONS=detect_leaks=0 python3 tools/chr_r09_bluetooth_repro.py "$work/blue" --idf "$work/idf"
