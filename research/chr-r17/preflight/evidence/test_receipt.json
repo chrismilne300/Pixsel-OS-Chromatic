@@ -1,0 +1,147 @@
+{
+  "rom": "PXR17P.gb",
+  "rom_sha256": "dd12819789e52cca93a28b84809e64c35c6e4c1c05daef3f9d0f0230c2580674",
+  "sameboy_lib_sha256": "dca4b1d6e8dd7180317ef0e21e7bdc428ac68d916cdedad2827111aaedd84879",
+  "sameboy_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+  "fixtures": "host-injected bytes at C000-C0FF only, not code execution; host archive not present in released ROM",
+  "results": [
+    {
+      "model": "dmg",
+      "fixture": "match",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "EE9F73DB",
+      "prefix_crc32": "3DE6E51B",
+      "match": true,
+      "writes_total": 4837,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "dmg-match.png",
+      "png_sha256": "e8a4c938e3f6519620623a1efee0b5aaf98ff151b4780f94e1842d702eb45dc0",
+      "trace_sha256": "75c37032a58b85fa525edc7e1fba09568fd8b4f4b896bf26f654de94f5930fe8"
+    },
+    {
+      "model": "dmg",
+      "fixture": "different",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "29058C73",
+      "prefix_crc32": "CECEE288",
+      "match": false,
+      "writes_total": 4837,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "dmg-different.png",
+      "png_sha256": "4601a9c68b7037c05bb3e77fb657c5108f040843c681f99a3db4a4f627f1faa6",
+      "trace_sha256": "75c37032a58b85fa525edc7e1fba09568fd8b4f4b896bf26f654de94f5930fe8"
+    },
+    {
+      "model": "dmg",
+      "fixture": "prefix-only",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "EEE883D6",
+      "prefix_crc32": "3DE6E51B",
+      "match": false,
+      "writes_total": 4837,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "dmg-prefix-only.png",
+      "png_sha256": "b7f9c6cca4d2b5196070a94b129f1b769e7b692e2b7b10d3e08ea33575c7327a",
+      "trace_sha256": "75c37032a58b85fa525edc7e1fba09568fd8b4f4b896bf26f654de94f5930fe8"
+    },
+    {
+      "model": "cgb",
+      "fixture": "match",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "EE9F73DB",
+      "prefix_crc32": "3DE6E51B",
+      "match": true,
+      "writes_total": 4852,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "cgb-match.png",
+      "png_sha256": "c1c2c4f70fd4590b8c550ba5adc1daa5fe6108e3f8225417bea71607314fa351",
+      "trace_sha256": "44cf30c2b78053a02b061cefba1b36a8a711b5e9378a579e0cc8dffe398948d5"
+    },
+    {
+      "model": "cgb",
+      "fixture": "different",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "29058C73",
+      "prefix_crc32": "CECEE288",
+      "match": false,
+      "writes_total": 4852,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "cgb-different.png",
+      "png_sha256": "8d839c4017194d726261781497c899e0b92e8086f1cd1379b567c8b6cb40581a",
+      "trace_sha256": "44cf30c2b78053a02b061cefba1b36a8a711b5e9378a579e0cc8dffe398948d5"
+    },
+    {
+      "model": "cgb",
+      "fixture": "prefix-only",
+      "entry_registers": [
+        1,
+        6,
+        198,
+        192,
+        0,
+        66,
+        153
+      ],
+      "full_crc32": "EEE883D6",
+      "prefix_crc32": "3DE6E51B",
+      "match": false,
+      "writes_total": 4852,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "snapshot_region_writes": 0,
+      "png": "cgb-prefix-only.png",
+      "png_sha256": "be4b8a1b9772b7e370518dd0e79fdf74927059ee52f14fbab096913d8ef480ff",
+      "trace_sha256": "44cf30c2b78053a02b061cefba1b36a8a711b5e9378a579e0cc8dffe398948d5"
+    }
+  ]
+}
