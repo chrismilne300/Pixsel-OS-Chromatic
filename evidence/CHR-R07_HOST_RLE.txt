@@ -1,0 +1,1 @@
+RLE_HOST_PASS clips=30 truncations=36 mutation_cases=100000 alpha_exact=1
