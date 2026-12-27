@@ -1,0 +1,18 @@
+test_consent_and_duplicate (__main__.Tests.test_consent_and_duplicate) ... ok
+test_game_preserved (__main__.Tests.test_game_preserved) ... ok
+test_identity_change (__main__.Tests.test_identity_change) ... ok
+test_list (__main__.Tests.test_list) ... FIXTURE_LIST MBR [('PIXGB.GB', 'GB', 32768), ('PIXGBC.GBC', 'GBC', 32768), ('PIXNES.NES', 'NES', 24592), ('PIXSMS.SMS', 'SMS', 32768)] READ_PAIRS 5
+FIXTURE_LIST SUPERFLOPPY [('PIXGB.GB', 'GB', 32768), ('PIXGBC.GBC', 'GBC', 32768), ('PIXNES.NES', 'NES', 24592), ('PIXSMS.SMS', 'SMS', 32768)] READ_PAIRS 4
+ok
+test_mirror_failure (__main__.Tests.test_mirror_failure) ... ok
+test_pair_drift_atomic_fail (__main__.Tests.test_pair_drift_atomic_fail) ... ok
+test_reject_nonfixture (__main__.Tests.test_reject_nonfixture) ... ok
+test_removal_reinsertion_stale_ticket (__main__.Tests.test_removal_reinsertion_stale_ticket) ... ok
+test_replay_and_removal_clear_list (__main__.Tests.test_replay_and_removal_clear_list) ... ok
+test_same_observation_preserves_failure_and_empty (__main__.Tests.test_same_observation_preserves_failure_and_empty) ... ok
+test_unknown_native (__main__.Tests.test_unknown_native) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.005s
+
+OK
