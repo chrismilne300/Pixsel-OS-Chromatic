@@ -1,0 +1,38 @@
+name: CHR-R08 full stock monitor snapshot simulation
+on:
+  push:
+    branches: [dev/chr-r08]
+    paths:
+      - '.github/workflows/chr-r08-snapshot.yml'
+      - 'tools/chr_r08_snapshot_generate.py'
+      - 'research/chr_r08_snapshot/**'
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Full original and candidate RTL
+        run: |
+          set -euo pipefail
+          command -v verilator || { sudo apt-get update -qq; sudo apt-get install -y --no-install-recommends verilator; }
+          verilator --version
+          t="$(mktemp -d)"
+          trap 'rm -rf "$t"' EXIT
+          git clone --no-checkout --filter=blob:none https://github.com/ModRetro/oss-chromatic-console-fpga.git "$t/fpga"
+          fpga=a01aa375147943cbcd4a41f41585220d55e0c28a
+          mkdir "$t/src" "$t/candidate"
+          for pair in system_monitor:3a4dd41a200936095a87cae98665438868d4e175 system_monitor_arbiter:de4a2d39ed870c1e7b474e4b76ed6398b589442e uart_packet_wrapper_tx:40677fef1372b75ba68034b07539af037b975e1e uart_packet_wrapper_rx:aca2dbc69b297b19164e48c824f6ae6c737f9db6; do
+            f="${pair%:*}"; expected="${pair#*:}"
+            p="esp32t/src/rtl/BSP/$f.sv"
+            git -C "$t/fpga" show "$fpga:$p" > "$t/src/$f.sv"
+            test "$(git hash-object "$t/src/$f.sv")" = "$expected"
+          done
+          echo R08_RTL_HASH_GATE_PASS
+          python3 tools/chr_r08_snapshot_generate.py "$t/src" "$t/candidate"
+          verilator --binary --timing --top-module tb -Wno-fatal --Mdir "$t/obj" -j 2 "$t"/src/*.sv "$t"/candidate/*.sv research/chr_r08_snapshot/tb.sv
+          timeout 30 "$t/obj/Vtb"
