@@ -1,0 +1,7 @@
+Hosted run 52145737467 job 161244805625 source 83ad465e914ba1f3ab262cb0e1fb03cd2f87dc4c — conclusion success
+2026-12-27T17:33:34.0763693Z Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+2026-12-27T17:33:35.2241674Z R08_SNAPSHOT_GENERATE_PASS exact_source_two_modules_no_bitstream
+2026-12-27T17:33:35.2300335Z R09_GENERATOR_PASS exact_stock_four_blob_gates reused_R08 no_bitstream
+2026-12-27T17:33:57.3353075Z R09_TELEMETRY_PASS accepts=5 responses=4 aborted=1 rejected=12 native_frames=136 crc_checks=140 dormant_equal_bytes=597 dormant_equal_cycles=9544 osd_mask=3fc
+Warning category counts (not errors, Verilator -Wno-fatal): {"PINMISSING":34,"WIDTHEXPAND":50,"WIDTHTRUNC":10}
+No hardware, bitstream, or physical UART. Scope in docs/CHR-R09_TELEMETRY_CANDIDATE.md.

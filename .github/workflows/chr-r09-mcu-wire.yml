@@ -1,0 +1,32 @@
+name: CHR-R09 actual MCU decoder host correlation guard
+on:
+  push:
+    branches: [dev/chr-r09]
+    paths:
+      - '.github/workflows/chr-r09-mcu-wire.yml'
+      - 'tools/chr_r09_mcu_parser_extract.py'
+      - 'research/chr_r09_mcu_wire/**'
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact stock parser functions and CRC, host fixtures only
+        run: |
+          set -euo pipefail
+          cc --version | head -1
+          t=$(mktemp -d)
+          trap 'rm -rf "$t"' EXIT
+          git clone --no-checkout --filter=blob:none https://github.com/ModRetro/oss-chromatic-console-mcu.git "$t/repo"
+          mcu=63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+          for p in main/fpga_rx.c main/fpga_common.h components/crc/crc8_sae_j1850.c components/crc/crc8_sae_j1850.h; do
+            git -C "$t/repo" show "$mcu:$p" > "$t/${p##*/}"
+          done
+          python3 tools/chr_r09_mcu_parser_extract.py "$t" "$t/parser.inc"
+          cc -std=c11 -Wall -Wextra -Werror -Wno-error=sign-compare -fsanitize=address,undefined -g -I"$t" "$t/crc8_sae_j1850.c" research/chr_r09_mcu_wire/test_wire.c -o "$t/test"
+          ASAN_OPTIONS=detect_leaks=0 "$t/test"

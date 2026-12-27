@@ -1,0 +1,10 @@
+GitHub hosted run 52145859938 job 161245206577 success
+2026-12-27T17:34:20.6119094Z BLUERETRO_COMMIT=e1a9831a875f5313a923160a1379a7ebbfaa2b11
+2026-12-27T17:34:20.6121216Z ESP_IDF_COMMIT=e0991facf5ecb362af6aac1fae972139eb38d2e4
+2026-12-27T17:34:23.4809006Z cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-12-27T17:34:23.5128769Z R09_BLUERETRO_SOURCE_GATE_PASS files=15 prior_files=7
+2026-12-27T17:34:26.2736719Z R09_BLUERETRO_OLD_MAP_WITNESS mapped=4 select_mask=40000000 start_mask=00010000 expected_select=00200000 expected_start=00100000
+2026-12-27T17:34:26.2749507Z R09_BLUERETRO_NEUTRAL_WITNESS consumed=2 calibration_x=-127 released_x=-127
+2026-12-27T17:34:26.2751191Z R09_BLUERETRO_CANDIDATE_PASS descriptor_bytes=55 generic_states=256 payload_bytes=3 report_id=1
+2026-12-27T17:34:26.2752647Z R09_RECEIVER_GATE_PASS local_only_drop blocked; independent proof required; stale epochs, stop/drain, send failure, link loss, unsolicited prime reply blocked
+2026-12-27T17:34:26.5430767Z R09_ESP_IDF_CANDIDATE_PASS parse_free_iterations=32 descriptor_bytes=55 payload_bytes=3 report_id=1
