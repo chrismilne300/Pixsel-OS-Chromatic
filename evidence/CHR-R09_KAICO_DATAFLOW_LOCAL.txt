@@ -1,0 +1,17 @@
+Python 3.12.16
+6d5e4f309252ce6fa6b0716738ffdd5a1501747d
+R09_KAICO_DATAFLOW_SELFTEST_PASS 42 pair_mem_opcode_directions 91
+R09_KAICO_ARCHIVE_HASH_GATE_PASS 25753 c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455
+R09_KAICO_HASH_GATE_PASS 32768 a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae
+R09_KAICO_DATAFLOW_COVERAGE seen=19057 roots=185 states=19057 steps=19724 merged=72 components=11437
+R09_KAICO_UNRESOLVED_PAIR read=3294 write=1942
+R09_KAICO_EXTERNAL_WINDOW_TOTALS direct_read=13 direct_write=55 direct_wide_write=0 indirect_read=12 indirect_write=13 indirect_wide_write=0
+R09_KAICO_CANDIDATE A000 direct_read=0 direct_write=1 indirect_read=0 indirect_write=0 cyclic_read=0 cyclic_write=1 ambiguous_read=0 ambiguous_write=0 read_test_branch=0 read_test_backbranch_scc=0 uniquely_owned_regions=1 read_write_regions=0
+R09_KAICO_CANDIDATE BD00 direct_read=0 direct_write=0 indirect_read=0 indirect_write=0 cyclic_read=0 cyclic_write=0 ambiguous_read=0 ambiguous_write=0 read_test_branch=0 read_test_backbranch_scc=0 uniquely_owned_regions=0 read_write_regions=0
+R09_KAICO_CANDIDATE BD01 direct_read=0 direct_write=0 indirect_read=0 indirect_write=0 cyclic_read=0 cyclic_write=0 ambiguous_read=0 ambiguous_write=0 read_test_branch=0 read_test_backbranch_scc=0 uniquely_owned_regions=0 read_write_regions=0
+R09_KAICO_CANDIDATE BD0A direct_read=0 direct_write=0 indirect_read=0 indirect_write=0 cyclic_read=0 cyclic_write=0 ambiguous_read=0 ambiguous_write=0 read_test_branch=0 read_test_backbranch_scc=0 uniquely_owned_regions=0 read_write_regions=0
+R09_KAICO_CANDIDATE BE00 direct_read=6 direct_write=7 indirect_read=6 indirect_write=8 cyclic_read=9 cyclic_write=10 ambiguous_read=0 ambiguous_write=0 read_test_branch=2 read_test_backbranch_scc=0 uniquely_owned_regions=7 read_write_regions=3
+R09_KAICO_CANDIDATE BE80 direct_read=2 direct_write=4 indirect_read=3 indirect_write=5 cyclic_read=3 cyclic_write=5 ambiguous_read=0 ambiguous_write=0 read_test_branch=2 read_test_backbranch_scc=2 uniquely_owned_regions=4 read_write_regions=3
+R09_KAICO_CANDIDATE BF00 direct_read=4 direct_write=18 indirect_read=0 indirect_write=0 cyclic_read=4 cyclic_write=0 ambiguous_read=0 ambiguous_write=1 read_test_branch=1 read_test_backbranch_scc=1 uniquely_owned_regions=18 read_write_regions=0
+R09_KAICO_CANDIDATE BF80 direct_read=1 direct_write=18 indirect_read=0 indirect_write=0 cyclic_read=0 cyclic_write=3 ambiguous_read=0 ambiguous_write=1 read_test_branch=0 read_test_backbranch_scc=0 uniquely_owned_regions=15 read_write_regions=0
+R09_KAICO_DATAFLOW_PASS_NOT_REGISTER_PROTOCOL
