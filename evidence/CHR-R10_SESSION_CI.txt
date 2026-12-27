@@ -1,0 +1,21 @@
+Hosted initial source 5938286bc2143a217f186aec04af56cfdea9dfa4 run 52147810801 job 161251476316 PASS
+2026-12-27T17:50:34.8436552Z R10_PRIOR_HASH_GATES_PASS nine_R09_final_blobs
+2026-12-27T17:50:36.2756957Z R09_MCU_WIRE_SOURCE_GATE_PASS exact_four_blobs
+2026-12-27T17:50:36.8940000Z R10_SESSION_MATRIX_PASS 256 held/input cases; 768 native v1/v2/alias frames; epoch mapped without truncation; stale prior token rejected
+2026-12-27T17:50:36.8942402Z R10_SESSION_FAULT_MATRIX_PASS 12 categories; fresh independent lease, epoch and monotonic token required after each
+2026-12-27T17:50:36.8972696Z R10_SESSION_PARTIAL_PASS partial parser kept intact; timeout drain; stale continuation and stale leased reply rejected; native malformed CRC isolated; deadline inclusive; clock regression and lost-peer gates
+2026-12-27T17:50:36.8988848Z R10_SESSION_TOKEN_EXHAUSTION_PASS no wrapping to zero/reuse
+2026-12-27T17:50:36.8991241Z R10_SESSION_HOST_PASS samples=271 native=768 fault_frames=10 malformed_observations=4 parser_errors=3 v1=257 v2=795
+
+Hosted supplemental source 51257f670565d6d97d5ffeb9a28b5f8603c551a4 run 52148370897 job 161253272790 PASS
+2026-12-27T17:55:15.2328724Z R10_PRIOR_HASH_GATES_PASS nine_R09_final_blobs
+2026-12-27T17:55:16.3070353Z R09_MCU_WIRE_SOURCE_GATE_PASS exact_four_blobs
+2026-12-27T17:55:17.6474300Z R10_SESSION_MATRIX_PASS 256 held/input cases; 768 native v1/v2/alias frames; epoch mapped without truncation; stale prior token rejected
+2026-12-27T17:55:17.6476129Z R10_SESSION_FAULT_MATRIX_PASS 12 categories; fresh independent lease, epoch and monotonic token required after each
+2026-12-27T17:55:17.6498486Z R10_SESSION_PARTIAL_PASS partial parser kept intact; timeout drain; stale continuation and stale leased reply rejected; native malformed CRC isolated; deadline inclusive; clock regression and lost-peer gates
+2026-12-27T17:55:17.6500632Z R10_SESSION_TOKEN_EXHAUSTION_PASS no wrapping to zero/reuse
+2026-12-27T17:55:17.6501515Z R10_SESSION_HOST_PASS samples=271 native=768 fault_frames=10 malformed_observations=4 parser_errors=3 v1=257 v2=795
+2026-12-27T17:55:17.6590814Z R10_SESSION_MD_HASH_GATES_PASS four_transport_hat_blobs
+2026-12-27T17:55:17.9569110Z R10_SESSION_MD_PASS raw_states=256 accepted_samples=258 reports=272 parsed_faults=2 map_index=0 report_id=1 value_bytes=2 neutral=0008 duplicate_timeout_sink_fail=PASS
+
+Actual extracted stock parser and unchanged CRC, exact project blob gates and corrected MD transport; synthetic fixtures only; ASan/UBSan with stock sign-compare warning exception. No hardware, native application dispatch, physical receiver acknowledgement or firmware deployment.
