@@ -52,5 +52,5 @@ with tempfile.TemporaryDirectory(prefix="chr-r10-md-") as tmp:
     files += [here.parent/"chr_r10_md_test"/"test_md_transport.c"]
     files += [a.prior_root/f for f in pins if f.endswith(".c")]
     exe=root/"test"
-    subprocess.run(cc+["-Wall","-Wextra","-Werror","-Wno-enum-compare"]+list(map(str,files))+[str(obj),"-o",str(exe)],check=True)
+    subprocess.run(cc+["-Wall","-Wextra","-Werror"]+list(map(str,files))+[str(obj),"-o",str(exe)],check=True)
     subprocess.run([str(exe)],check=True,timeout=20)

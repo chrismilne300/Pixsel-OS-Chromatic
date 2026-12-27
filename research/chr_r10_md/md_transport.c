@@ -1,6 +1,6 @@
 #include "md_transport.h"
 #include "md_hat.h"
-_Static_assert(CHR_PAD_REPORT_ID==CHR_MD_REPORT_ID,"unchanged report ID");
+_Static_assert((int)CHR_PAD_REPORT_ID==(int)CHR_MD_REPORT_ID,"unchanged report ID");
 _Static_assert(sizeof(chr_r09b_hat_report)==CHR_MD_VALUE_BYTES,"exact value length");
 
 bool chr_md_send_normalized(chr_md_sink sink,void *ctx,chr_pad_report r) {
