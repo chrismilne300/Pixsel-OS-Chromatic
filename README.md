@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R12 (27 December 2026)
+## Research checkpoint: CHR-R13 (27 December 2026)
+
+- [Automatic flashcart library and both firmware tracks](docs/CHR-R13_AUTOMATIC_FLASHCART_LIBRARY.md)
+- Eleven host-only integration policy tests pass. Real Kaico detection and microSD transport are unqualified; no hardware firmware image or flashing.
+- Recover and reuse existing Pixsel filesystem, Shiny Relay and Magic Trick components. Native gameplay and stock recovery remain protected.
+
+## Earlier checkpoint: CHR-R12 (27 December 2026)
 
 - [CHR-R12 wireless ROM transfer and community FPGA reuse](docs/CHR-R12_WIRELESS_ROM_AND_MAGIC_TRICK_CHECKPOINT.md)
 - Shiny Relay exact sender: original GB diagnostic and synthetic bytes passed TLS **loopback**, no physical hardware.

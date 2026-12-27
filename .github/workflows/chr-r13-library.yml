@@ -1,0 +1,18 @@
+name: CHR-R13 flashcart library host fixtures
+on:
+  push:
+    branches: [dev/chr-r13]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify recovered dependencies
+        run: |
+          echo 'ea4de4badaa48390fcdde8d0c12b0c7e4566dfaf8a29eb1e3bbdc862cd13459d  diagnostics/chr_r02_sector_model.py' | sha256sum -c
+          echo '739a9025a12b897c7646aec5e3c1696e43ec8cf09d763ace401689e0e039c806  diagnostics/chr_r06_fat32_model.py' | sha256sum -c
+      - name: Offline synthetic tests
+        run: PYTHONPATH=diagnostics python3 research/chr-r13/flashcart/test_library_gate.py
