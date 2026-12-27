@@ -1,0 +1,32 @@
+name: CHR-R10 MD policy through actual sender and parser
+on:
+  push:
+    branches: [dev/chr-r10]
+    paths:
+      - '.github/workflows/chr-r10-md-host.yml'
+      - 'tools/chr_r10_md_host.py'
+      - 'research/chr_r10_md/**'
+      - 'research/chr_r10_md_test/**'
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch exact ESP-IDF source and run host harness
+        run: |
+          set -euo pipefail
+          t=$(mktemp -d)
+          trap 'rm -rf -- "$t"' EXIT
+          idf=e0991facf5ecb362af6aac1fae972139eb38d2e4
+          echo "ESP_IDF_COMMIT=$idf"
+          for path in components/esp_hid/include/esp_hidd.h components/esp_hid/include/esp_hidd_transport.h components/esp_hid/include/esp_hid_common.h components/esp_hid/src/esp_hid_common.c; do
+            mkdir -p "$t/$(dirname "$path")"
+            curl -fLsS --retry 3 --max-time 30 "https://raw.githubusercontent.com/espressif/esp-idf/$idf/$path" -o "$t/$path"
+          done
+          cc --version | head -1
+          ASAN_OPTIONS=detect_leaks=0 python tools/chr_r10_md_host.py "$t"
