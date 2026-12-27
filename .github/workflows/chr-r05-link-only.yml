@@ -1,0 +1,33 @@
+name: CHR-R05 isolated BLE HID footprint
+on:
+  push:
+    branches: [dev/chr-r05]
+    paths:
+      - '.github/workflows/chr-r05-link-only.yml'
+      - 'tools/chr_r05_link_only.sh'
+      - 'research/chr_r05_hid/**'
+permissions:
+  contents: read
+jobs:
+  ble-link-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run offline host tests
+        run: |
+          cc -std=c11 -Wall -Wextra -Werror -O2 -fsanitize=undefined -fno-sanitize-recover=all -Iresearch/chr_r04_pad research/chr_r04_pad/pad.c research/chr_r05_hid/tx_policy.c research/chr_r05_hid/test_tx.c -o /tmp/chr-r05
+          /tmp/chr-r05
+      - name: Link against original MCU in disposable hosted container
+        run: |
+          set -euo pipefail
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            bash /research/tools/chr_r05_link_only.sh
+          '

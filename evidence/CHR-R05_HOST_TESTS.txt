@@ -1,0 +1,1 @@
+PASS: readiness 8 combinations; neutral-first, fresh sample, timeout, invalid, failure/retry, menu, disconnect, epoch change, authorization revoke

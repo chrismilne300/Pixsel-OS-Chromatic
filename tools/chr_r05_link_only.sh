@@ -1,0 +1,119 @@
+#!/usr/bin/env bash
+# Disposable hosted container only: no attached hardware, no flash or deployment.
+set -euo pipefail
+: "${IDF_PATH:?}"
+test "$(git -C "$IDF_PATH" rev-parse HEAD)" = e0991facf5ecb362af6aac1fae972139eb38d2e4
+tmp="$(mktemp -d)"
+trap 'rm -rf -- "$tmp"' EXIT
+# Upstream historical candidate, not claimed to be ModRetro's exact manager version.
+# ESP-IDF's core Python requirements remain enforced. The original SDK constraint
+# file is recorded; its package-version constraint is intentionally not used
+# for this isolated compatibility experiment. Record before/after and pip check.
+echo "BASE_PYTHON_ENV"
+python -m pip freeze
+python -m pip download --no-deps --only-binary=:all: -d "$tmp" idf-component-manager==2.0.0
+wheel="$tmp/idf_component_manager-2.0.0-py3-none-any.whl"
+echo "d35e77e44533e7814d7d23645c61107c00810c4ff94ce6edefb5b657f84654d6  $wheel" | sha256sum -c -
+python -m pip install --only-binary=:all: "$wheel" 'pydantic==2.9.2' 'pydantic-settings==2.5.2' 'jsonref==1.1.0'
+python -m pip check
+echo "CANDIDATE_PYTHON_ENV"
+python -m pip freeze
+export IDF_PYTHON_CHECK_CONSTRAINTS=no
+echo "CHR_R05_EXPLICIT_CANDIDATE: SDK constraints check disabled in disposable container only; pip check passed"
+python - <<'PY'
+from importlib.metadata import version
+from idf_component_tools.lock.manager import FORMAT_VERSION
+assert version("idf-component-manager") == "2.0.0"
+assert FORMAT_VERSION == "2.0.0"
+print("COMPONENT_MANAGER="+version("idf-component-manager")+" LOCK_FORMAT="+FORMAT_VERSION)
+PY
+idf.py --version
+git -C "$IDF_PATH" submodule status --recursive
+git clone --no-checkout https://github.com/ModRetro/oss-chromatic-console-mcu.git "$tmp/project"
+git -C "$tmp/project" checkout --detach 63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+cd "$tmp/project"
+test "$(git rev-parse HEAD)" = 63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+test -z "$(git status --porcelain --untracked-files=no)"
+echo "STOCK_MCU_COMMIT=$(git rev-parse HEAD)"
+echo "f82d0aa8d5404d1cd3042cb569bdaf8a6e3638cf7e23951252bdd8b0f7ef2f08  dependencies.lock" | sha256sum -c -
+cp dependencies.lock "$tmp/original.lock"
+lock_gate() {
+  echo "ORIGINAL_LOCK_SHA=$(sha256sum "$tmp/original.lock" | cut -d' ' -f1)"
+  echo "CURRENT_LOCK_SHA=$(sha256sum dependencies.lock | cut -d' ' -f1)"
+  if ! cmp -s "$tmp/original.lock" dependencies.lock; then
+    diff -u "$tmp/original.lock" dependencies.lock || true
+    echo "STRICT_LOCK_FAIL"
+    return 1
+  fi
+  echo "STRICT_LOCK_PASS"
+}
+component_gate() {
+  python - <<'PY'
+from idf_component_tools.hash_tools.validate_managed_component import validate_managed_component_by_hashdir, validate_managed_component_by_hashfile
+root="managed_components/lvgl__lvgl"
+expected="d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53"
+assert validate_managed_component_by_hashfile(root, expected), "component hash marker mismatch"
+assert validate_managed_component_by_hashdir(root, expected), "component contents mismatch"
+print("LVGL_CONTENT_HASH_PASS="+expected)
+PY
+}
+
+# Copy only our research code into a disposable tree; upstream stock files
+# remain unchanged except the appended configuration below.
+mkdir components/chr_r05_hid
+echo 'b30d578d69cf04f44f56c320849ce031d9327e7f039a5bbd4b18c3af0a51e54e  /research/research/chr_r04_pad/pad.c' | sha256sum -c -
+echo 'fdb3775a0913e7200e8da6e7315fee716859c0a6c2dc28b6dd15a5bbf7b414b1  /research/research/chr_r04_pad/pad.h' | sha256sum -c -
+cp /research/research/chr_r04_pad/pad.{c,h} components/chr_r05_hid/
+cp /research/research/chr_r05_hid/{CMakeLists.txt,esp_adapter.c,tx_policy.c,tx_policy.h} components/chr_r05_hid/
+cat >> sdkconfig.defaults <<'CFG'
+
+# CHR-R05 link-only peripheral profile, NOT a deployable firmware.
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BTDM_CTRL_MODE_BLE_ONLY=y
+CONFIG_BT_NIMBLE_HID_SERVICE=y
+CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y
+CONFIG_BT_NIMBLE_ROLE_BROADCASTER=y
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
+CONFIG_BT_NIMBLE_MAX_BONDS=1
+CONFIG_BT_NIMBLE_SECURITY_ENABLE=y
+CFG
+export IDF_TARGET=esp32
+idf.py reconfigure
+lock_gate
+component_gate
+for cfg in CONFIG_BT_ENABLED=y CONFIG_BT_NIMBLE_ENABLED=y CONFIG_BTDM_CTRL_MODE_BLE_ONLY=y CONFIG_BT_NIMBLE_HID_SERVICE=y CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1 CONFIG_BT_NIMBLE_MAX_BONDS=1 CONFIG_BT_NIMBLE_SECURITY_ENABLE=y; do
+  grep -Fx "$cfg" sdkconfig
+done
+set +e
+idf.py build
+status=$?
+set -e
+echo "BUILD_EXIT=$status"
+lock_gate
+component_gate
+test "$(git diff --name-only)" = sdkconfig.defaults
+git diff -- sdkconfig.defaults
+echo '7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820  build/partition_table/partition-table.bin' | sha256sum -c -
+if test -f build/mcu_fw.elf; then
+  xtensa-esp32-elf-nm build/mcu_fw.elf > "$tmp/symbols"
+  for symbol in chr_r05_link_probe esp_hidd_dev_input_set esp_hidd_dev_init nimble_port_init nimble_port_deinit chr_tx_tick; do
+    grep -E " [Tt] $symbol$" "$tmp/symbols"
+  done
+  # Verify the link root has no direct callers in the complete disassembly.
+  xtensa-esp32-elf-objdump -d build/mcu_fw.elf > "$tmp/disassembly"
+  if grep -E 'call[048x]+.*<chr_r05_link_probe>' "$tmp/disassembly"; then
+    echo "UNEXPECTED_DIRECT_CALL"; exit 1
+  fi
+  echo "LINK_ROOT_PRESENT_NO_DIRECT_CALL_FOUND"
+fi
+if test -f build/mcu_fw.bin; then
+  bytes=$(stat -c %s build/mcu_fw.bin)
+  echo "APP_BYTES=$bytes STOCK_BYTES=781072 DELTA_BYTES=$((bytes-781072)) FACTORY_BYTES=1048576 REMAINING_BYTES=$((1048576-bytes))"
+  sha256sum build/mcu_fw.bin
+fi
+if test "$status" -eq 0; then
+  idf.py size
+  echo "CHR_R05_LINK_BUILD_PASS"
+fi
+exit "$status"
