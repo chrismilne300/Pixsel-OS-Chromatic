@@ -1,0 +1,200 @@
+{
+  "rom_sha256": "dd12819789e52cca93a28b84809e64c35c6e4c1c05daef3f9d0f0230c2580674",
+  "cfg_tool_gitblob": "292aad53a7954515574c2e275bad255635232e5c",
+  "opcode_table_gitblob": "6d5e4f309252ce6fa6b0716738ffdd5a1501747d",
+  "reachable_starts": 322,
+  "conflicts": 0,
+  "stops": {
+    "ret": 2
+  },
+  "immediate_stores": [
+    {
+      "pc": "0151",
+      "opcode": "EA",
+      "address": "C100",
+      "byte_count": 1
+    },
+    {
+      "pc": "0155",
+      "opcode": "EA",
+      "address": "C101",
+      "byte_count": 1
+    },
+    {
+      "pc": "0159",
+      "opcode": "EA",
+      "address": "C102",
+      "byte_count": 1
+    },
+    {
+      "pc": "015D",
+      "opcode": "EA",
+      "address": "C103",
+      "byte_count": 1
+    },
+    {
+      "pc": "0161",
+      "opcode": "EA",
+      "address": "C104",
+      "byte_count": 1
+    },
+    {
+      "pc": "0165",
+      "opcode": "EA",
+      "address": "C105",
+      "byte_count": 1
+    },
+    {
+      "pc": "0169",
+      "opcode": "EA",
+      "address": "C106",
+      "byte_count": 1
+    },
+    {
+      "pc": "0252",
+      "opcode": "EA",
+      "address": "C110",
+      "byte_count": 1
+    },
+    {
+      "pc": "0257",
+      "opcode": "EA",
+      "address": "C111",
+      "byte_count": 1
+    },
+    {
+      "pc": "025C",
+      "opcode": "EA",
+      "address": "C112",
+      "byte_count": 1
+    },
+    {
+      "pc": "0261",
+      "opcode": "EA",
+      "address": "C113",
+      "byte_count": 1
+    },
+    {
+      "pc": "026B",
+      "opcode": "EA",
+      "address": "C114",
+      "byte_count": 1
+    },
+    {
+      "pc": "0270",
+      "opcode": "EA",
+      "address": "C115",
+      "byte_count": 1
+    },
+    {
+      "pc": "0275",
+      "opcode": "EA",
+      "address": "C116",
+      "byte_count": 1
+    },
+    {
+      "pc": "027A",
+      "opcode": "EA",
+      "address": "C117",
+      "byte_count": 1
+    },
+    {
+      "pc": "02BA",
+      "opcode": "EA",
+      "address": "C118",
+      "byte_count": 1
+    },
+    {
+      "pc": "02BE",
+      "opcode": "EA",
+      "address": "FFFF",
+      "byte_count": 1
+    },
+    {
+      "pc": "02C1",
+      "opcode": "E0",
+      "address": "FF0F",
+      "byte_count": 1
+    },
+    {
+      "pc": "02D1",
+      "opcode": "E0",
+      "address": "FF40",
+      "byte_count": 1
+    },
+    {
+      "pc": "02EE",
+      "opcode": "E0",
+      "address": "FF42",
+      "byte_count": 1
+    },
+    {
+      "pc": "02F2",
+      "opcode": "E0",
+      "address": "FF43",
+      "byte_count": 1
+    },
+    {
+      "pc": "02F6",
+      "opcode": "E0",
+      "address": "FF47",
+      "byte_count": 1
+    },
+    {
+      "pc": "02FA",
+      "opcode": "E0",
+      "address": "FF26",
+      "byte_count": 1
+    },
+    {
+      "pc": "038A",
+      "opcode": "E0",
+      "address": "FF40",
+      "byte_count": 1
+    }
+  ],
+  "indirect_store_sites": [
+    {
+      "pc": "02E6",
+      "opcode": "22",
+      "comment": "dynamic pointer not statically bounded here"
+    },
+    {
+      "pc": "03A3",
+      "opcode": "22",
+      "comment": "dynamic pointer not statically bounded here"
+    },
+    {
+      "pc": "03A6",
+      "opcode": "22",
+      "comment": "dynamic pointer not statically bounded here"
+    }
+  ],
+  "stack_write_sites": [
+    "02DC",
+    "0310",
+    "0319",
+    "0322",
+    "032B",
+    "0334",
+    "033D",
+    "0346",
+    "034F",
+    "0358",
+    "0361",
+    "036A",
+    "0373",
+    "037C",
+    "0385",
+    "0393",
+    "0399"
+  ],
+  "stack_pointer_immediates": [
+    {
+      "pc": "016C",
+      "SP": "DFF0"
+    }
+  ],
+  "cart_or_serial_immediate_store_count": 0,
+  "limits": "Static direct immediate stores only; indirect/stack sites listed, not proved bounded by this scanner. Actual emulator bus trace required."
+}
