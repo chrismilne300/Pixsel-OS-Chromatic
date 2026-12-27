@@ -1,0 +1,14 @@
+GitHub hosted run 52146503464 job 161247284886 success; research commit 5812c0188a28362c0ac3726fd769e91c53662270
+2026-12-27T17:39:42.5438657Z BLUERETRO_COMMIT=e1a9831a875f5313a923160a1379a7ebbfaa2b11
+2026-12-27T17:39:42.5442148Z ESP_IDF_COMMIT=e0991facf5ecb362af6aac1fae972139eb38d2e4
+2026-12-27T17:39:44.8518850Z cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-12-27T17:39:44.8881444Z R09_BLUERETRO_SOURCE_GATE_PASS files=20 prior_files=7
+2026-12-27T17:39:47.1666944Z R09_BLUERETRO_OLD_MAP_WITNESS mapped=4 select_mask=40000000 start_mask=00010000 expected_select=00200000 expected_start=00100000
+2026-12-27T17:39:47.1686254Z R09_BLUERETRO_NEUTRAL_WITNESS consumed=2 calibration_x=-127 released_x=-127
+2026-12-27T17:39:47.1702359Z R09_BLUERETRO_CANDIDATE_PASS descriptor_bytes=55 generic_states=256 payload_bytes=3 report_id=1
+2026-12-27T17:39:47.1727676Z R09_RECEIVER_GATE_PASS local_only_drop blocked; independent proof required; stale epochs, stop/drain, send failure, link loss, unsolicited prime reply blocked
+2026-12-27T17:39:47.2212093Z /tmp/chr-r09-bt-lx3b3bkw/adapter/wired/genesis.c:598:49: warning: taking address of packed member of ‘struct genesis_map’ may result in an unaligned pointer value [-Waddress-of-packed-member]
+2026-12-27T17:39:48.0359104Z R09B_MD_OLD_AXIS_DIRECTION_FAIL_WITNESS generic_x=127 native_output_unchanged=1
+2026-12-27T17:39:48.0361848Z R09B_MD_HAT_PASS descriptor_bytes=70 payload_bytes=2 states=256 native_shadow_words=768 first_active_no_axis_cal=1 final_neutral=1
+2026-12-27T17:39:48.3119296Z R09_ESP_IDF_CANDIDATE_PASS parse_free_iterations=32 descriptor_bytes=55 payload_bytes=3 report_id=1
+2026-12-27T17:39:48.3129117Z R09B_ESP_IDF_MD_HAT_PASS parse_free_iterations=32 descriptor_bytes=70 payload_bytes=2 report_id=1

@@ -4,12 +4,17 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Current checkpoint: CHR-R01 (27 December 2026)
+## Research checkpoint: CHR-R09 (27 December 2026)
+
+- [CHR-R09 parallel qualification and R10 handover](docs/CHR-R09_PARALLEL_QUALIFICATION.md)
+- [CHR-R08 atomic snapshot and memory qualification](docs/CHR-R08_ATOMIC_SNAPSHOT_AND_MEMORY_QUALIFICATION.md)
+
+### Original research baseline
 
 - [Research baseline, evidence, upstream sources and qualification plan](docs/CHR-R01_RESEARCH_BASELINE.md)
 - [Development department startup prompt](docs/CHR-R01_START_PROMPT.md)
 
-**No custom firmware implemented or tested yet.** The above files capture research, third-party demonstrations and proposed engineering, not tested Pixsel functionality. The original firmware, EverDrive cart/SD and other project baselines remain protected.
+**Offline source builds, research RTL, host diagnostics and CI tests only.** The reports distinguish measured offline results from unqualified hardware behavior. No custom firmware or mapper commands have been run on Chris's console, no pairing or live save changes. Original firmware recovery, EverDrive cart/SD and other project baselines remain protected. This development branch is not a release.
 
 ## Priorities
 

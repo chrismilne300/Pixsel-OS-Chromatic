@@ -1,0 +1,17 @@
+Local offline host run, 27 December 2026
+cc (Debian 14.2.0-19) 14.2.0
+ASAN_OPTIONS=detect_leaks=0 python tools/chr_r09_bluetooth_repro.py upstream --idf idf --staged-root ../..
+Exit 0; sanitizer alignment disabled for unaligned upstream word loads.
+R09_BLUERETRO_SOURCE_GATE_PASS files=20 prior_files=7
+R09_BLUERETRO_OLD_MAP_WITNESS mapped=4 select_mask=40000000 start_mask=00010000 expected_select=00200000 expected_start=00100000
+R09_BLUERETRO_NEUTRAL_WITNESS consumed=2 calibration_x=-127 released_x=-127
+R09_BLUERETRO_CANDIDATE_PASS descriptor_bytes=55 generic_states=256 payload_bytes=3 report_id=1
+R09_RECEIVER_GATE_PASS local_only_drop blocked; independent proof required; stale epochs, stop/drain, send failure, link loss, unsolicited prime reply blocked
+/tmp/chr-r09-bt-yl3t87_w/adapter/wired/genesis.c: In function ‘genesis_twh_gen_turbo_mask’:
+/tmp/chr-r09-bt-yl3t87_w/adapter/wired/genesis.c:598:49: warning: taking address of packed member of ‘struct genesis_map’ may result in an unaligned pointer value [-Waddress-of-packed-member]
+  598 |     wired_gen_turbo_mask_btns16_neg(wired_data, &map_mask->twh_buttons, genesis_twh_btns_mask);
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~
+R09B_MD_OLD_AXIS_DIRECTION_FAIL_WITNESS generic_x=127 native_output_unchanged=1
+R09B_MD_HAT_PASS descriptor_bytes=70 payload_bytes=2 states=256 native_shadow_words=768 first_active_no_axis_cal=1 final_neutral=1
+R09_ESP_IDF_CANDIDATE_PASS parse_free_iterations=32 descriptor_bytes=55 payload_bytes=3 report_id=1
+R09B_ESP_IDF_MD_HAT_PASS parse_free_iterations=32 descriptor_bytes=70 payload_bytes=2 report_id=1
