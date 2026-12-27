@@ -1,0 +1,30 @@
+name: CHR-R10 MD integrated host and link-only
+on:
+  push:
+    branches: [dev/chr-r10]
+    paths:
+      - '.github/workflows/chr-r10-md.yml'
+      - 'tools/chr_r10_md_build.py'
+      - 'research/chr_r10_md/**'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Disconnected ESP32 link-only measurement
+        run: |
+          set -euo pipefail
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -e CHR_R07_PROFILE=ble-size -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            python /research/tools/chr_r10_md_build.py /research /tmp/r10.sh
+            bash /tmp/r10.sh
+          '
