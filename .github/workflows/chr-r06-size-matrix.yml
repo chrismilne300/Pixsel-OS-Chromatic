@@ -1,0 +1,35 @@
+name: CHR-R06 compiler size and asset inventory
+on:
+  push:
+    branches: [dev/chr-r06]
+    paths:
+      - '.github/workflows/chr-r06-size-matrix.yml'
+      - 'tools/chr_r06_size_matrix.sh'
+      - 'tools/chr_r06_asset_inventory.py'
+permissions:
+  contents: read
+jobs:
+  measure:
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [stock-debug, stock-size, ble-size]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Measure in disposable container
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          set -euo pipefail
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -e CHR_R06_PROFILE="$PROFILE" -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            bash /research/tools/chr_r06_size_matrix.sh
+          '
