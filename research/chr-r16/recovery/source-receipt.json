@@ -1,0 +1,111 @@
+{
+  "stage": "CHR-R16",
+  "date": "2026-12-27",
+  "scope": "source retrieval and LF-normalized equality only; no target source executed and no physical device",
+  "pins": {
+    "TXTReaderGB": "b473b93aa8e83988a23dc35e83aa2093d51cf00b",
+    "VGM_player": "d2c30b2cce92fdbeaf2dba5d71d92f8633c505ff"
+  },
+  "comparison": [
+    {
+      "path": "src/pff.c",
+      "txt": "c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5",
+      "vgm": "fbe6c3791db90730ae21e52cecaf73a72df16f46",
+      "lf_equal": true,
+      "txtlen": 48693,
+      "vgmlen": 47516
+    },
+    {
+      "path": "include/pff.h",
+      "txt": "78e9e50cc34730cf13a52c9f6503fae042fb7709",
+      "vgm": "fc64eb9106a01850ee51539d30e4bd6227e5edd0",
+      "lf_equal": true,
+      "txtlen": 4851,
+      "vgmlen": 4704
+    },
+    {
+      "path": "include/pffconf.h",
+      "txt": "2146c201173afe7cba8cb82a4ac3193419e6daca",
+      "vgm": "569138896fe87d929eb4f8d35f8ec1be201f69f6",
+      "lf_equal": true,
+      "txtlen": 1909,
+      "vgmlen": 1852
+    },
+    {
+      "path": "include/diskio.h",
+      "txt": "a1430d17b7ce0d158a9b8b205c633b4d823e4825",
+      "vgm": "9590c98847d599a8d5b52fce0dfa9331c119a895",
+      "lf_equal": true,
+      "txtlen": 1108,
+      "vgmlen": 1066
+    },
+    {
+      "path": "src/gb/everdrivex/diskio.c",
+      "txt": "66f6cf8b989c805ce62aa7c29230258c4d42e884",
+      "vgm": "9bebdc173c953fc6964418a775b402cb0c93ed52",
+      "lf_equal": true,
+      "txtlen": 8934,
+      "vgmlen": 8670
+    },
+    {
+      "path": "src/gb/everdrivex/spi.c",
+      "txt": "c4c1b910e6a1cf5c981ec38586e4d206570a088d",
+      "vgm": "5c6afd97e889bb8e78e28c69488590604b2074fc",
+      "lf_equal": true,
+      "txtlen": 331,
+      "vgmlen": 315
+    },
+    {
+      "path": "include/gb/everdrivex/spi.h",
+      "txt": "f9ac5dda32e99d7fee1a72701ab81ee94199e30b",
+      "vgm": "f9ecaf7f8a47c35603886fdaa453783d888cee7e",
+      "lf_equal": true,
+      "txtlen": 979,
+      "vgmlen": 945
+    },
+    {
+      "path": "include/gb/everdrivex/everdrivex.h",
+      "txt": "9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0",
+      "vgm": "f61b23a7b3b569237e3ef3588d74bbd32ceb32f4",
+      "lf_equal": true,
+      "txtlen": 629,
+      "vgmlen": 606
+    },
+    {
+      "path": "src/gb/ezflashjr/diskio.c",
+      "txt": "27496c695604535811ab7da30cdb4f964559f30d",
+      "vgm": "2af7712e81d4fdc62f73027223ed7bcf1950cc1d",
+      "lf_equal": true,
+      "txtlen": 2885,
+      "vgmlen": 2781
+    },
+    {
+      "path": "include/gb/ezflashjr/ezflashjr.h",
+      "txt": "e3c76e2b8ef1bc529ae9423b296292cf79c9fc3d",
+      "vgm": "fbc7d64a4ecc227cd3a4a98aa97e8564e9c766be",
+      "lf_equal": true,
+      "txtlen": 2455,
+      "vgmlen": 2395
+    }
+  ],
+  "additional": [
+    {
+      "source": "untoxa/VGM_player",
+      "revision": "d2c30b2cce92fdbeaf2dba5d71d92f8633c505ff",
+      "path": "include/gg/everdrive/everdrive.h",
+      "blob": "48fe1ddd5380df0e606c4e00265513cd7e312b6f"
+    },
+    {
+      "source": "maniaco007/MGR-GB-OS",
+      "revision": "07189ff481963aeff6cb0c3d738d89ce786f8f26",
+      "path": "README.en.md",
+      "blob": "cba537db38f2b913cd06da84703b6d6a6e3c384a"
+    },
+    {
+      "source": "maniaco007/MGR-GB-OS",
+      "revision": "07189ff481963aeff6cb0c3d738d89ce786f8f26",
+      "path": "LICENCA.md",
+      "blob": "b13ccd89f3e6fb0b28955049df171bea14120f34"
+    }
+  ]
+}
