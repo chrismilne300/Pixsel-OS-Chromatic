@@ -1,0 +1,59 @@
+# CHR-R03 host execution receipt (2026-12-27)
+Python 3.12.16
+gcc (Debian 14.2.0-19) 14.2.0
+git version 2.56.1
+
+test_bulk_out_even_empty_rejected (__main__.Tests.test_bulk_out_even_empty_rejected) ... ok
+test_bus_state_and_unknown_rejected (__main__.Tests.test_bus_state_and_unknown_rejected) ... ok
+test_capture_limits (__main__.Tests.test_capture_limits) ... ok
+test_dtr_rts_all_values_rejected (__main__.Tests.test_dtr_rts_all_values_rejected) ... ok
+test_get_line_coding (__main__.Tests.test_get_line_coding) ... ok
+test_incomplete_capture (__main__.Tests.test_incomplete_capture) ... ok
+test_incomplete_control (__main__.Tests.test_incomplete_control) ... ok
+test_invalid_reply (__main__.Tests.test_invalid_reply) ... ok
+test_malformed_setup (__main__.Tests.test_malformed_setup) ... ok
+test_no_payload (__main__.Tests.test_no_payload) ... ok
+test_no_video_mixing (__main__.Tests.test_no_video_mixing) ... ok
+test_other_control_rejected (__main__.Tests.test_other_control_rejected) ... ok
+test_read_only_payload (__main__.Tests.test_read_only_payload) ... ok
+test_set_line_coding_rejected (__main__.Tests.test_set_line_coding_rejected) ... ok
+test_setup_decode (__main__.Tests.test_setup_decode) ... ok
+test_signal_type (__main__.Tests.test_signal_type) ... ok
+test_split_hash (__main__.Tests.test_split_hash) ... ok
+test_truth_table (__main__.Tests.test_truth_table) ... ok
+test_wrong_endpoint (__main__.Tests.test_wrong_endpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.002s
+
+OK
+
+test_bad_shape (__main__.Test.test_bad_shape) ... ok
+test_duplicate (__main__.Test.test_duplicate) ... ok
+test_invalid (__main__.Test.test_invalid) ... ok
+test_missing_port_not_fabricated (__main__.Test.test_missing_port_not_fabricated) ... ok
+test_observed (__main__.Test.test_observed) ... ok
+test_player_number_not_fixed (__main__.Test.test_player_number_not_fixed) ... ok
+test_unplugged (__main__.Test.test_unplugged) ... ok
+test_wrong_platform (__main__.Test.test_wrong_platform) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+
+Inventory unavailable: Windows only; no enumeration performed
+non-Windows enumeration exit=1
+
+lab18n_map_sha256=207597e6bae300a957f5af3a9eb9e90ec689111e38da8a71bf91c1c6d511dd19
+PASS: exact Lab18N descriptor classified PAD by pinned BlueRetro parser
+map_bytes=41 report_id=1 payload_bytes=3 usages=3
+PASS: 8 buttons offset 0; signed X offset 8; signed Y offset 16; ID 2 absent
+PASS: parser report freed; no Bluetooth or physical test performed
+
+shell syntax exit=0
+
+6fe5398bd9f54de696c394c9a34060f7905a2efefa712f386631ce145f5debbc  chr-r03/diagnostics/chr_r03_blueretro_parser_repro.py
+57f444da188a88b07b8211f030901a7a1ae57c3d0dba4759c87964a6427f52e7  chr-r03/diagnostics/chr_r03_cdc_model.py
+8a7358f823cfb02a1037e4f08ec340a37fd9d3c13b8465fb4021e1a2040e8101  chr-r03/diagnostics/chr_r03_windows_inventory.py
+7a5ab8cfe9dc7917dd49c168de6cbfb6dde1eb5a75f21b042dc6d43faf79531d  chr-r03/tools/chr_r03_build_only.sh

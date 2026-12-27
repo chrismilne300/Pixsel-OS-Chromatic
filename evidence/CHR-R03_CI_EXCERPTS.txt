@@ -1,0 +1,57 @@
+CHR-R03 selected actual GitHub Actions log lines; not complete logs.
+Run: https://github.com/chrismilne300/Pixsel-OS-Chromatic/actions/runs/52131877054
+Commit: 6672ccbce11b4c14cf646db6cab96abc9834f7df
+
+=== Job 161200416010 (stock — FAILURE at lock gate) ===
+2026-12-27T15:42:29.7869606Z Digest: sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+2026-12-27T15:42:33.7455645Z ESP-IDF v5.3
+2026-12-27T15:42:34.5625653Z STOCK_MCU_COMMIT=63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+2026-12-27T15:42:36.3992364Z NOTICE: Current idf-component-manager default lock file version is 1.0.0, but found 2.0.0 in /tmp/tmp.z58vXExTcZ/project/dependencies.lock. Recreating lock file with the current version.
+2026-12-27T15:42:36.4000287Z Manifest files have changed, solving dependencies.
+2026-12-27T15:42:36.5861028Z Processing 2 dependencies:
+2026-12-27T15:42:36.5868063Z [2/2] lvgl/lvgl (8.4.0)
+2026-12-27T15:43:08.6355214Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:20.2700435Z mcu_fw.bin binary size 0xbeb10 bytes. Smallest app partition is 0x100000 bytes. 0x414f0 bytes (26%) free.
+2026-12-27T15:45:21.1305514Z mcu_fw.bin binary size 0xbeb10 bytes. Smallest app partition is 0x100000 bytes. 0x414f0 bytes (26%) free.
+2026-12-27T15:45:21.1501266Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:21.4080405Z Total image size: 780960 bytes (.bin may be padded larger)
+2026-12-27T15:45:21.4817435Z DEPENDENCIES_LOCK_BEFORE=f82d0aa8d5404d1cd3042cb569bdaf8a6e3638cf7e23951252bdd8b0f7ef2f08
+2026-12-27T15:45:21.4818675Z DEPENDENCIES_LOCK_AFTER=dbb24081fad51227b850683a1a4b19436f3c19df894c7a16988ed5cec61da9e3
+2026-12-27T15:45:22.4955563Z ##[error]Process completed with exit code 1.
+
+=== Job 161200416119 (hid-device — SUCCESS) ===
+2026-12-27T15:42:39.2727735Z Digest: sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+2026-12-27T15:42:43.0933450Z ESP-IDF v5.3
+2026-12-27T15:42:43.6238081Z STOCK_SAMPLE=esp_hid_device
+2026-12-27T15:43:15.0568268Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:37.6251331Z esp_hid_device.bin binary size 0xe45f0 bytes. Smallest app partition is 0x177000 bytes. 0x92a10 bytes (39%) free.
+2026-12-27T15:45:38.4585575Z esp_hid_device.bin binary size 0xe45f0 bytes. Smallest app partition is 0x177000 bytes. 0x92a10 bytes (39%) free.
+2026-12-27T15:45:38.4599877Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:38.7609737Z Total image size: 935296 bytes (.bin may be padded larger)
+2026-12-27T15:45:38.8238026Z c75f9a9e99fe424b33d2f455e42ad8191798c97ea1a09684b360712da9740fce  build/bootloader/bootloader.bin
+2026-12-27T15:45:38.8257918Z 361979d23f67b443c520ebe15ac243c45ba3d4b10878e9e307f0f00c57fcee2a  build/bootloader/bootloader.elf
+2026-12-27T15:45:38.8293195Z c777e20ccdd66b3a51b9be5edb176516df76c602b515086db34c0a632c69bcf5  build/bootloader/bootloader.map
+2026-12-27T15:45:38.8323361Z 36c13784e56e7995ee7b0ddd16e90b92a33f3d8776b8485fdd3bb64f13306dbb  build/esp_hid_device.bin
+2026-12-27T15:45:38.8664505Z 0373403a5948bf040436c616dda0eeaaf0781e79281c845f5a71a443e9c3c74c  build/esp_hid_device.elf
+2026-12-27T15:45:38.9027089Z 76680b23e3f4283cbb742307bb4656492f9f1c2880b00e8eb0641e6c6a0b713d  build/esp_hid_device.map
+2026-12-27T15:45:38.9028699Z 5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a  build/partition_table/partition-table.bin
+2026-12-27T15:45:38.9031727Z BUILD_ONLY_PASS mode=hid-device idf=e0991facf5ecb362af6aac1fae972139eb38d2e4
+
+=== Job 161200416703 (hid-host — SUCCESS) ===
+2026-12-27T15:42:24.1677396Z Digest: sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+2026-12-27T15:42:30.8687685Z ESP-IDF v5.3
+2026-12-27T15:42:31.4024955Z STOCK_SAMPLE=esp_hid_host
+2026-12-27T15:43:02.7803882Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:25.4725534Z esp_hid_host.bin binary size 0xe5cc0 bytes. Smallest app partition is 0x177000 bytes. 0x91340 bytes (39%) free.
+2026-12-27T15:45:26.2962734Z esp_hid_host.bin binary size 0xe5cc0 bytes. Smallest app partition is 0x177000 bytes. 0x91340 bytes (39%) free.
+2026-12-27T15:45:26.3212832Z Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+2026-12-27T15:45:26.6234060Z Total image size: 941132 bytes (.bin may be padded larger)
+2026-12-27T15:45:26.6877362Z 5ab2b907eb085d028facb5630ce90b6f665a4f347ef9d9cc6fa3017eb9578b4c  build/bootloader/bootloader.bin
+2026-12-27T15:45:26.6900293Z ce93fcb4d6099982917daaf2691707cc417b1f499b247f9ef11f03f62756fb7b  build/bootloader/bootloader.elf
+2026-12-27T15:45:26.6926090Z c777e20ccdd66b3a51b9be5edb176516df76c602b515086db34c0a632c69bcf5  build/bootloader/bootloader.map
+2026-12-27T15:45:26.6965967Z 3c750c4334187ab3a2e48327cfa735d710b95c10f6d7c698b424879db9bc43bb  build/esp_hid_host.bin
+2026-12-27T15:45:26.7311751Z 3987065191b0deb2cafdcd9fbc0e3e33846b4823a742a6f745ac99d5ce78e6b0  build/esp_hid_host.elf
+2026-12-27T15:45:26.7678145Z 8f5685334a46d24c37a635ec12fc3a63ead20e655b0e4031109fbb4afb83b077  build/esp_hid_host.map
+2026-12-27T15:45:26.7681337Z 5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a  build/partition_table/partition-table.bin
+2026-12-27T15:45:26.7682760Z BUILD_ONLY_PASS mode=hid-host idf=e0991facf5ecb362af6aac1fae972139eb38d2e4
+
