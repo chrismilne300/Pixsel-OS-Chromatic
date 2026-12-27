@@ -1,0 +1,65 @@
+CHR-R09 file digest CI — run 52145463564 job 161243929551, source 3e08ef4797d9b31ec96f93915b48d4a8d594928d
+2026-12-27T17:31:10.0643928Z Python 3.12.3
+2026-12-27T17:31:10.0662535Z diagnostics/chr_r02_sector_model.py: OK
+2026-12-27T17:31:10.0675899Z diagnostics/chr_r06_fat32_model.py: OK
+2026-12-27T17:31:10.1105444Z test_bad_token (__main__.Tests.test_bad_token) ... ok
+2026-12-27T17:31:10.1109317Z test_busy_timeout (__main__.Tests.test_busy_timeout) ... ok
+2026-12-27T17:31:10.1111682Z test_cache_not_poisoned (__main__.Tests.test_cache_not_poisoned) ... ok
+2026-12-27T17:31:10.1113750Z test_corrupt_crc (__main__.Tests.test_corrupt_crc) ... ok
+2026-12-27T17:31:10.1115618Z test_corrupt_payload (__main__.Tests.test_corrupt_payload) ... ok
+2026-12-27T17:31:10.1117960Z test_crc_reference (__main__.Tests.test_crc_reference) ... ok
+2026-12-27T17:31:10.1119708Z test_extra_data (__main__.Tests.test_extra_data) ... ok
+2026-12-27T17:31:10.1121367Z test_lba_bounds (__main__.Tests.test_lba_bounds) ... ok
+2026-12-27T17:31:10.1123291Z test_pair_disagreement (__main__.Tests.test_pair_disagreement) ... ok
+2026-12-27T17:31:10.1129121Z test_read_fresh_cannot_use_cache (__main__.Tests.test_read_fresh_cannot_use_cache) ... ok
+2026-12-27T17:31:10.1131564Z test_reject_write_command (__main__.Tests.test_reject_write_command) ... ok
+2026-12-27T17:31:10.1134135Z test_same_fixture_rejected (__main__.Tests.test_same_fixture_rejected) ... ok
+2026-12-27T17:31:10.1136441Z test_sdsc_collision_prevented (__main__.Tests.test_sdsc_collision_prevented) ... ok
+2026-12-27T17:31:10.1138907Z test_slice_bounds (__main__.Tests.test_slice_bounds) ... ok
+2026-12-27T17:31:10.1151046Z test_token_timeout (__main__.Tests.test_token_timeout) ... ok
+2026-12-27T17:31:10.1156093Z test_truncated (__main__.Tests.test_truncated) ... ok
+2026-12-27T17:31:10.1158287Z test_verified_pair (__main__.Tests.test_verified_pair) ... ok
+2026-12-27T17:31:10.1159850Z test_wrong_lba (__main__.Tests.test_wrong_lba) ... ok
+2026-12-27T17:31:10.1190075Z Ran 20 tests in 0.006s
+2026-12-27T17:31:10.1191358Z OK
+2026-12-27T17:31:10.1622648Z test_bad_entry (__main__.Tests.test_bad_entry) ... ok
+2026-12-27T17:31:10.1633582Z test_bad_geometries (__main__.Tests.test_bad_geometries) ... ok
+2026-12-27T17:31:10.1637716Z test_bad_short_name (__main__.Tests.test_bad_short_name) ... ok
+2026-12-27T17:31:10.1639252Z test_budget (__main__.Tests.test_budget) ... ok
+2026-12-27T17:31:10.1643209Z test_capacity (__main__.Tests.test_capacity) ... ok
+2026-12-27T17:31:10.1646672Z test_cross_cluster (__main__.Tests.test_cross_cluster) ... ok
+2026-12-27T17:31:10.1651580Z test_deleted_lfn_label (__main__.Tests.test_deleted_lfn_label) ... ok
+2026-12-27T17:31:10.1655454Z test_duplicate (__main__.Tests.test_duplicate) ... ok
+2026-12-27T17:31:10.1670066Z test_invalid_links (__main__.Tests.test_invalid_links) ... ok
+2026-12-27T17:31:10.1672006Z test_kind_required (__main__.Tests.test_kind_required) ... ok
+2026-12-27T17:31:10.1675031Z test_mbr (__main__.Tests.test_mbr) ... ok
+2026-12-27T17:31:10.1679643Z test_mirror_disagree (__main__.Tests.test_mirror_disagree) ... ok
+2026-12-27T17:31:10.1681589Z test_other_format (__main__.Tests.test_other_format) ... ok
+2026-12-27T17:31:10.1684367Z test_pair_disagree (__main__.Tests.test_pair_disagree) ... ok
+2026-12-27T17:31:10.1688438Z test_superfloppy (__main__.Tests.test_superfloppy) ... ok
+2026-12-27T17:31:10.1710197Z Ran 15 tests in 0.007s
+2026-12-27T17:31:10.1711453Z OK
+2026-12-27T17:31:10.2158124Z test_agreed_wrong_payload (__main__.Tests.test_agreed_wrong_payload) ... ok
+2026-12-27T17:31:10.2209610Z test_bad_links (__main__.Tests.test_bad_links) ... ok
+2026-12-27T17:31:10.2215145Z test_corrupted_root_pair (__main__.Tests.test_corrupted_root_pair) ... ok
+2026-12-27T17:31:10.2225666Z test_digest (__main__.Tests.test_digest) ... ok
+2026-12-27T17:31:10.2231219Z test_directory (__main__.Tests.test_directory) ... ok
+2026-12-27T17:31:10.2236986Z test_duplicate (__main__.Tests.test_duplicate) ... ok
+2026-12-27T17:31:10.2239689Z test_fresh_fixture_required (__main__.Tests.test_fresh_fixture_required) ... ok
+2026-12-27T17:31:10.2248929Z test_hidden_root_chain_crosslink (__main__.Tests.test_hidden_root_chain_crosslink) ... ok
+2026-12-27T17:31:10.2256374Z test_hidden_root_chain_cycle (__main__.Tests.test_hidden_root_chain_cycle) ... ok
+2026-12-27T17:31:10.2267441Z test_ignored_volume_entry (__main__.Tests.test_ignored_volume_entry) ... ok
+2026-12-27T17:31:10.2278769Z test_mbr_fragmented (__main__.Tests.test_mbr_fragmented) ... ok
+2026-12-27T17:31:10.2282270Z R09_FILE_DIGEST_PASS Receipt(bytes_read=1103, digest='a2b9f0ec7402afcbe19ecc5728f692137c91d79e22c13e324c2941e8e18e2e29', clusters=3, data_sectors=3, read_pairs=19)
+2026-12-27T17:31:10.2291889Z test_mirror_disagreement (__main__.Tests.test_mirror_disagreement) ... ok
+2026-12-27T17:31:10.2293770Z test_missing (__main__.Tests.test_missing) ... ok
+2026-12-27T17:31:10.2301119Z test_missing_sector (__main__.Tests.test_missing_sector) ... ok
+2026-12-27T17:31:10.2312074Z test_paired_payload_disagreement (__main__.Tests.test_paired_payload_disagreement) ... ok
+2026-12-27T17:31:10.2319561Z test_reserved_cluster_high_bits (__main__.Tests.test_reserved_cluster_high_bits) ... ok
+2026-12-27T17:31:10.2332715Z test_size_limits (__main__.Tests.test_size_limits) ... ok
+2026-12-27T17:31:10.2343739Z test_slack_excluded (__main__.Tests.test_slack_excluded) ... ok
+2026-12-27T17:31:10.2353560Z test_superfloppy (__main__.Tests.test_superfloppy) ... ok
+2026-12-27T17:31:10.2367661Z test_target_in_later_root_cluster (__main__.Tests.test_target_in_later_root_cluster) ... ok
+2026-12-27T17:31:10.2378171Z test_two_sector_clusters (__main__.Tests.test_two_sector_clusters) ... ok
+2026-12-27T17:31:10.2382532Z Ran 21 tests in 0.023s
+2026-12-27T17:31:10.2383896Z OK
