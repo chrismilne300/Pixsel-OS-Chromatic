@@ -1,0 +1,28 @@
+name: CHR-R04 stock strict dependency experiment
+on:
+  push:
+    branches: [dev/chr-r04]
+    paths:
+      - '.github/workflows/chr-r04-stock-strict.yml'
+      - 'tools/chr_r04_stock_strict.sh'
+permissions:
+  contents: read
+jobs:
+  strict-stock:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build strict stock candidate on hosted runner only
+        run: |
+          set -euo pipefail
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            bash /research/tools/chr_r04_stock_strict.sh
+          '
