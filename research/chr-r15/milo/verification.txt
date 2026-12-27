@@ -1,0 +1,6 @@
+home 0x93
+menu 0x99
+font source offset 47522
+sample A {'index': 162, 'bytes_hex': 'efefd7d7d7d7bbbb83837d7d7d7dffff', 'palette_indices': {3: 48, 0: 16}} exact source offset 0xb9c2
+A0-FF source offset 0xb9a2 size 1536 sha256 4da1f1b32b31b7b4adc69135705a9ccd8f36828d8e0805b22f728daeaa7bb31c
+Program is running, use 'interrupt' to stop execution.
