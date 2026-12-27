@@ -1,0 +1,32 @@
+name: CHR-R10 Kaico bounded byte provenance
+on:
+  push:
+    branches: [dev/chr-r10]
+    paths:
+      - '.github/workflows/chr-r10-kaico-provenance.yml'
+      - 'tools/chr_r10_kaico_provenance.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          t="$(mktemp -d)"
+          trap 'rm -rf "$t"' EXIT
+          test "$(git hash-object tools/chr_r06_kaico_inventory.py)" = 43d821956bbd72fb7273087cdf26c7fa54f0529b
+          test "$(git hash-object tools/chr_r07_kaico_static.py)" = 34561e56565d34c5cb30721948e26c228b38bdbe
+          test "$(git hash-object tools/chr_r08_kaico_cfg.py)" = 292aad53a7954515574c2e275bad255635232e5c
+          test "$(git hash-object tools/chr_r09_kaico_dataflow.py)" = f90c5b9b371656d999ea74fd40d353a2bab185a0
+          git clone --no-checkout --filter=blob:none https://github.com/gbdev/gb-opcodes.git "$t/opcodes"
+          git -C "$t/opcodes" checkout --detach 376f61c86fdac2048f7ce5fe838ae756b306017e
+          echo "R10_OPCODES_COMMIT=$(git -C "$t/opcodes" rev-parse HEAD)"
+          test "$(git hash-object "$t/opcodes/Opcodes.json")" = 6d5e4f309252ce6fa6b0716738ffdd5a1501747d
+          python3 --version
+          python3 tools/chr_r10_kaico_provenance.py "$t/opcodes/Opcodes.json"
