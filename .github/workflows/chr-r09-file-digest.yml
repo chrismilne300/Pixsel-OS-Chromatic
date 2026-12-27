@@ -1,0 +1,26 @@
+name: CHR-R09 verified fixture file digest
+on:
+  push:
+    branches: [dev/chr-r09]
+    paths:
+      - 'diagnostics/chr_r09_file_digest.py'
+      - '.github/workflows/chr-r09-file-digest.yml'
+permissions:
+  contents: read
+jobs:
+  file-digest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact inherited source and fixture tests only
+        run: |
+          set -euo pipefail
+          python3 --version
+          echo "ea4de4badaa48390fcdde8d0c12b0c7e4566dfaf8a29eb1e3bbdc862cd13459d  diagnostics/chr_r02_sector_model.py" | sha256sum -c -
+          echo "739a9025a12b897c7646aec5e3c1696e43ec8cf09d763ace401689e0e039c806  diagnostics/chr_r06_fat32_model.py" | sha256sum -c -
+          python3 diagnostics/chr_r02_sector_model.py
+          python3 diagnostics/chr_r06_fat32_model.py
+          python3 diagnostics/chr_r09_file_digest.py
