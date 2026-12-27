@@ -24,3 +24,17 @@ Kaico advertises the GB/GBC Flashmaster ED Pro as a microSD-based cart supportin
 - https://www.spaziotechitalia.it/2022/02/08/recensione-ky-edgbs-pro-clone-cinese-low-cost-everdrive-game-boy/ (different variant, third-party account)
 
 Status: inventory observed; USB enumeration not tested; Kaico register compatibility and microSD access NOT QUALIFIED. Firmware versions align with CHR-R01 source/release version labels, but build reproducibility and restoration not yet proven.
+
+## CHR-R02B — Kaico System Information screen (owner photo)
+Observed 27 December 2026:
+- CPLD Version: 1
+- BIOS Version: 1
+- OS Version: 1
+- System Type: GBC
+- ASM Date: 16.12.2016; ASM Time: 2:14:28 (displayed metadata only; not independently verified manufacturing date).
+
+The exact displayed software versions are now known. They are consistent with an earlier EDGB-style product rather than evidence of an official X-series X7. Stone Age Gamer lists X-series OS 1.00 as an August 2017 release and directs original EDGB users to separate legacy resources; historic reports of different KY-branded cards describe modified original EDGB OS 1. These facts do not prove identity of the cart logic or any register map. Searched for publicly documented original-EDGB SPI access and did not establish a verified Kaico-specific driver or safe register mapping. Do not load any original or X-series OS on the Kaico. Its exact PCB/CPLD implementation, physical SD access, and restore behavior remain unqualified.
+
+Next gate A: stock Chromatic USB enumeration with the cartridge absent (remove only when powered off, no pending save), if owner agrees. Device Manager observation only; no update tool, port opening, mounted storage, or cartridge commands. Bluetooth offline work remains independent.
+
+Additional reference: https://stoneagegamer.com/everdrive-gb-downloads.html (original vs X-series distinction and historical release chronology).
