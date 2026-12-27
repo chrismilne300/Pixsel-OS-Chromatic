@@ -40,9 +40,14 @@ file-transfer implementation.
 
 ## Reproduce in host-only environment (Python 3, Pillow, compatible C compiler)
 Acquire the pinned SameBoy checkout from the official repository, verify blobs
-against the manifest (or use the checked source directory here), and from this folder:
+against the manifest (or use the checked source directory here), and from this folder, recover the three exact previous files from the R12 commit above. The following commands assume a local checkout containing that commit:
 ```sh
 # local host only
+mkdir -p reused/source_a21 reused/evidence fresh
+for f in build_fixture.py test_sameboy.py; do
+  git show 5a0c72477563be1bc36e3b2760f0003023e5c397:research/chr-r12/romtest/source_a21/$f > reused/source_a21/$f
+done
+git show 5a0c72477563be1bc36e3b2760f0003023e5c397:research/chr-r12/romtest/evidence/sameboy-receipt.json > reused/evidence/sameboy-receipt.json
 python reused/source_a21/build_fixture.py
 python static_audit.py
 (cd sameboy-v1.0.5 && cc -shared -fPIC -O2 -DGB_INTERNAL -D_GNU_SOURCE -DGB_VERSION='"1.0.5"' -Wno-multichar -o libsameboy.so Core/*.c -lm -pthread)
