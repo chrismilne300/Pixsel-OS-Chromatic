@@ -1,0 +1,9 @@
+test_fixture_to_unqualified_handoff_discards_catalogue (__main__.R16.test_fixture_to_unqualified_handoff_discards_catalogue) ... ok
+test_vendor_hashes_are_not_a_cart_profile (__main__.R16.test_vendor_hashes_are_not_a_cart_profile) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+R16_STALE_CATALOGUE_DISCARD_PASS
+R16_VENDOR_HASH_NATIVE_MODE_PASS 6 cases
