@@ -1,0 +1,6 @@
+Source ce302cdcabf3d595d3f822ff9c93f3c56a9f4aa7; hosted run 52150206182 job 161259126999 SUCCESS. Selected genuine lines:
+2026-12-27T18:10:07.8305738Z R11_PLM01_EXACT_BLOB_GATES_PASS 3
+2026-12-27T18:10:07.8374034Z cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-12-27T18:10:07.8386994Z Python 3.12.3
+2026-12-27T18:10:08.5630773Z PASS 104 image patterns, 1490944 pixel indices, exact round trips
+2026-12-27T18:10:08.5634196Z PASS length, capacity, identical-buffer and null guards

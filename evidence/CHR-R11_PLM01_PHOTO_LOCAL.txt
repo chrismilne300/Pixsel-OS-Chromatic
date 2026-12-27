@@ -1,0 +1,2 @@
+PASS 104 image patterns, 1490944 pixel indices, exact round trips
+PASS length, capacity, identical-buffer and null guards
