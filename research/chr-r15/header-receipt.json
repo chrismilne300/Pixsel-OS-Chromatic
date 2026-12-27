@@ -1,0 +1,13 @@
+{
+  "filename": "PXR15A.gb",
+  "bytes": 32768,
+  "sha256": "0d2b983efe6643e260c3fa916d2771ad1d17d71b27f22bda0607de8a9718d6ac",
+  "header_title": "PIXSEL OS",
+  "cgb_flag": "0x0",
+  "mapper": 0,
+  "rom_size_code": 0,
+  "ram_size_code": 0,
+  "header_checksum": "0xbc",
+  "global_checksum": "0x5b1b",
+  "checks": "PASS: header, size, mapper, RAM and checksums; no claim of physical compatibility"
+}
