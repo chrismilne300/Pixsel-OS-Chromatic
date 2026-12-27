@@ -1,0 +1,25 @@
+name: CHR-R08 Kaico bounded entry-rooted code analysis
+on:
+  push:
+    branches: [dev/chr-r08]
+    paths:
+      - '.github/workflows/chr-r08-kaico-cfg.yml'
+      - 'tools/chr_r08_kaico_cfg.py'
+permissions:
+  contents: read
+jobs:
+  cfg:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          t="$(mktemp -d)"
+          trap 'rm -rf "$t"' EXIT
+          git clone --filter=blob:none https://github.com/gbdev/gb-opcodes.git "$t/opcodes"
+          echo "R08_OPCODES_COMMIT=$(git -C "$t/opcodes" rev-parse HEAD)"
+          test "$(git hash-object "$t/opcodes/Opcodes.json")" = 6d5e4f309252ce6fa6b0716738ffdd5a1501747d
+          python3 tools/chr_r08_kaico_cfg.py "$t/opcodes/Opcodes.json"
