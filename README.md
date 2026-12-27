@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R15A (27 December 2026)
+## Research checkpoint: CHR-R16 (27 December 2026)
+
+- [Read-only Kaico catalogue research and owner hardware boot receipt](docs/CHR-R16_READONLY_KAICO_CATALOGUE.md). Owner reports R15A boots on Kaico/Chromatic; Windows reports FAT32 volume 8037314560 bytes; exact on-card ROM digest unavailable.
+- [Kaico static path](docs/CHR-R16_KAICO_SD_PROTOCOL.md): SD SPI receive and game handoff identified in exact vendor archive; post-handoff register availability, safe entry/exit and exact physical ABI unqualified. No deployment.
+- [Recovered drivers](docs/CHR-R16_DRIVER_RECOVERY.md) and [nested FAT fixture tests](research/chr-r16/fs/README.md): four layouts passed, no write symbols; fail-closed policy regression passed. Real Kaico SD access not demonstrated. No firmware, device-command or save changes.
+
+## Earlier checkpoint: CHR-R15A (27 December 2026)
 
 - [Pocket Milo-based native cartridge menu prototype and tests](docs/CHR-R15_POCKET_MILO_UI_TEST.md).
 - Original 32 KiB mapper-0 monochrome GB ROM: recovered UI07Y font, frame and cursor, existing A21 primitives; five interactive status pages. SameBoy DMG and CGB compatibility tests: 76 assertions each, zero CPU cartridge/serial writes on exercised paths; actual Kaico boot and storage/transport not yet tested.
