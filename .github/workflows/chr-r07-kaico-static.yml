@@ -1,0 +1,18 @@
+name: CHR-R07 Kaico static candidate scan (data only)
+on:
+  push:
+    branches: [dev/chr-r07]
+    paths:
+      - '.github/workflows/chr-r07-kaico-static.yml'
+      - 'tools/chr_r07_kaico_static.py'
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/chr_r07_kaico_static.py
