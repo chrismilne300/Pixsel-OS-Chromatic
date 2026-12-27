@@ -1,0 +1,27 @@
+name: CHR-R11 exact Android image sender host qualification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "research/chr-r11/bluetooth/**"
+      - ".github/workflows/chr-r11-picture-sender.yml"
+permissions:
+  contents: read
+jobs:
+  sender-host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run pinned sender and bounded receiver in RAM-only host harness
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=research/chr-r11/bluetooth
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          java -version
+          cc --version | head -1
+          python3 "$d/qualify_sender.py" --work-dir "$work"
+          cc -std=c11 -Wall -Wextra -Werror -pedantic -g -fsanitize=address,undefined "$d/chr_r11_image_rx.c" "$d/test_image_rx.c" -o "$work/test_image_rx"
+          "$work/test_image_rx" "$work/palette4.bin"

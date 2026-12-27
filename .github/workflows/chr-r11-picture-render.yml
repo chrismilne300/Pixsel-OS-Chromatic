@@ -1,0 +1,37 @@
+name: CHR-R11 existing Android sender to actual LVGL host rendering
+on:
+  push:
+    branches: [dev/chr-r11]
+    paths:
+      - '.github/workflows/chr-r11-picture-render.yml'
+      - 'tools/chr_r11_lvgl_host.py'
+      - 'research/chr-r11/picture/**'
+      - 'research/chr-r11/bluetooth/**'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Existing Android packet generation then pinned LVGL host render
+        run: |
+          set -euo pipefail
+          temp="$(mktemp -d)"
+          trap 'rm -rf "$temp"' EXIT
+          python3 research/chr-r11/bluetooth/qualify_sender.py --work-dir "$temp"
+          echo "6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  $temp/palette4.bin" | sha256sum -c -
+          python3 tools/chr_r11_lvgl_host.py tools/chr_r07_size_matrix.sh "$temp/host.sh"
+          bash -n "$temp/host.sh"
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -v "$PWD:/research:ro" -v "$temp:/fixtures:ro" \
+            -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            bash /fixtures/host.sh
+          '
