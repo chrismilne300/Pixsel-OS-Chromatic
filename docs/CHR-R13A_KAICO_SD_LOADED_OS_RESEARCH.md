@@ -24,3 +24,7 @@ Prefer a separately built, original SD-resident Kaico menu or diagnostic compani
 ## Result
 
 Public community evidence supports prioritising the SD-loaded approach; exact owner compatibility remains unverified. No new code, binary, host tests, physical writes, media operations, flashing or installation performed in this addendum; previous R13 host-only tests remain the baseline. 
+
+## Additional source correction
+
+The [EverDrive GB Theme Editor](https://orangegb.com/everdrive-gb-editor/) explicitly offers both X-series and Original EverDrive GB model modes; the latter targets original OS v4 (7 June 2017) GBOS.GB. Thus the supplied search summary's X-only claim is contradicted by the tool's own documentation. The original v4 palette mode is a useful static-analysis reference, not evidence that any output is appropriate for Kaico OS v1 or a replacement menu. Do not apply its patches to owner media. No full alternative menu for the exact owner Kaico was found in the searches, which is not proof that none exists. No patched firmware downloads, tests or physical writes.
