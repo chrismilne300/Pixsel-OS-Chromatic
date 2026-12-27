@@ -1,0 +1,15 @@
+verified 2935323deb5567f414a6008047a55f5802814423 6c5cd256e93bb025a68f5a83ad9f5b3e627a4437 boot_resume.c
+BOOT_RESUME header=open_bus error=ok
+BOOT_RESUME header=open_bus error=ok
+BOOT_RESUME header=open_bus error=ok
+BOOT_RESUME header=cartridge error=fixture_error
+BOOT_RESUME header=cartridge error=ok
+BOOT_RESUME header=cartridge error=ok
+BOOT_RESUME header=cartridge error=ok
+BOOT_RESUME header=magic_trick error=ok
+BOOT_RESUME header=magic_trick error=ok
+BOOT_RESUME header=cartridge error=fixture_error
+BOOT_RESUME header=cartridge error=fixture_error
+BOOT_RESUME header=cartridge error=fixture_error
+BOOT_RESUME header=cartridge error=ok
+PASS 16 fixture scenarios: open bus, unknown, title spoof, cleanup, bounded retries

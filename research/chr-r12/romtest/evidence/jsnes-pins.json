@@ -1,0 +1,56 @@
+{
+  "repo": "bfirsh/jsnes",
+  "commit": "9a312c983be1bbb7dea5e6a6e1aafcdb9496e0cb",
+  "tag": "v1.2.1",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "package.json",
+      "blob": "e4f681168864d4ca4dda95ebcaf6d72f5aec53a9"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "13c5c83c6d0170b07e41828837841c1d078ee46a"
+    },
+    {
+      "path": "src/nes.js",
+      "blob": "4654ebb6e27ed5e198075433dab91f890ae0316a"
+    },
+    {
+      "path": "src/index.js",
+      "blob": "b69b1ff45c764e37afb0591ddda4faf145b84267"
+    },
+    {
+      "path": "src/cpu.js",
+      "blob": "4a0a40c357a8941e3d89ab6501d907a405f584ba"
+    },
+    {
+      "path": "src/ppu.js",
+      "blob": "7045cae83d738b9f5976b76a6d262bc299ec7129"
+    },
+    {
+      "path": "src/papu.js",
+      "blob": "fb545dd05597f3cc7ac0f66f64b6bb0ac01f05e2"
+    },
+    {
+      "path": "src/mappers.js",
+      "blob": "866f87a7a7709e749149c90e43b3b601ae8d0b3c"
+    },
+    {
+      "path": "src/rom.js",
+      "blob": "cfa26c86419dc1797b446b4bb5b54f137a37d2d0"
+    },
+    {
+      "path": "src/controller.js",
+      "blob": "44597281d53f3792fbcb05df89a3e3ead9fa007b"
+    },
+    {
+      "path": "src/utils.js",
+      "blob": "133d47ea4f26506596011ba95416bf9791330e53"
+    },
+    {
+      "path": "src/tile.js",
+      "blob": "ae1c872c8d06c167e15ccf911c5ad3c4bfdca56e"
+    }
+  ]
+}

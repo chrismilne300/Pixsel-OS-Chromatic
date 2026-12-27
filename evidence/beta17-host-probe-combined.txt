@@ -1,0 +1,101 @@
+Revision 1d687d20de6303ba2d55ad99300f57967600ab0d Python 3.12.16
+gcc (Debian 14.2.0-19) 14.2.0
+Copyright (C) 2024 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+1b72b0dfd1afa2057115a7bfc7374c13cea5fa5d installer/cartridge.py
+a8b73c226e589d0bc6b06cafad24b081ebe03839 installer/library.py
+3317dd4802affba9f6ddf80cd8f8e0452391d0fc installer/tests/test_cartridge.py
+f386f90ed9ec77deb3ec1c13dbf21bbff9c182ab mcu/tests/host/nes_rom_test.c
+522e1787a5fb9cc876faddd3f39c2a3bdf8258fd mcu/main/nes_rom.h
+5a5b5a67802fb8aada0bfb007a67b700d36ab9bc mcu/tests/host/core_switch_test.c
+35206c50c65332f4030e94ca9553770414958bb1 mcu/main/core_switch.c
+abaff10ff7cab07d36d1ee6c7b21ecda64119c11 mcu/main/core_switch.h
+87ae514eb7979b4c3d99a652afec74a56dad574a mcu/main/last_game.c
+f56e7622b8b3351f66613e02fa7d961f30c81bf6 mcu/main/last_game.h
+eba92eaf459f7c40775c9d33b0f179f9b5c40db2 mcu/main/cart_store.h
+0feac6227b235e148be6e569562a6b95a3f7ceac mcu/main/fpga_tx.h
+c8ae8d37c4b1eb50ebb2e949da0272f7e6910f61 mcu/components/common/rom_title.c
+ce2b1c9773f84404f20b47e49050b896a9afad3e mcu/components/common/rom_title.h
+01309adc3dd2f52f586cf3ae0448a084306bd8c0 mcu/tests/host/stubs/esp_err.h
+d4464ee282156b9347fee6e2c5b92c10de7f5426 mcu/tests/host/stubs/nvs.h
+947267b9d9befb38b8efa34ab972679dbb4c7e7a mcu/tests/host/stubs/esp_random.h
+10e7f5ced0088f0e88c4f34d5c0e25e2c6f69317 mcu/tests/host/stubs/freertos/FreeRTOS.h
+6379f5b0788c2d21c02a33b1e7918cb212e0ead6 mcu/tests/host/stubs/freertos/task.h
+PASS NES parser normal
+PASS NES parser ASan/UBSan; leak checks disabled
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=NES hop=2 pending=committed
+CORE_SWITCH target=GG next=GB_GBC hop=1 pending=committed
+PASS: durable handoff, reset consumption, no retry loops, NVS and UART failures
+EXCLUDED binary asset test test_cartridge.CartridgeTest.test_full_cart_and_names
+EXCLUDED binary asset test test_cartridge.CartridgeTest.test_more_than_ten_games_and_box_art
+EXCLUDED binary asset test test_cartridge.OwnArtTest.test_own_art_needs_its_check
+test_clean_link (test_cartridge.CartUsbReadTest.test_clean_link) ... ok
+test_damaged_lines_are_read_again (test_cartridge.CartUsbReadTest.test_damaged_lines_are_read_again) ... USB: 17 KB arrived damaged near 0x0; reading it again
+USB: 6 KB arrived damaged near 0x400; reading it again
+USB: 14 KB arrived damaged near 0x10000; reading it again
+USB: 9 KB arrived damaged near 0x10400; reading it again
+USB: 3 KB arrived damaged near 0x10400; reading it again
+USB: 1 KB arrived damaged near 0x10400; reading it again
+USB: 20 KB arrived damaged near 0x20000; reading it again
+USB: 8 KB arrived damaged near 0x21000; reading it again
+USB: 1 KB arrived damaged near 0x22000; reading it again
+USB: 16 KB arrived damaged near 0x30000; reading it again
+USB: 4 KB arrived damaged near 0x31000; reading it again
+USB: 2 KB arrived damaged near 0x32400; reading it again
+USB: 5 KB arrived damaged near 0x0; reading it again
+USB: 3 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x0; reading it again
+USB: 23 KB arrived damaged near 0x0; reading it again
+USB: 5 KB arrived damaged near 0x400; reading it again
+USB: 2 KB arrived damaged near 0x7400; reading it again
+USB: 12 KB arrived damaged near 0x10000; reading it again
+USB: 7 KB arrived damaged near 0x10800; reading it again
+USB: 20 KB arrived damaged near 0x20000; reading it again
+USB: 5 KB arrived damaged near 0x20400; reading it again
+USB: 20 KB arrived damaged near 0x30000; reading it again
+USB: 9 KB arrived damaged near 0x30400; reading it again
+USB: 3 KB arrived damaged near 0x30400; reading it again
+USB: 2 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x400; reading it again
+USB: 23 KB arrived damaged near 0x0; reading it again
+USB: 6 KB arrived damaged near 0xc00; reading it again
+USB: 14 KB arrived damaged near 0x10000; reading it again
+USB: 5 KB arrived damaged near 0x10800; reading it again
+USB: 1 KB arrived damaged near 0x12400; reading it again
+USB: 1 KB arrived damaged near 0x17800; reading it again
+USB: 17 KB arrived damaged near 0x20000; reading it again
+USB: 3 KB arrived damaged near 0x21800; reading it again
+USB: 1 KB arrived damaged near 0x21800; reading it again
+USB: 15 KB arrived damaged near 0x30000; reading it again
+USB: 5 KB arrived damaged near 0x30800; reading it again
+USB: 4 KB arrived damaged near 0x32c00; reading it again
+USB: 3 KB arrived damaged near 0x32c00; reading it again
+USB: 4 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x0; reading it again
+ok
+test_lost_ok_moves_on_in_time (test_cartridge.CartUsbReadTest.test_lost_ok_moves_on_in_time) ... ok
+test_conversion_keeps_own_game_and_rewrites_one_block (test_cartridge.CartridgeTest.test_conversion_keeps_own_game_and_rewrites_one_block) ... ok
+test_nes_and_sms_games (test_cartridge.CartridgeTest.test_nes_and_sms_games) ... ok
+test_plan_programs_without_erase_when_only_adding (test_cartridge.CartridgeTest.test_plan_programs_without_erase_when_only_adding) ... ok
+test_reads_version_1_and_own_game (test_cartridge.CartridgeTest.test_reads_version_1_and_own_game) ... ok
+test_usage_and_store_budget (test_cartridge.CartridgeTest.test_usage_and_store_budget) ... ok
+test_own_game_art_round_trip (test_cartridge.OwnArtTest.test_own_game_art_round_trip) ... ok
+test_own_game_warnings (test_cartridge.OwnGameTest.test_own_game_warnings) ... ok
+test_replace_own_game (test_cartridge.OwnGameTest.test_replace_own_game) ... ok
+test_changed_cart_is_refused (test_cartridge.WifiCartTest.test_changed_cart_is_refused) ... ok
+test_read_and_write_over_wifi (test_cartridge.WifiCartTest.test_read_and_write_over_wifi) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.270s
+
+OK

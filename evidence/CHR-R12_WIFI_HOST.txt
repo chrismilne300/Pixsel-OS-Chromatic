@@ -1,0 +1,158 @@
+MAGIC agentichunter-blip/magic-trick 1d687d20de6303ba2d55ad99300f57967600ab0d
+CJSON Espressif ESP-IDF v5.3 cJSON submodule acc76239bee01d8e9c858ae2cab296704e52d916
+SHINY twodayslate/shinyrelay f38b41dc689741e7a51eb4917077999e754c0600
+gcc (Debian 14.2.0-19) 14.2.0
+v24.24.0
+Python 3.12.16
+SOURCE_BLOB mcu/tests/host/CMakeLists.txt 231c08d16d8c0e3e054b743d509da1cb7c454441
+SOURCE_BLOB mcu/tests/host/wifi_agent_test.py 7aafa10da16956dcb4446a76ccc78fd7469f63d2
+SOURCE_BLOB mcu/tests/host/wifi_file_store_test.c 65eb637c3b4b9c3de8ad5b5faecaf24bafd506c0
+SOURCE_BLOB mcu/tests/host/wifi_http_test.c 1727e5622b715b30abc6725715ce0d2d053a3ef9
+SOURCE_BLOB mcu/tests/host/wifi_network_test.c 9aa180e33c39c4d4c9226b786a7f28ef18ae71f4
+SOURCE_BLOB mcu/tests/host/wifi_page_test.js 0315d284f63530a11e0bfd6451eb0ddb68f1d5e1
+SOURCE_BLOB mcu/main/wifi_file_store.c ee10c01f3be705e5a434d24104c688d2496a81a1
+SOURCE_BLOB mcu/main/wifi_files.c 4cebb13bb00dcd2b9c324894384d8c05b951ad2b
+SOURCE_BLOB mcu/main/wifi_files.html 3e21dffab2874177d5c892c21e16d9fb3840a761
+SOURCE_BLOB mcu/main/wifi_network.c 2312e24553df59f85c2e71ec2025807b082542bb
+SOURCE_BLOB mcu/tools/chromagic_wifi.py 797905b81e5508c74ebc6e9332e7ad276cd88f94
+SOURCE_BLOB docs/recovery.md e19763d2f8ccbf3f45be97af9abdfc54e691427a
+SOURCE_BLOB README.md 50929588f06a30c5d737b52b6f1295e0f965ff18
+SOURCE_BLOB mcu/main/wifi_file_store.h 01aa305de052172e0d7151688953c447542e9336
+SOURCE_BLOB mcu/main/wifi_network.h a648dc108e9b80f59f77968e5a2fe037b582bbe5
+SOURCE_BLOB mcu/components/common/wifi_network_types.h 5d2762d088664abb5dbb24526b78645232cfc0ac
+SOURCE_BLOB mcu/main/wifi_credentials.h 78c828c3c025540c8753aa6554970f29292ac22f
+SOURCE_BLOB mcu/main/wifi_credentials.c a4305f5ec5048d19a9edfcf29b38ee02e6b83ec7
+SOURCE_BLOB mcu/tests/host/wifi_credentials_test.c 0d278d5fb4b9b46552cce1c90ccb824c07f000f9
+SOURCE_BLOB mcu/main/wifi_words.h 5292c55d016b8ebf244a7c86152ff8befc870976
+SOURCE_BLOB mcu/main/sd_list.c 8496da0facf4832dca6bde83af021b88249a48fc
+SOURCE_BLOB mcu/main/sd_list.h d60bcf66b934e3a5b7bae54f03d22047e7873e16
+SOURCE_BLOB mcu/main/wifi_files.h a3b41ff6702f5a57dfa0bd0aef7194329698c08e
+SOURCE_BLOB mcu/components/osd/system/wifi_files_ui.h 41cb597606be3ecbf9031d6e48581f5eab00473b
+SOURCE_BLOB mcu/main/lynx_step.h 3cc13af4ab914f6cc8e5df7b2b50f93f7d207351
+SOURCE_BLOB mcu/main/core_switch.h abaff10ff7cab07d36d1ee6c7b21ecda64119c11
+SOURCE_BLOB mcu/main/sd_card.h fc108b0579a47534c613aea56602ddad9ed87649
+SOURCE_BLOB mcu/main/pc_backup.h 7ea979ed53794983deeb96bbc8ef650286ed56a5
+SOURCE_BLOB mcu/main/cart_backup.h 3e3c5c9c43f7f8f10e8f7c0d043ec664fbab5596
+SOURCE_BLOB mcu/main/cart_store.h eba92eaf459f7c40775c9d33b0f179f9b5c40db2
+SOURCE_BLOB mcu/main/diag_log.h f6f288315b2d43b6884f169fa318023cd64ab021
+SOURCE_BLOB mcu/tests/host/stubs/diskio_impl.h eda29eb71997f50e5f6f39a76e73f876cd3be396
+SOURCE_BLOB mcu/tests/host/stubs/diskio_sdmmc.h 9b6712f1e1b472fc87eecb4485c636b97f58abb7
+SOURCE_BLOB mcu/tests/host/stubs/diskio_wl.h 584c56dc1cb88a77b4a95137cb938dafa8a6f321
+SOURCE_BLOB mcu/tests/host/stubs/driver/sdmmc_host.h f12d82325b600ba74ef991b8789bc71fb3f4ad4c
+SOURCE_BLOB mcu/tests/host/stubs/driver/spi_master.h 97c973dbdfc1d798398219383eda18122153e304
+SOURCE_BLOB mcu/tests/host/stubs/driver/uart.h 0743969e9c38e194cf6a0b5463da860960855384
+SOURCE_BLOB mcu/tests/host/stubs/driver/uart_vfs.h 51d8c3281acc127f586d9ebb90387c3fd6ceb443
+SOURCE_BLOB mcu/tests/host/stubs/esp_attr.h 607db7d8e501ce995e6fad33189549272fda1a68
+SOURCE_BLOB mcu/tests/host/stubs/esp_check.h 3e97102c45a72596c802bea5a4814c4d4ee4b471
+SOURCE_BLOB mcu/tests/host/stubs/esp_console.h 71f9532433d890511494ea9b6bcbf5733523c296
+SOURCE_BLOB mcu/tests/host/stubs/esp_err.h 01309adc3dd2f52f586cf3ae0448a084306bd8c0
+SOURCE_BLOB mcu/tests/host/stubs/esp_flash.h 129083e88fbfae12924280a14ed46bf0cdf9d37d
+SOURCE_BLOB mcu/tests/host/stubs/esp_log.h b866c874ca95a334395d1ebe95c82cc956c3b1e5
+SOURCE_BLOB mcu/tests/host/stubs/esp_partition.h 093b072a9daf3139901f3a6ab87e5d68bf8a3e40
+SOURCE_BLOB mcu/tests/host/stubs/esp_random.h 947267b9d9befb38b8efa34ab972679dbb4c7e7a
+SOURCE_BLOB mcu/tests/host/stubs/esp_rom_crc.h b017010868c65fed098f332683f6c8fc53faf25c
+SOURCE_BLOB mcu/tests/host/stubs/esp_timer.h 0416e2b5019c8580363736698d04bac9a9e51093
+SOURCE_BLOB mcu/tests/host/stubs/esp_vfs_fat.h dcf0dc4bb8898c7ec84acd4f1e6f12b33f91658d
+SOURCE_BLOB mcu/tests/host/stubs/ff.h 92f79dc5aed38a5121ccf0b6873fd7d1834d3433
+SOURCE_BLOB mcu/tests/host/stubs/freertos/FreeRTOS.h 10e7f5ced0088f0e88c4f34d5c0e25e2c6f69317
+SOURCE_BLOB mcu/tests/host/stubs/freertos/queue.h 613cb3190163ced99921bf4bed08f54d61ac1cf1
+SOURCE_BLOB mcu/tests/host/stubs/freertos/semphr.h af087b5a9938d9a28e70b7d69408bb5868308a43
+SOURCE_BLOB mcu/tests/host/stubs/freertos/task.h 6379f5b0788c2d21c02a33b1e7918cb212e0ead6
+SOURCE_BLOB mcu/tests/host/stubs/mbedtls/base64.h 07c7d5f5bc137f67593cfd9f0ac989a9eb4a9ca3
+SOURCE_BLOB mcu/tests/host/stubs/nvs.h d4464ee282156b9347fee6e2c5b92c10de7f5426
+SOURCE_BLOB mcu/tests/host/stubs/sdmmc_cmd.h 155b3578054384f9965620b84c635d359e9d6aa1
+SOURCE_BLOB mcu/tests/host/stubs/wear_levelling.h bd2a88aabdd61039293e6ed47c71089477f1932b
+SOURCE_BLOB mcu/tests/host/stubs/wifi/esp_event.h 1c6ad1fd339c6e0408aaf472afcec116d6e45155
+SOURCE_BLOB mcu/tests/host/stubs/wifi/esp_heap_caps.h 913cba68569f231d72544caf23faf512b0528dab
+SOURCE_BLOB mcu/tests/host/stubs/wifi/esp_http_server.h 606b8683913a4a34d60d6e936ccd9d71a5bbcbaa
+SOURCE_BLOB mcu/tests/host/stubs/wifi/esp_netif.h 1be03253ee4550963c2fcaa88c10b5dba3ddedaf
+SOURCE_BLOB mcu/tests/host/stubs/wifi/esp_wifi.h df37a398db62ec691b8aa5d85107d06fb47301bb
+SOURCE_BLOB mcu/components/common/osd_shared.h 6088485b80333a93ffd2bae11f3fcff4196f811b
+SOURCE_BLOB mcu/main/last_game.h f56e7622b8b3351f66613e02fa7d961f30c81bf6
+SOURCE_BLOB mcu/components/button/button.h 18eeec7ffba6c8d8c76d4b4ce12bf69a348e825e
+SOURCE_BLOB mcu/components/dlist/dlist.h 13662d30b10d572e6e19d45dc2b2d202023adf0f
+SOURCE_BLOB cjson/cJSON.c 61483d903c6e77c2e66446532947bad555433de3
+SOURCE_BLOB cjson/cJSON.h 88cf0bcfa274fb686a989ba77f3b16d1aa78be67
+SOURCE_BLOB mcu/components/nw/cartflash/host/cf_install_test.c 4f0be94a0691bed1921e547bf5a34654ae16f3ae
+SOURCE_BLOB mcu/components/nw/cartflash/cf_install.c 6e9706f6f284e823c7994bb5c0175bf118d3db02
+SOURCE_BLOB mcu/components/nw/cartflash/cf_install.h f53a8a8f036067104e9ab7601ca8fa7c897dda55
+SOURCE_BLOB mcu/components/nw/cartflash/cf_proto.h 3a070c17881f0e4b8b5610eaa1137ba7a453ccea
+PASS: paths, traversal, bounded decoding, upload, no overwrite, partial/cancel cleanup, empty files
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.822s
+
+OK
+PASS: browser pairing, drag/drop batch, skip existing, retry, partial failure, encoded paths, folder rejection, status timeout recovery, expired token
+PASS: station-only setup, router join, scan, disconnect/retry, saved network, forget, startup cleanup
+PASS: network credential validation, atomic record, corruption/version rejection, storage errors, forget
+WIFI_FILES upload recv=-1 at 1024/8193
+WIFI_FILES upload recv=-3 at 1024/8193
+WIFI_FILES cart error=ESP_FAIL
+WIFI_FILES cart error=ESP_FAIL
+PASS: Wi-Fi cartridge routes
+PASS: HTTP authorization, origin/host checks, traversal, disconnect/cancel, receive stalls, binary upload/download, collision, list, mkdir
+CHR_R12_MAGIC_WIFI_SIX_GROUPS_PASS
+cf_install_test.c:110:35: warning: missing initializer for field ‘start_body’ of ‘cf_inst_host_t’ [-Wmissing-field-initializers]
+  110 |                                   f_peek_start, f_peek_result, f_power, f_open, f_arm, f_job, f_pending, f_cancel, f_log, f_busy, f_anyway, f_bk_stop };
+      |                                   ^~~~~~~~~~~~
+In file included from cf_install_test.c:9:
+../cf_install.h:189:12: note: ‘start_body’ declared here
+  189 |     void (*start_body)(void *u, char *b, int n);
+      |            ^~~~~~~~~~
+cf_install_test.c: In function ‘main’:
+cf_install_test.c:232:78: warning: ‘%s’ directive output may be truncated writing up to 1198 bytes into a region of size 1172 [-Wformat-truncation=]
+  232 |         snprintf(changed,sizeof changed,"{\"kind\":\"play\",\"lib\":\"keep\",%s",x7+1);
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+cf_install_test.c:232:9: note: ‘snprintf’ output between 29 and 1227 bytes into a destination of size 1200
+  232 |         snprintf(changed,sizeof changed,"{\"kind\":\"play\",\"lib\":\"keep\",%s",x7+1);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cf_install_test.c:782:52: warning: ‘%s’ directive output may be truncated writing up to 1099 bytes into a region of size 900 [-Wformat-truncation=]
+  782 |         snprintf(poll_answer, sizeof poll_answer, "%s", b3);
+      |                                                    ^~   ~~
+cf_install_test.c:782:9: note: ‘snprintf’ output between 1 and 1100 bytes into a destination of size 900
+  782 |         snprintf(poll_answer, sizeof poll_answer, "%s", b3);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cf_install_test.c:822:52: warning: ‘%s’ directive output may be truncated writing up to 1099 bytes into a region of size 900 [-Wformat-truncation=]
+  822 |         snprintf(poll_answer, sizeof poll_answer, "%s", b3);
+      |                                                    ^~   ~~
+cf_install_test.c:822:9: note: ‘snprintf’ output between 1 and 1100 bytes into a destination of size 900
+  822 |         snprintf(poll_answer, sizeof poll_answer, "%s", b3);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+parse
+EverDrive X7 destinations
+nothing polls outside receive mode
+receive mode: enter, code, poll, a game arrives, install, report
+cartspeed2: two games in a row: A on INSTALLED is NEXT GAME (receive mode at once)
+the header read's connection still closing (unit 2, 2026-10-14)
+cancel
+expiry
+no Wi-Fi
+registration
+FPGA rule
+battery
+battery: INSTALL ANYWAY
+patch: the unit's own refusals
+the header does not arrive
+the link stops in the middle: unfinished, it resumes by itself (no poll)
+three pauses: then it waits for A
+power lost in the middle: after the restart
+give it up while paused
+the server no longer has it mid-write
+how a write can end
+the image downloads into the staging area before the write (wifispeed1)
+reports
+the link task busy
+power rule
+429 backoff
+    waits: 4227 8789 16151 32199 60945 60394 60473
+backup: parse
+backup: reading ack, no header read, no battery rule, then BACKED UP
+backup then install on ONE code (1.0.8)
+backup: B stops it; the website stops it
+http answer: long headers, any split, chunked, refusals
+1.0.9 kinds: save, romsave
+lane sdcard1: card sends
+lane ui110dev: GET GAMES (catalog mode, the page's calls, lib keep / none)
+cf_install_test: 333 ok, 0 failed
+CHR_R12_SHINY_CF_INSTALL_PASS

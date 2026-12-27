@@ -1,0 +1,19 @@
+gcc (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+NES parser: exact upstream test, synthetic headers only
+PASS: NES parser normal build
+==21==LeakSanitizer has encountered a fatal error.
+==21==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==21==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+Core switch: exact upstream test with synthetic NVS and UART
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=NES hop=2 pending=committed
+CORE_SWITCH target=GG next=GB_GBC hop=1 pending=committed
+PASS: durable handoff, reset consumption, no retry loops, NVS and UART failures

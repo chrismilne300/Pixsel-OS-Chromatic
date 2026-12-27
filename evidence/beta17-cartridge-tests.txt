@@ -1,0 +1,63 @@
+EXCLUDED test_cartridge.CartridgeTest.test_full_cart_and_names
+EXCLUDED test_cartridge.CartridgeTest.test_more_than_ten_games_and_box_art
+EXCLUDED test_cartridge.OwnArtTest.test_own_art_needs_its_check
+test_clean_link (test_cartridge.CartUsbReadTest.test_clean_link) ... ok
+test_damaged_lines_are_read_again (test_cartridge.CartUsbReadTest.test_damaged_lines_are_read_again) ... USB: 17 KB arrived damaged near 0x0; reading it again
+USB: 6 KB arrived damaged near 0x400; reading it again
+USB: 14 KB arrived damaged near 0x10000; reading it again
+USB: 9 KB arrived damaged near 0x10400; reading it again
+USB: 3 KB arrived damaged near 0x10400; reading it again
+USB: 1 KB arrived damaged near 0x10400; reading it again
+USB: 20 KB arrived damaged near 0x20000; reading it again
+USB: 8 KB arrived damaged near 0x21000; reading it again
+USB: 1 KB arrived damaged near 0x22000; reading it again
+USB: 16 KB arrived damaged near 0x30000; reading it again
+USB: 4 KB arrived damaged near 0x31000; reading it again
+USB: 2 KB arrived damaged near 0x32400; reading it again
+USB: 5 KB arrived damaged near 0x0; reading it again
+USB: 3 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x0; reading it again
+USB: 23 KB arrived damaged near 0x0; reading it again
+USB: 5 KB arrived damaged near 0x400; reading it again
+USB: 2 KB arrived damaged near 0x7400; reading it again
+USB: 12 KB arrived damaged near 0x10000; reading it again
+USB: 7 KB arrived damaged near 0x10800; reading it again
+USB: 20 KB arrived damaged near 0x20000; reading it again
+USB: 5 KB arrived damaged near 0x20400; reading it again
+USB: 20 KB arrived damaged near 0x30000; reading it again
+USB: 9 KB arrived damaged near 0x30400; reading it again
+USB: 3 KB arrived damaged near 0x30400; reading it again
+USB: 2 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x400; reading it again
+USB: 23 KB arrived damaged near 0x0; reading it again
+USB: 6 KB arrived damaged near 0xc00; reading it again
+USB: 14 KB arrived damaged near 0x10000; reading it again
+USB: 5 KB arrived damaged near 0x10800; reading it again
+USB: 1 KB arrived damaged near 0x12400; reading it again
+USB: 1 KB arrived damaged near 0x17800; reading it again
+USB: 17 KB arrived damaged near 0x20000; reading it again
+USB: 3 KB arrived damaged near 0x21800; reading it again
+USB: 1 KB arrived damaged near 0x21800; reading it again
+USB: 15 KB arrived damaged near 0x30000; reading it again
+USB: 5 KB arrived damaged near 0x30800; reading it again
+USB: 4 KB arrived damaged near 0x32c00; reading it again
+USB: 3 KB arrived damaged near 0x32c00; reading it again
+USB: 4 KB arrived damaged near 0x0; reading it again
+USB: 1 KB arrived damaged near 0x0; reading it again
+ok
+test_lost_ok_moves_on_in_time (test_cartridge.CartUsbReadTest.test_lost_ok_moves_on_in_time) ... ok
+test_conversion_keeps_own_game_and_rewrites_one_block (test_cartridge.CartridgeTest.test_conversion_keeps_own_game_and_rewrites_one_block) ... ok
+test_nes_and_sms_games (test_cartridge.CartridgeTest.test_nes_and_sms_games) ... ok
+test_plan_programs_without_erase_when_only_adding (test_cartridge.CartridgeTest.test_plan_programs_without_erase_when_only_adding) ... ok
+test_reads_version_1_and_own_game (test_cartridge.CartridgeTest.test_reads_version_1_and_own_game) ... ok
+test_usage_and_store_budget (test_cartridge.CartridgeTest.test_usage_and_store_budget) ... ok
+test_own_game_art_round_trip (test_cartridge.OwnArtTest.test_own_game_art_round_trip) ... ok
+test_own_game_warnings (test_cartridge.OwnGameTest.test_own_game_warnings) ... ok
+test_replace_own_game (test_cartridge.OwnGameTest.test_replace_own_game) ... ok
+test_changed_cart_is_refused (test_cartridge.WifiCartTest.test_changed_cart_is_refused) ... ok
+test_read_and_write_over_wifi (test_cartridge.WifiCartTest.test_read_and_write_over_wifi) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.217s
+
+OK

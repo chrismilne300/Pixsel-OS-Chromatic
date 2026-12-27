@@ -1,0 +1,4 @@
+REBUILD byte-identical
+{"emulator":"JSNES v1.2.1","frames":120,"dimensions":[256,240],"mapper":0,"stable_two_frames":true,"matched_tile_centers":840,"raw_rgb_sha256":"59692ee05e87ffbb660ea90a653a36f7d47145db11fc87b4ccb18be6b3519f5d"}
+{"emulator": "Genesis Plus GX", "version": "v1.7.4", "core_sha256": "055df3c147f5b0019f606228e75069cfbaad48eafc8a7bf70596236d7050de68", "frames": 120, "resolution": [256, 192], "pixel_format": 2, "palette_rgb888": [[0, 0, 0], [255, 0, 0], [0, 255, 0], [0, 0, 255]], "two_stable_frames": true, "matched_tile_centres": 660, "raw_rgb_sha256": "2bdbfdc770468ac711ff2bd10d8aa5049b299b777ae472d80cd05d32715cf00b", "rom_sha256": "04716c647235f9ef7af9c3325726a18d9e5583029b97fc6a2fe8ce9ad3f55742"}
+CAPTURE retests byte-identical

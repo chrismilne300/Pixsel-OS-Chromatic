@@ -1,0 +1,17 @@
+{
+  "CHR_R12_SMS_DIAG.sms": {
+    "bytes": 32768,
+    "sha256": "04716c647235f9ef7af9c3325726a18d9e5583029b97fc6a2fe8ce9ad3f55742",
+    "core": "SMS, 32KiB ROM-only, 192-line mode 4",
+    "code_bytes": 721,
+    "checksum": "607a",
+    "save": "none"
+  },
+  "CHR_R12_NES_DIAG.nes": {
+    "bytes": 24592,
+    "sha256": "75a40bbf1a3c1ca76537920f22379f1532e0752a79e38622a84d1463f15d3ad8",
+    "core": "NES iNES NROM-128 (mapper 0), 16KiB PRG/8KiB CHR",
+    "code_bytes": 282,
+    "save": "none"
+  }
+}

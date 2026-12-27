@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R11 (27 December 2026)
+## Research checkpoint: CHR-R12 (27 December 2026)
+
+- [CHR-R12 wireless ROM transfer and community FPGA reuse](docs/CHR-R12_WIRELESS_ROM_AND_MAGIC_TRICK_CHECKPOINT.md)
+- Shiny Relay exact sender: original GB diagnostic and synthetic bytes passed TLS **loopback**, no physical hardware.
+- Magic Trick NES/SMS community FPGA and Wi-Fi Files: source and host qualification; no firmware deployment. Flashcart compatibility is destination-specific.
+
+## Earlier checkpoint: CHR-R11
 
 - [CHR-R11 reuse, picture renderer and Shiny Relay checkpoint](docs/CHR-R11_REUSE_AND_PICTURE_CHECKPOINT.md)
 - **Pixel 7 → Chromatic Bluetooth picture:** existing Android sender + bounded receiver + actual stock LVGL host raster qualified; no physical Bluetooth or custom firmware activated.

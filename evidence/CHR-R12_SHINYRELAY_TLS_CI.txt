@@ -1,0 +1,17 @@
+Source 63a664a26e12c0a6cd377da6c523447bb6971d7e; run 52153069647 job 161268290040; completed success; selected actual hosted log lines (synthetic payload, NOT A21 ROM or hardware).
+2026-12-27T18:33:06.1879523Z Python 3.12.3
+2026-12-27T18:33:06.1901104Z OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+2026-12-27T18:33:06.2463432Z PAYLOAD non-bootable deterministic bytes 32768 0cac5e03b2951bdadc8f07a194a2df9c8dde5e0efd455119d1d4d7ae9be66e25
+2026-12-27T18:33:06.4374209Z SOURCE_BLOB 0fbd462ffd5b26cac2d6eb919fb8f95fee223e5a PIN f38b41dc689741e7a51eb4917077999e754c0600
+2026-12-27T18:33:07.0912574Z CASE verified PASS events=Ask,Upload error=None
+2026-12-27T18:33:07.0914238Z READBACK 32768 0cac5e03b2951bdadc8f07a194a2df9c8dde5e0efd455119d1d4d7ae9be66e25
+2026-12-27T18:33:07.0921576Z CASE wrong-certificate PASS events= error=The Chromatic code did not match. Start a fresh listening session.
+2026-12-27T18:33:07.0923155Z CASE ask-rejected PASS events=Ask error=The Chromatic could not accept the transfer (HTTP 403).
+2026-12-27T18:33:07.0924769Z CASE wrong-receiver-digest PASS events=Ask,Upload error=The Chromatic reported a different ROM checksum. Cancel on the console.
+2026-12-27T18:33:07.0926898Z READBACK 32768 0cac5e03b2951bdadc8f07a194a2df9c8dde5e0efd455119d1d4d7ae9be66e25
+2026-12-27T18:33:07.0928515Z CASE empty-digest-upstream-accepts PASS events=Ask,Upload error=None
+2026-12-27T18:33:07.0930225Z READBACK 32768 0cac5e03b2951bdadc8f07a194a2df9c8dde5e0efd455119d1d4d7ae9be66e25
+2026-12-27T18:33:07.0932403Z CASE unsupported-.sms PASS events= error=Choose a .gb or .gbc file.
+2026-12-27T18:33:07.0933599Z CASE unsupported-.nes PASS events= error=Choose a .gb or .gbc file.
+2026-12-27T18:33:07.0934979Z CASE undersized PASS events= error=The ROM must be between 336 bytes and 4 MiB.
+2026-12-27T18:33:07.0936981Z CHR_R12_TLS_LOOPBACK_PASS 8 cases; actual sender, simulated receiver, payload kind=non-bootable deterministic bytes; no RF/device/SD
