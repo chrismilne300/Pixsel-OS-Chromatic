@@ -1,0 +1,35 @@
+PYTHON 3.12.16
+UPSTREAM twodayslate/shinyrelay f38b41dc689741e7a51eb4917077999e754c0600
+SOURCE_BLOB everdrive_bridge.py 4857f90f2ab72c5044332ca51e907f638e9b3512
+SOURCE_BLOB everdrive_fat.py a4f229cc0fec3b4b565c34f9fbbb4af9f1e7eddf
+SOURCE_BLOB everdrive_hardware_check.py 803d36448ccb28efa5e5e6bbfeafc8677d95e7b3
+SOURCE_BLOB test_everdrive.py f7a3ec4616f98c0cffeb4718c6998a281cd46df4
+OMIT external PyFatFS dependency: test_everdrive.FatTests.test_create_long_names_multiple_files_and_external_reader
+OMIT external PyFatFS dependency: test_everdrive.FatTests.test_directory_extends_and_long_filename_crosses_sectors
+test_audit_rejects_crosslinks_and_truncated_files (test_everdrive.FatTests.test_audit_rejects_crosslinks_and_truncated_files) ... ok
+test_backup_label_difference_preserved_but_other_differences_refused (test_everdrive.FatTests.test_backup_label_difference_preserved_but_other_differences_refused) ... ok
+test_dirty_fat_mirror_mismatch_loop_and_geometry_refused (test_everdrive.FatTests.test_dirty_fat_mirror_mismatch_loop_and_geometry_refused) ... ok
+test_mounted_volume_audited_without_clearing_dirty_flag (test_everdrive.FatTests.test_mounted_volume_audited_without_clearing_dirty_flag) ... ok
+test_never_overwrites_or_traverses (test_everdrive.FatTests.test_never_overwrites_or_traverses) ... ok
+test_newest_save_guard_never_restores_an_older_copy (test_everdrive.HardwareFixtureTests.test_newest_save_guard_never_restores_an_older_copy) ... ok
+test_transport_diagnostic_only_rewrites_identical_fixture_data (test_everdrive.HardwareFixtureTests.test_transport_diagnostic_only_rewrites_identical_fixture_data) ... ok
+test_bad_or_unstable_save_stops_before_sd (test_everdrive.HostTests.test_bad_or_unstable_save_stops_before_sd) ... ok
+test_console_response_framing_and_sequence (test_everdrive.HostTests.test_console_response_framing_and_sequence) ... ok
+test_crc7_and_unarmed_sd_commands (test_everdrive.HostTests.test_crc7_and_unarmed_sd_commands) ... ok
+test_different_capture_passes_are_not_accepted (test_everdrive.HostTests.test_different_capture_passes_are_not_accepted) ... ok
+test_long_console_command_echo_checked_before_submission (test_everdrive.HostTests.test_long_console_command_echo_checked_before_submission) ... ok
+test_read_crc_failure_and_unknown_write_are_not_replayed (test_everdrive.HostTests.test_read_crc_failure_and_unknown_write_are_not_replayed) ... ok
+test_readiness_queries_only_version_before_arming (test_everdrive.HostTests.test_readiness_queries_only_version_before_arming) ... ok
+test_valid_backup_then_changed_sram_is_detected (test_everdrive.HostTests.test_valid_backup_then_changed_sram_is_detected) ... ok
+test_commit_preserves_existing_and_checks_all_originals (test_everdrive.JournalTests.test_commit_preserves_existing_and_checks_all_originals) ... ok
+test_interrupted_rollback_retains_first_torn_index (test_everdrive.JournalTests.test_interrupted_rollback_retains_first_torn_index) ... ok
+test_torn_write_at_every_step_can_be_rolled_back (test_everdrive.JournalTests.test_torn_write_at_every_step_can_be_rolled_back) ... ok
+test_wrong_card_corrupt_journal_and_unrelated_changes_refused (test_everdrive.JournalTests.test_wrong_card_corrupt_journal_and_unrelated_changes_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.056s
+
+OK
+PHYSICAL_HARDWARE_API_BLOCKED=1
+SELECTED_TESTS 19 PASSED 19 OMITTED_EXTERNAL_PYFATFS 2
+CHR_R12_SHINYRELAY_FIXTURE_PASS

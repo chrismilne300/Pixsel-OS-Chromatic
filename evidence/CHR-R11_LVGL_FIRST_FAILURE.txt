@@ -1,6 +1,6 @@
 Run 52150880654, job 161261274292, head 3ed8176a90d541cc5f97a8515355f82e3c38b16b. Failure receipt: selected actual log lines only. Full native raster checks preceded the zoom assertion in test source, but no separate PASS marker was emitted.
-2026-12-27T18:15:26.2451927Z [36;1mecho "6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  $temp/palette4.bin" | sha256sum -c -[0m
-2026-12-27T18:15:26.2460916Z [36;1m  -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin --entrypoint /bin/bash "$image" -c '[0m
+2026-12-27T18:15:26.2451927Z echo "6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  $temp/palette4.bin" | sha256sum -c -
+2026-12-27T18:15:26.2460916Z   -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin --entrypoint /bin/bash "$image" -c '
 2026-12-27T18:15:27.6565923Z ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
 2026-12-27T18:15:27.6566776Z PIXELS palette4.bin a413983440cc805a852f7ba5a197fdd0d7d8224d1226004fab3e0afd594ab0a2
 2026-12-27T18:15:27.6567437Z HEX palette4.bin 2149100400040000f8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffdc

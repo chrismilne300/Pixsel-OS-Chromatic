@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R10 (27 December 2026)
+## Research checkpoint: CHR-R11 (27 December 2026)
+
+- [CHR-R11 reuse, picture renderer and Shiny Relay checkpoint](docs/CHR-R11_REUSE_AND_PICTURE_CHECKPOINT.md)
+- **Pixel 7 → Chromatic Bluetooth picture:** existing Android sender + bounded receiver + actual stock LVGL host raster qualified; no physical Bluetooth or custom firmware activated.
+- **EverDrive X7:** public Shiny Relay fork includes experimental USB SD bridge and upstream-reported physical result. Qualify existing bridge, not a duplicate. Kaico remains separate/unproven.
+
+## Earlier checkpoints: CHR-R10 and before
 
 - [CHR-R10 parallel qualification and R11 handover](docs/CHR-R10_PARALLEL_QUALIFICATION.md)
 

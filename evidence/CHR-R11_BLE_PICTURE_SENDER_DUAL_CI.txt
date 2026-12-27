@@ -1,0 +1,19 @@
+Source ac840cd68a400ba0a9b991642ca0dea6ad64530c; run 52151588657 job 161263530227; status completed success; selected actual log lines, not full logs.
+2026-12-27T18:21:03.3014527Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T18:21:03.5136109Z ##[group]Run actions/checkout@v4
+2026-12-27T18:21:05.6750997Z OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+2026-12-27T18:21:05.9182888Z SOURCE_BLOB 3debe152db2f5e62fe01b56f40c3e8f9e229ab96 ImageTransferFragment.java
+2026-12-27T18:21:06.2408535Z SOURCE_BLOB 058c1ec86ea92341ce80d3973d59ac10d4d2b1f5 ImageTransferFormatSelectorPageFragment.java
+2026-12-27T18:21:07.5081782Z ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+2026-12-27T18:21:07.5120559Z ACTUAL_PINNED_JAVA magenta4.bin 40 bytes sha256 1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c
+2026-12-27T18:21:07.5148402Z ACTUAL_PINNED_JAVA palette32.bin 2056 bytes sha256 a404eef81e9387d3f1526642f8ed8fcd4ac230dc3b2827c93f070cb14a691323
+2026-12-27T18:21:07.5189837Z PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+2026-12-27T18:21:07.7868223Z SOURCE_BLOB e4cfccd1210db8a32f6d8d80d6999ac79a99a716 ImageTransferFragment.java
+2026-12-27T18:21:08.1021744Z SOURCE_BLOB 7c89d35af206afa07c09ca7056f17ee006feac60 ImageTransferFormatSelectorPageFragment.java
+2026-12-27T18:21:08.6194857Z ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+2026-12-27T18:21:08.6197300Z ACTUAL_PINNED_JAVA magenta4.bin 40 bytes sha256 1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c
+2026-12-27T18:21:08.6200202Z ACTUAL_PINNED_JAVA palette32.bin 2056 bytes sha256 a404eef81e9387d3f1526642f8ed8fcd4ac230dc3b2827c93f070cb14a691323
+2026-12-27T18:21:08.6201868Z PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+2026-12-27T18:21:09.5617017Z PASS 39 split points, byte-by-byte, 320 single-bit corruptions, 39 prefix aborts, owner isolation, overrun/extra/empty/null rejection, no early output, atomic take+clear
+2026-12-27T18:21:09.5744301Z PASS 39 split points, byte-by-byte, 320 single-bit corruptions, 39 prefix aborts, owner isolation, overrun/extra/empty/null rejection, no early output, atomic take+clear
+2026-12-27T18:21:09.8124269Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
