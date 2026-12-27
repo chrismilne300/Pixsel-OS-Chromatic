@@ -1,0 +1,34 @@
+name: CHR-R08 memory gate and ESP32 link-only probe
+on:
+  push:
+    branches: [dev/chr-r08]
+    paths:
+      - '.github/workflows/chr-r08-memory.yml'
+      - 'tools/chr_r08_memory_build.py'
+      - 'research/chr_r08_memory/**'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Synthetic host gate and disconnected ESP32 link
+        run: |
+          set -euo pipefail
+          t=$(mktemp -d)
+          trap 'rm -rf -- "$t"' EXIT
+          cc -std=c11 -Wall -Wextra -Werror -fsanitize=address,undefined -g research/chr_r08_memory/{memory_gate,test_memory}.c -o "$t/mem"
+          ASAN_OPTIONS=detect_leaks=0 "$t/mem"
+          image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          docker run --rm -e CHR_R07_PROFILE=ble-size -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            python /research/tools/chr_r08_memory_build.py /research/tools/chr_r07_size_matrix.sh /tmp/r08.sh
+            bash /tmp/r08.sh
+          '
