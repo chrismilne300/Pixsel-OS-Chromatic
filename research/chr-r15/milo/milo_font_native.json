@@ -1,0 +1,561 @@
+{
+  "W": {
+    "index": 161,
+    "bytes_hex": "7d7d6d6d55555555393939397d7dffff",
+    "palette_indices": {
+      "0": 23,
+      "3": 41
+    }
+  },
+  "A": {
+    "index": 162,
+    "bytes_hex": "efefd7d7d7d7bbbb83837d7d7d7dffff",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  },
+  "I": {
+    "index": 163,
+    "bytes_hex": "8383efefefefefefefefefef8383ffff",
+    "palette_indices": {
+      "3": 49,
+      "0": 15
+    }
+  },
+  "T": {
+    "index": 164,
+    "bytes_hex": "0101efefefefefefefefefefefefffff",
+    "palette_indices": {
+      "0": 13,
+      "3": 51
+    }
+  },
+  "N": {
+    "index": 165,
+    "bytes_hex": "7d7d3d3d5d5d6d6d757579797d7dffff",
+    "palette_indices": {
+      "0": 19,
+      "3": 45
+    }
+  },
+  "G": {
+    "index": 166,
+    "bytes_hex": "c3c3bdbd7f7f61617d7dbdbdc3c3ffff",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "F": {
+    "index": 167,
+    "bytes_hex": "01017f7f7f7f03037f7f7f7f7f7fffff",
+    "palette_indices": {
+      "0": 18,
+      "3": 46
+    }
+  },
+  "O": {
+    "index": 168,
+    "bytes_hex": "c7c7bbbb7d7d7d7d7d7dbbbbc7c7ffff",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  },
+  "R": {
+    "index": 169,
+    "bytes_hex": "03037d7d7d7d030377777b7b7d7dffff",
+    "palette_indices": {
+      "0": 22,
+      "3": 42
+    }
+  },
+  "P": {
+    "index": 170,
+    "bytes_hex": "03037d7d7d7d03037f7f7f7f7f7fffff",
+    "palette_indices": {
+      "0": 19,
+      "3": 45
+    }
+  },
+  "H": {
+    "index": 171,
+    "bytes_hex": "7d7d7d7d7d7d01017d7d7d7d7d7dffff",
+    "palette_indices": {
+      "0": 19,
+      "3": 45
+    }
+  },
+  "B": {
+    "index": 172,
+    "bytes_hex": "07077b7b7b7b03037d7d7d7d0303ffff",
+    "palette_indices": {
+      "0": 25,
+      "3": 39
+    }
+  },
+  "C": {
+    "index": 173,
+    "bytes_hex": "c3c3bdbd7f7f7f7f7f7fbdbdc3c3ffff",
+    "palette_indices": {
+      "3": 49,
+      "0": 15
+    }
+  },
+  "D": {
+    "index": 174,
+    "bytes_hex": "07077b7b7d7d7d7d7d7d7b7b0707ffff",
+    "palette_indices": {
+      "0": 20,
+      "3": 44
+    }
+  },
+  "E": {
+    "index": 175,
+    "bytes_hex": "01017f7f7f7f03037f7f7f7f0101ffff",
+    "palette_indices": {
+      "0": 24,
+      "3": 40
+    }
+  },
+  "L": {
+    "index": 176,
+    "bytes_hex": "7f7f7f7f7f7f7f7f7f7f7f7f0101ffff",
+    "palette_indices": {
+      "0": 13,
+      "3": 51
+    }
+  },
+  "M": {
+    "index": 177,
+    "bytes_hex": "7d7d393955556d6d7d7d7d7d7d7dffff",
+    "palette_indices": {
+      "0": 19,
+      "3": 45
+    }
+  },
+  "S": {
+    "index": 178,
+    "bytes_hex": "87877b7b7f7f8383fdfd7d7d8383ffff",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "U": {
+    "index": 179,
+    "bytes_hex": "7d7d7d7d7d7d7d7d7d7d7d7d8383ffff",
+    "palette_indices": {
+      "0": 17,
+      "3": 47
+    }
+  },
+  "V": {
+    "index": 180,
+    "bytes_hex": "7d7d7d7dbbbbbbbbd7d7d7d7efefffff",
+    "palette_indices": {
+      "0": 13,
+      "3": 51
+    }
+  },
+  "Y": {
+    "index": 181,
+    "bytes_hex": "7d7dbbbbd7d7efefefefefefefefffff",
+    "palette_indices": {
+      "0": 10,
+      "3": 54
+    }
+  },
+  "K": {
+    "index": 182,
+    "bytes_hex": "7b7b77776f6f4f4f37377b7b7d7dffff",
+    "palette_indices": {
+      "0": 16,
+      "3": 48
+    }
+  },
+  "X": {
+    "index": 183,
+    "bytes_hex": "3939bbbbd7d7efefd7d7bbbb3939ffff",
+    "palette_indices": {
+      "0": 17,
+      "3": 47
+    }
+  },
+  "0": {
+    "index": 184,
+    "bytes_hex": "83837d7d7d7d7d7d7d7d7d7d8383ffff",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "1": {
+    "index": 185,
+    "bytes_hex": "efefcfcfefefefefefefefef8383ffff",
+    "palette_indices": {
+      "3": 52,
+      "0": 12
+    }
+  },
+  "2": {
+    "index": 186,
+    "bytes_hex": "83837d7dfdfdf3f3cfcfbfbf0101ffff",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "3": {
+    "index": 187,
+    "bytes_hex": "83837d7dfdfdc3c3fdfd7d7d8383ffff",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "4": {
+    "index": 188,
+    "bytes_hex": "f3f3ebebdbdbbbbb7b7b0101fbfbffff",
+    "palette_indices": {
+      "3": 46,
+      "0": 18
+    }
+  },
+  "5": {
+    "index": 189,
+    "bytes_hex": "03037f7f7f7f0303fdfd7d7d8383ffff",
+    "palette_indices": {
+      "0": 22,
+      "3": 42
+    }
+  },
+  "6": {
+    "index": 190,
+    "bytes_hex": "83837d7d7f7f03037d7d7d7d8383ffff",
+    "palette_indices": {
+      "3": 41,
+      "0": 23
+    }
+  },
+  "7": {
+    "index": 191,
+    "bytes_hex": "81817d7dfdfdfbfbfbfbf7f7f7f7ffff",
+    "palette_indices": {
+      "3": 51,
+      "0": 13
+    }
+  },
+  "8": {
+    "index": 192,
+    "bytes_hex": "83837d7d7d7d83837d7d7d7d8383ffff",
+    "palette_indices": {
+      "3": 41,
+      "0": 23
+    }
+  },
+  "9": {
+    "index": 193,
+    "bytes_hex": "83837d7d7d7d8181fdfd7d7d8383ffff",
+    "palette_indices": {
+      "3": 41,
+      "0": 23
+    }
+  },
+  "/": {
+    "index": 194,
+    "bytes_hex": "fffffdfdfbfbf7f7efefdfdfbfbf7f7f",
+    "palette_indices": {
+      "3": 57,
+      "0": 7
+    }
+  },
+  "?": {
+    "index": 195,
+    "bytes_hex": "c3c3bdbdbdbde3e3efefffffefefffff",
+    "palette_indices": {
+      "3": 51,
+      "0": 13
+    }
+  },
+  " ": {
+    "index": 160,
+    "bytes_hex": "ffffffffffffffffffffffffffffffff",
+    "palette_indices": {
+      "3": 64
+    }
+  },
+  "J": {
+    "index": 196,
+    "bytes_hex": "8181f7f7f7f7f7f7777777778f8fffff",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  },
+  "Q": {
+    "index": 197,
+    "bytes_hex": "c7c7bbbb7d7d7d7d7575bbbbc5c5ffff",
+    "palette_indices": {
+      "3": 46,
+      "0": 18
+    }
+  },
+  "Z": {
+    "index": 198,
+    "bytes_hex": "0101fbfbf7f7efefdfdfbfbf0101ffff",
+    "palette_indices": {
+      "0": 19,
+      "3": 45
+    }
+  },
+  "-": {
+    "index": 199,
+    "bytes_hex": "ffffffffffff0101ffffffffffffffff",
+    "palette_indices": {
+      "3": 57,
+      "0": 7
+    }
+  },
+  "^": {
+    "index": 200,
+    "bytes_hex": "e7e7c3c39999ffffffffffffffffffff",
+    "palette_indices": {
+      "3": 54,
+      "0": 10
+    }
+  },
+  "_": {
+    "index": 201,
+    "bytes_hex": "ffffffffffffffffffffffff8181ffff",
+    "palette_indices": {
+      "3": 58,
+      "0": 6
+    }
+  },
+  "<": {
+    "index": 202,
+    "bytes_hex": "f3f3e7e7cfcf9f9fcfcfe7e7f3f3ffff",
+    "palette_indices": {
+      "3": 50,
+      "0": 14
+    }
+  },
+  ">": {
+    "index": 203,
+    "bytes_hex": "cfcfe7e7f3f3f9f9f3f3e7e7cfcfffff",
+    "palette_indices": {
+      "3": 50,
+      "0": 14
+    }
+  },
+  "a": {
+    "index": 204,
+    "bytes_hex": "ffffffff8787fbfb83837b7b8181ffff",
+    "palette_indices": {
+      "3": 46,
+      "0": 18
+    }
+  },
+  "b": {
+    "index": 205,
+    "bytes_hex": "7f7f7f7f7f7f07077b7b7b7b0707ffff",
+    "palette_indices": {
+      "0": 17,
+      "3": 47
+    }
+  },
+  "c": {
+    "index": 206,
+    "bytes_hex": "ffffffff87877b7b7f7f7b7b8787ffff",
+    "palette_indices": {
+      "3": 51,
+      "0": 13
+    }
+  },
+  "d": {
+    "index": 207,
+    "bytes_hex": "fbfbfbfbfbfb83837b7b7b7b8383ffff",
+    "palette_indices": {
+      "3": 47,
+      "0": 17
+    }
+  },
+  "e": {
+    "index": 208,
+    "bytes_hex": "ffffffff87877b7b03037f7f8383ffff",
+    "palette_indices": {
+      "3": 46,
+      "0": 18
+    }
+  },
+  "f": {
+    "index": 209,
+    "bytes_hex": "e7e7dbdbdfdf0303dfdfdfdfdfdfffff",
+    "palette_indices": {
+      "3": 50,
+      "0": 14
+    }
+  },
+  "g": {
+    "index": 210,
+    "bytes_hex": "ffffffff83837b7b7b7b8383fbfb0707",
+    "palette_indices": {
+      "3": 44,
+      "0": 20
+    }
+  },
+  "h": {
+    "index": 211,
+    "bytes_hex": "7f7f7f7f7f7f07077b7b7b7b7b7bffff",
+    "palette_indices": {
+      "0": 14,
+      "3": 50
+    }
+  },
+  "i": {
+    "index": 212,
+    "bytes_hex": "ffffefefffffefefefefefefefefffff",
+    "palette_indices": {
+      "3": 59,
+      "0": 5
+    }
+  },
+  "j": {
+    "index": 213,
+    "bytes_hex": "ffffefefffffefefefefefefefef9f9f",
+    "palette_indices": {
+      "3": 57,
+      "0": 7
+    }
+  },
+  "k": {
+    "index": 214,
+    "bytes_hex": "7f7f7f7f73734f4f3f3f4f4f7373ffff",
+    "palette_indices": {
+      "0": 16,
+      "3": 48
+    }
+  },
+  "l": {
+    "index": 215,
+    "bytes_hex": "efefefefefefefefefefefefefefffff",
+    "palette_indices": {
+      "3": 57,
+      "0": 7
+    }
+  },
+  "m": {
+    "index": 216,
+    "bytes_hex": "ffffffff13136d6d6d6d6d6d6d6dffff",
+    "palette_indices": {
+      "3": 47,
+      "0": 17
+    }
+  },
+  "n": {
+    "index": 217,
+    "bytes_hex": "ffffffff07077b7b7b7b7b7b7b7bffff",
+    "palette_indices": {
+      "3": 51,
+      "0": 13
+    }
+  },
+  "o": {
+    "index": 218,
+    "bytes_hex": "ffffffff87877b7b7b7b7b7b8787ffff",
+    "palette_indices": {
+      "3": 50,
+      "0": 14
+    }
+  },
+  "p": {
+    "index": 219,
+    "bytes_hex": "ffffffff07077b7b7b7b07077f7f7f7f",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  },
+  "q": {
+    "index": 220,
+    "bytes_hex": "ffffffff83837b7b7b7b8383fbfbfbfb",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  },
+  "r": {
+    "index": 221,
+    "bytes_hex": "ffffffff63635f5f3f3f7f7f7f7fffff",
+    "palette_indices": {
+      "3": 54,
+      "0": 10
+    }
+  },
+  "s": {
+    "index": 222,
+    "bytes_hex": "ffffffff87877f7f8787fbfb0707ffff",
+    "palette_indices": {
+      "3": 49,
+      "0": 15
+    }
+  },
+  "t": {
+    "index": 223,
+    "bytes_hex": "ffffdfdf0303dfdfdfdfdfdfe3e3ffff",
+    "palette_indices": {
+      "3": 51,
+      "0": 13
+    }
+  },
+  "u": {
+    "index": 224,
+    "bytes_hex": "ffffffff7b7b7b7b7b7b7b7b8787ffff",
+    "palette_indices": {
+      "3": 52,
+      "0": 12
+    }
+  },
+  "v": {
+    "index": 225,
+    "bytes_hex": "ffffffff7b7b7b7b7b7bb7b7cfcfffff",
+    "palette_indices": {
+      "3": 54,
+      "0": 10
+    }
+  },
+  "w": {
+    "index": 226,
+    "bytes_hex": "ffffffff7d7d6d6d6d6d5555bbbbffff",
+    "palette_indices": {
+      "3": 50,
+      "0": 14
+    }
+  },
+  "x": {
+    "index": 227,
+    "bytes_hex": "ffffffff7b7bb7b7cfcfb7b77b7bffff",
+    "palette_indices": {
+      "3": 54,
+      "0": 10
+    }
+  },
+  "y": {
+    "index": 228,
+    "bytes_hex": "ffffffff7b7b7b7b7b7b8383fbfb0707",
+    "palette_indices": {
+      "3": 47,
+      "0": 17
+    }
+  },
+  "z": {
+    "index": 229,
+    "bytes_hex": "ffffffff0303f7f7cfcfbfbf0303ffff",
+    "palette_indices": {
+      "3": 48,
+      "0": 16
+    }
+  }
+}
