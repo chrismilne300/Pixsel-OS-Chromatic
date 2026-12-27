@@ -1,0 +1,98 @@
+{
+  "dmg": {
+    "rom_sha256": "5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c",
+    "all_eight_indicators": true,
+    "hold_flash_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hold_tone_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "second_flash_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "second_tone_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "marker_idle_luma_sum": 0,
+    "marker_active_luma_sum": 765,
+    "estimated_hz": 512.0,
+    "sample_count": 68270,
+    "sample_rate": 48000,
+    "peak_pcm": 4815
+  },
+  "cgb": {
+    "rom_sha256": "9625194e4cd042e9da23a8b396d0e3f740f0f37035536c92ca55b4f6f2b80dd1",
+    "all_eight_indicators": true,
+    "hold_flash_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hold_tone_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "second_flash_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "second_tone_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "marker_idle_luma_sum": 0,
+    "marker_active_luma_sum": 765,
+    "estimated_hz": 512.0,
+    "sample_count": 67938,
+    "sample_rate": 48000,
+    "peak_pcm": 4855
+  }
+}
