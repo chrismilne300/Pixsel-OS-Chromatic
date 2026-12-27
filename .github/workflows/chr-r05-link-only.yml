@@ -1,4 +1,4 @@
-name: CHR-R05 isolated BLE HID footprint
+name: CHR-R05B peripheral-only BLE HID footprint
 on:
   push:
     branches: [dev/chr-r05]
@@ -26,7 +26,7 @@ jobs:
           image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
           docker pull "$image"
           docker image inspect --format '{{json .RepoDigests}}' "$image"
-          docker run --rm -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
+          docker run --rm -e CHR_R05_PROFILE=peripheral-only -v "$PWD:/research:ro" --entrypoint /bin/bash "$image" -c '
             set -euo pipefail
             . "$IDF_PATH/export.sh"
             bash /research/tools/chr_r05_link_only.sh

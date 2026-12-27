@@ -1,1 +1,8 @@
 PASS: readiness 8 combinations; neutral-first, fresh sample, timeout, invalid, failure/retry, menu, disconnect, epoch change, authorization revoke
+lab18n_map_sha256=207597e6bae300a957f5af3a9eb9e90ec689111e38da8a71bf91c1c6d511dd19
+PASS: exact Lab18N descriptor classified PAD by pinned BlueRetro parser
+map_bytes=41 report_id=1 payload_bytes=3 usages=3
+PASS: 8 buttons offset 0; signed X offset 8; signed Y offset 16; ID 2 absent
+PASS: parser report freed; no Bluetooth or physical test performed
+appearance=0x03c4 report_id=1 payload_bytes=3 reports=1
+PASS: 32/32 actual Espressif parser parse/free iterations

@@ -78,6 +78,24 @@ CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
 CONFIG_BT_NIMBLE_MAX_BONDS=1
 CONFIG_BT_NIMBLE_SECURITY_ENABLE=y
 CFG
+profile="${CHR_R05_PROFILE:-baseline}"
+case "$profile" in
+  baseline) ;;
+  peripheral-only)
+    cat >> sdkconfig.defaults <<'CFG'
+# R05B: outbound peripheral only, retain security and error logging.
+CONFIG_BT_NIMBLE_ROLE_CENTRAL=n
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=n
+CONFIG_BT_NIMBLE_SVC_HID_MAX_INSTANCES=1
+CONFIG_BT_NIMBLE_SVC_HID_MAX_RPTS=1
+CONFIG_BT_NIMBLE_LOG_LEVEL_ERROR=y
+CONFIG_BT_NIMBLE_SM_LEGACY=y
+CONFIG_BT_NIMBLE_SM_SC=y
+CFG
+    ;;
+  *) echo "Unknown footprint profile"; exit 1 ;;
+esac
+echo "CHR_R05_PROFILE=$profile"
 export IDF_TARGET=esp32
 idf.py reconfigure
 lock_gate
@@ -85,6 +103,11 @@ component_gate
 for cfg in CONFIG_BT_ENABLED=y CONFIG_BT_NIMBLE_ENABLED=y CONFIG_BTDM_CTRL_MODE_BLE_ONLY=y CONFIG_BT_NIMBLE_HID_SERVICE=y CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1 CONFIG_BT_NIMBLE_MAX_BONDS=1 CONFIG_BT_NIMBLE_SECURITY_ENABLE=y; do
   grep -Fx "$cfg" sdkconfig
 done
+if test "$profile" = peripheral-only; then
+  for cfg in '# CONFIG_BT_NIMBLE_ROLE_CENTRAL is not set' '# CONFIG_BT_NIMBLE_ROLE_OBSERVER is not set' CONFIG_BT_NIMBLE_SVC_HID_MAX_INSTANCES=1 CONFIG_BT_NIMBLE_SVC_HID_MAX_RPTS=1 CONFIG_BT_NIMBLE_LOG_LEVEL_ERROR=y CONFIG_BT_NIMBLE_SM_LEGACY=y CONFIG_BT_NIMBLE_SM_SC=y CONFIG_BT_NIMBLE_ROLE_BROADCASTER=y; do
+    grep -Fx "$cfg" sdkconfig
+  done
+fi
 set +e
 idf.py build
 status=$?
@@ -106,6 +129,9 @@ if test -f build/mcu_fw.elf; then
     echo "UNEXPECTED_DIRECT_CALL"; exit 1
   fi
   echo "LINK_ROOT_PRESENT_NO_DIRECT_CALL_FOUND"
+  xtensa-esp32-elf-size -A build/mcu_fw.elf
+  echo "COMPONENT_SIZE_BREAKDOWN"
+  python -m esp_idf_size --archives build/mcu_fw.map || echo "COMPONENT_SIZE_REPORT_UNAVAILABLE"
 fi
 if test -f build/mcu_fw.bin; then
   bytes=$(stat -c %s build/mcu_fw.bin)
