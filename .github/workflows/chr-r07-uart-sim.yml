@@ -1,0 +1,48 @@
+name: CHR-R07 stock FPGA serializer atomicity witness
+on:
+  push:
+    branches: [dev/chr-r07]
+    paths:
+      - '.github/workflows/chr-r07-uart-sim.yml'
+      - 'research/chr_r07_uart/**'
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pinned source and bounded simulation
+        run: |
+          set -euo pipefail
+          command -v iverilog || { sudo apt-get update -qq ; sudo apt-get install -y --no-install-recommends iverilog ; }
+          iverilog -V | head -n 2 || true
+          t="$(mktemp -d)"
+          trap 'rm -rf "$t"' EXIT
+          git clone --no-checkout --filter=blob:none https://github.com/ModRetro/oss-chromatic-console-fpga.git "$t/fpga"
+          git clone --no-checkout --filter=blob:none https://github.com/ModRetro/oss-chromatic-console-mcu.git "$t/mcu"
+          fpga=a01aa375147943cbcd4a41f41585220d55e0c28a
+          mcu=63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+          f=esp32t/src/rtl/BSP/uart_packet_wrapper_tx.sv
+          s=esp32t/src/rtl/BSP/system_monitor.sv
+          test "$(git -C "$t/fpga" rev-parse "$fpga:$f")" = 40677fef1372b75ba68034b07539af037b975e1e
+          test "$(git -C "$t/fpga" rev-parse "$fpga:$s")" = 3a4dd41a200936095a87cae98665438868d4e175
+          git -C "$t/fpga" show "$fpga:$f" > "$t/uart_packet_wrapper_tx.sv"
+          git -C "$t/fpga" show "$fpga:$s" > "$t/system_monitor.sv"
+          grep -F "tx_senddata = {2'd0, buttons[13:8]}" "$t/system_monitor.sv"
+          grep -F "tx_senddata = buttons[7:0]" "$t/system_monitor.sv"
+          for ext in c h; do
+            p="components/crc/crc8_sae_j1850.$ext"
+            git -C "$t/mcu" show "$mcu:$p" > "$t/crc8_sae_j1850.$ext"
+          done
+          test "$(git hash-object "$t/crc8_sae_j1850.c")" = 370c565e3211c5d3632d2e4ab2140399cbb8d0f4
+          test "$(git hash-object "$t/crc8_sae_j1850.h")" = 2cad40b42a9363d34f436b9f09d852813707e4a3
+          echo "R07_UART_SOURCE_HASH_GATE_PASS"
+          # Same serializer and byte mux shape. Testbench UART-ready stub, not FPGA synthesis.
+          iverilog -g2012 -s tb -o "$t/sim" "$t/uart_packet_wrapper_tx.sv" research/chr_r07_uart/tb.sv
+          timeout 10 vvp "$t/sim" | tee "$t/frames"
+          cc -std=c11 -Wall -Wextra -Werror -I"$t" "$t/crc8_sae_j1850.c" research/chr_r07_uart/check_crc.c -o "$t/check"
+          "$t/check" < "$t/frames"
