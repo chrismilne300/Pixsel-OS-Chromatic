@@ -1,0 +1,6 @@
+CHR-R09 MCU decoder CI — run 52146315107 job 161246667899, source 0f4c901b99d1ce191d2d3c21186646b8aed4ee66
+2026-12-27T17:38:06.6122780Z cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-12-27T17:38:08.0320285Z R09_MCU_WIRE_SOURCE_GATE_PASS exact_four_blobs
+2026-12-27T17:38:10.7762313Z /tmp/tmp.SpYiZ7oNxJ/parser.inc:143:29: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘int’ [-Wsign-compare]
+2026-12-27T17:38:11.6164855Z R09_STOCK_MCU_ZERO_COUNT_WITNESS stock_parser_reconstructs=1 dedicated_guard_rejects=1
+2026-12-27T17:38:11.6166527Z R09_MCU_WIRE_HOST_PASS valid=256 rejected=365 other_nonmatching=3 parser_errors=89 v1_markers=2 v2_markers=365
