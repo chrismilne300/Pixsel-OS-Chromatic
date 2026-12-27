@@ -1,0 +1,46 @@
+{
+  "rom": "R17_FIXTURE_ONLY.gb",
+  "rom_sha256": "dcad5a02e623e0c4364ffa25f4107785ba707afda467efcbfacdcd1396226c13",
+  "rom_size": 32768,
+  "header_check": "PASS",
+  "mapper": 0,
+  "sram": 0,
+  "libsha": "dca4b1d6e8dd7180317ef0e21e7bdc428ac68d916cdedad2827111aaedd84879",
+  "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+  "models": {
+    "dmg": {
+      "frames": 966,
+      "receipt": "52313746380000000002772a10160002a5",
+      "assertions": 56,
+      "failure_line": 0,
+      "max_provider_calls": 512,
+      "page_bytes": 119,
+      "fatfs_bytes": 42,
+      "dir_bytes": 16,
+      "filinfo_bytes": 22,
+      "cycle_reads": 512,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "total_cpu_writes": 1410897,
+      "unique_addresses": 642,
+      "bootstrap_sha256": "8e72c49b2960c6cdca1844378ee0b3bb403113e2e0c263947f9a0ca4ba5a7cd0"
+    },
+    "cgb": {
+      "frames": 966,
+      "receipt": "52313746380000000002772a10160002a5",
+      "assertions": 56,
+      "failure_line": 0,
+      "max_provider_calls": 512,
+      "page_bytes": 119,
+      "fatfs_bytes": 42,
+      "dir_bytes": 16,
+      "filinfo_bytes": 22,
+      "cycle_reads": 512,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "total_cpu_writes": 1410911,
+      "unique_addresses": 646,
+      "bootstrap_sha256": "b5b459fc90adbea237eed54455359f5b930326d5430a52b3aa19753093367555"
+    }
+  }
+}
