@@ -1,0 +1,40 @@
+name: CHR-R03 build-only qualification
+on:
+  push:
+    branches: [dev/chr-r03]
+    paths:
+      - '.github/workflows/chr-r03-build-only.yml'
+      - 'tools/chr_r03_build_only.sh'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    # Hosted runner only; no user device or USB passthrough.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [stock, hid-device, hid-host]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch Espressif image and record identity
+        run: |
+          set -euo pipefail
+          docker pull espressif/idf:v5.3
+          docker image inspect --format '{{json .RepoDigests}}' espressif/idf:v5.3
+      - name: Compile only; retain evidence in CI log
+        env:
+          BUILD_TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          # Image tag is recorded and exact SDK commit checked inside script.
+          # The checkout is mounted read-only; no device passthrough or privileges.
+          docker run --rm -v "$PWD:/research:ro" --entrypoint /bin/bash espressif/idf:v5.3 -c '
+            set -euo pipefail
+            . "$IDF_PATH/export.sh"
+            bash /research/tools/chr_r03_build_only.sh "$1"
+          ' bash "$BUILD_TARGET"
