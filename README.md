@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R14 (27 December 2026)
+## Research checkpoint: CHR-R15A (27 December 2026)
+
+- [Pocket Milo-based native cartridge menu prototype and tests](docs/CHR-R15_POCKET_MILO_UI_TEST.md).
+- Original 32 KiB mapper-0 monochrome GB ROM: recovered UI07Y font, frame and cursor, existing A21 primitives; five interactive status pages. SameBoy DMG and CGB compatibility tests: 76 assertions each, zero CPU cartridge/serial writes on exercised paths; actual Kaico boot and storage/transport not yet tested.
+- [Source and build instructions](research/chr-r15/integration/INTEGRATION.md), [QA reproduction](research/chr-r15/qa/README.md), [Milo provenance](research/chr-r15/milo/MILO_REUSE_PROVENANCE.md). Ordinary game only; never install as GBOS. No device writes or firmware update from this research environment.
+
+## Earlier checkpoint: CHR-R14 (27 December 2026)
 
 - [Stock-first Kaico Flashmaster qualification](docs/CHR-R14_STOCK_FIRST_FLASHMASTER.md)
 - Owner archive matches vendor reference, static boot-name audit and fresh unchanged A21 SameBoy tests pass. Exact cartridge OS-loader contract, SD transport and stock native Bluetooth file receiver remain unqualified.
