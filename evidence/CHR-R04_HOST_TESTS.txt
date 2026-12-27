@@ -1,0 +1,31 @@
+CHR-R04 genuine local host test receipts (2026-12-27)
+Python 3.12.16
+gcc (Debian 14.2.0-19) 14.2.0
+git version 2.56.1
+
+PASS: paced press/release drains to neutral
+REPRODUCED: coalesced event bit strands queued release; latch retains A
+REPRODUCED: full 10-entry queue drops neutral release
+REPRODUCED: OSD transition routes release locally, not FPGA
+PASS: OSD local action and alternate menu forwarding as source
+
+PASS: mock open/close with DTR=1 RTS=1 requests read+write handle and SetCommState; no UART write called
+PASS: mock open/close with DTR=0 RTS=0 requests read+write handle and SetCommState; no UART write called
+PASS: mock open/close with DTR=0 RTS=1 requests read+write handle and SetCommState; no UART write called
+PASS: mock open/close with DTR=1 RTS=0 requests read+write handle and SetCommState; no UART write called
+SOURCE-backed Win32 API invocation only: no driver/USB transaction capture and no physical access.
+
+PASS: sample validity, freshness, neutral, explicit enable, disconnect/reconnect and menu gate
+PASS: exhaustive 1024 physical status combinations; 3-byte report, no menu leakage
+
+shell syntax PASS
+release tools syntax PASS
+
+0d3fb4c64d59ec857afffa9b00faccbdbd060a9d5ee6a01da6e74124628dddf0  chr-r04/diagnostics/chr_r04_input_queue_repro.py
+4526e79e47d17457f8ec1f5b71a717304e3195d8ae86ebe49173f8d05d0854da  chr-r04/diagnostics/chr_r04_pyserial_win32_repro.py
+b30d578d69cf04f44f56c320849ce031d9327e7f039a5bbd4b18c3af0a51e54e  chr-r04/research/chr_r04_pad/pad.c
+fdb3775a0913e7200e8da6e7315fee716859c0a6c2dc28b6dd15a5bbf7b414b1  chr-r04/research/chr_r04_pad/pad.h
+def6de3fe43eee2f326f439cea0e92d112c9104250b13b94f8529b4f8206eff8  chr-r04/research/chr_r04_pad/test_pad.c
+1ca464c5903bb2c3d00c1051b237baf16d5cde2a0655e1dfd2566a1db0012b98  chr-r04/tools/chr_r04_release_app_compare.py
+ff050a034472267ba22729bab0b4a65bdffb1314cf566d284a96a69b7a52896f  chr-r04/tools/chr_r04_release_inventory.py
+81abf3b7295c9b4b2df093a9d40f2b68ef1c3632c5e20b82728ee36db743e12c  chr-r04/tools/chr_r04_stock_strict.sh
