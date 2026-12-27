@@ -1,0 +1,10 @@
+gb validated exact ROM hash and 174 instructions
+ direct writes: 99C3,99C7,99CB,99CF,9A03,9A07,9A0B,9A0F,C000,C001,FF00,FF0F,FF10,FF11,FF12,FF13,FF14,FF24,FF25,FF26,FF40,FF42,FF43,FF47,FFFF
+ indirect writes: tiles 8000–814F; map 9800–9BFF
+ stack pushes: DFEE–DFEF (calls non-nested), no other memory-writing opcodes
+ no cartridge address writes or serial SB/SC writes under standard GB mapping
+gbc validated exact ROM hash and 216 instructions
+ direct writes: 99C3,99C7,99CB,99CF,9A03,9A07,9A0B,9A0F,C000,C001,FF00,FF0F,FF10,FF11,FF12,FF13,FF14,FF24,FF25,FF26,FF40,FF42,FF43,FF47,FF4F,FF68,FF69,FFFF
+ indirect writes: tiles 8000–814F; map 9800–9BFF in banks 0 and 1
+ stack pushes: DFEE–DFEF (calls non-nested), no other memory-writing opcodes
+ no cartridge address writes or serial SB/SC writes under standard GB mapping
