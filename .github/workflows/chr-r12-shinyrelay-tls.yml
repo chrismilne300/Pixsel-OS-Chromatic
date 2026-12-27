@@ -1,0 +1,23 @@
+name: CHR-R12 pinned Shiny Relay TLS sender loopback
+on:
+  push:
+    branches: [dev/chr-r12]
+    paths:
+      - 'tools/chr_r12_shinyrelay_tls_host.py'
+      - '.github/workflows/chr-r12-shinyrelay-tls.yml'
+permissions:
+  contents: read
+jobs:
+  loopback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact upstream sender on loopback with original synthetic bytes
+        run: |
+          set -euo pipefail
+          python3 --version
+          openssl version
+          python3 tools/chr_r12_shinyrelay_tls_host.py

@@ -1,0 +1,14 @@
+PAYLOAD exact EverBoy A21 diagnostic GB 32768 5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c
+SOURCE_BLOB 0fbd462ffd5b26cac2d6eb919fb8f95fee223e5a PIN f38b41dc689741e7a51eb4917077999e754c0600
+CASE verified PASS events=Ask,Upload error=None
+READBACK 32768 5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c
+CASE wrong-certificate PASS events= error=The Chromatic code did not match. Start a fresh listening session.
+CASE ask-rejected PASS events=Ask error=The Chromatic could not accept the transfer (HTTP 403).
+CASE wrong-receiver-digest PASS events=Ask,Upload error=The Chromatic reported a different ROM checksum. Cancel on the console.
+READBACK 32768 5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c
+CASE empty-digest-upstream-accepts PASS events=Ask,Upload error=None
+READBACK 32768 5651bcd834dd057983515cbff29e2b54ac63ee0722cc3bc5bd2ff3a0202a334c
+CASE unsupported-.sms PASS events= error=Choose a .gb or .gbc file.
+CASE unsupported-.nes PASS events= error=Choose a .gb or .gbc file.
+CASE undersized PASS events= error=The ROM must be between 336 bytes and 4 MiB.
+CHR_R12_TLS_LOOPBACK_PASS 8 cases; actual sender, simulated receiver, payload kind=exact EverBoy A21 diagnostic GB; no RF/device/SD
