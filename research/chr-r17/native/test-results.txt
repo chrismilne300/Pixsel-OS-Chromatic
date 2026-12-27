@@ -1,0 +1,50 @@
+GBDK path /tmp/chr-r17/native/toolchain/gbdk
+/tmp/chr-r17/native/toolchain/gbdk/bin/lcc $Id: lcc.c,v 2.0 2025/05/19 15:20:28 gbdk-2020 Exp $
+
+SDCC : z80/sm83/mos6502/mos65c02 TD- 4.5.1 #15267 (Linux)
+published under GNU General Public License (GPL)
+PIN src/pff.c c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5
+PIN include/pff.h 78e9e50cc34730cf13a52c9f6503fae042fb7709
+PIN include/pffconf.h 2146c201173afe7cba8cb82a4ac3193419e6daca
+PIN include/diskio.h a1430d17b7ce0d158a9b8b205c633b4d823e4825
+PIN LICENSE 0570f8ba54384ba8ac0bd798c4f65a9c5c50f238
+PFF_FIXTURE_CONFIG_SHA256 45b7c1e28e22afd35d92f759b21cc6615c565f0aac4b3b2b0c10d61ce1c7fce6
+CASE 0 CAPACITY 67232 PAIRED_METADATA_SECTORS 8 SHA256 01a1e6d3508ba3d6a0dbd0d147720dbad3b040c7febac0551f9045b1c388232f
+CASE 1 CAPACITY 69280 PAIRED_METADATA_SECTORS 9 SHA256 023071d1b5b595095a7bf9166bf6628b90fa559ed27a95368625272268e77f28
+CASE 2 CAPACITY 69280 PAIRED_METADATA_SECTORS 9 SHA256 ea85d806c667d270e1086c35ec4c883e8889127f941fb6c020e4ffeb905c0d16
+HOST assertions=56 failure_line=0 max_provider_calls=512 cycle_reads=512 page_bytes=132 fatfs_bytes=44 dir_bytes=32 filinfo_bytes=24
+src/r17_catalogue.c:
+src/r17_fixture_test.c:
+build/txt/src/pff.c:
+build/txt/src/pff.c:502: warning 126: unreachable code
+build/txt/src/pff.c:529: warning 126: unreachable code
+build/txt/src/pff.c:533: warning 110: conditional flow changed by optimizer: so said EVELYN the modified DOG
+build/txt/src/pff.c:533: warning 126: unreachable code
+build/txt/src/pff.c:680: warning 126: unreachable code
+build/txt/src/pff.c:681: warning 126: unreachable code
+build/txt/src/pff.c:682: warning 126: unreachable code
+build/txt/src/pff.c:683: warning 126: unreachable code
+build/txt/src/pff.c:797: warning 126: unreachable code
+build/txt/src/pff.c:798: warning 126: unreachable code
+build/txt/src/pff.c:870: warning 126: unreachable code
+build/txt/src/pff.c:871: warning 126: unreachable code
+build/txt/src/pff.c:876: warning 126: unreachable code
+build/txt/src/pff.c:879: warning 126: unreachable code
+_CODE                  00000200    000036AC =       13996. bytes (REL,CON)
+_HOME                  000038AC    000001FC =         508. bytes (REL,CON)
+_DATA                  0000C0A0    000000C3 =         195. bytes (REL,CON)
+_INITIALIZED           0000C163    00000001 =           1. bytes (REL,CON)
+_DATA=0xC0A0
+_CODE=0x0200
+dmg {'observed_high_wram_min': '0xdf11', 'observed_high_wram_max': '0xdfff', 'observed_high_wram_unique': 239, 'frames': 966, 'receipt': '52313746380000000002772a10160002a5', 'assertions': 56, 'failure_line': 0, 'max_provider_calls': 512, 'page_bytes': 119, 'fatfs_bytes': 42, 'dir_bytes': 16, 'filinfo_bytes': 22, 'cycle_reads': 512, 'cart_writes': 0, 'serial_writes': 0, 'total_cpu_writes': 1410897, 'unique_addresses': 642, 'bootstrap_sha256': '8e72c49b2960c6cdca1844378ee0b3bb403113e2e0c263947f9a0ca4ba5a7cd0'}
+cgb {'observed_high_wram_min': '0xdf11', 'observed_high_wram_max': '0xdfff', 'observed_high_wram_unique': 239, 'frames': 966, 'receipt': '52313746380000000002772a10160002a5', 'assertions': 56, 'failure_line': 0, 'max_provider_calls': 512, 'page_bytes': 119, 'fatfs_bytes': 42, 'dir_bytes': 16, 'filinfo_bytes': 22, 'cycle_reads': 512, 'cart_writes': 0, 'serial_writes': 0, 'total_cpu_writes': 1410911, 'unique_addresses': 646, 'bootstrap_sha256': 'b5b459fc90adbea237eed54455359f5b930326d5430a52b3aa19753093367555'}
+Program is running, use 'interrupt' to stop execution.
+a849b09d41573734270608bd7f7e4f0bbbef66ba246690b0fa95774a5c825841  src/prepare_fixture.py
+4e070542aeed760d08fd1dd8664acc069674388f1fb790774ed0a466c032d849  src/r17_catalogue.c
+78605585de6ba1b9de68db6d3004d542eefbd60bd49cee62882fe0fae9c80dc0  src/r17_catalogue.h
+a16f3287c4e6aa4ec4655815c680eaa91ac7903805cd972580803a4dbd30866e  src/r17_fixture_test.c
+901c368c3a9f34940cc08d1bbbd9879628f3a52fc0a37bd7658e7dd32e226dd1  src/run_sameboy.py
+915f9d723a1fc48cb4c55e63269c9a7e7deb9fe0ce7953aa35ab1c4f1d763863  build/R17_FIXTURE_ONLY.gb
+e359d5882af5512da8398146749d926b8ef0ebd4ea00b9dc4f03916fc2e7a77c  build/R17_FIXTURE_ONLY.map
+eabbf9198c2e69c745b8a37d002cf4529c918e38efc5bbcf3e91ae5a2e83b61f  build/r17_fixture.h
+7f07b9513a88830f0302a5bd52862a13762683d0548067a141be732a384e7048  sameboy-receipt.json
