@@ -1,0 +1,68 @@
+CHR-R02 HOST-ONLY TEST RECEIPT
+Project date: 2026-12-27
+Python 3.12.16
+cc (Debian 14.2.0-19) 14.2.0
+git version 2.56.1
+Upstream C SHA256:
+d13695ff34bd1a8d4055d6a071951137f55e22d71466bf972928ca2f7a854d0c  scratch/upstream/diskio.c
+Verified original Git blob IDs:
+9bebdc173c953fc6964418a775b402cb0c93ed52
+2d28155d6be318cce1dedf468aef746f29633a20
+095d688e09c9db045339b55e920c87484463ab5f
+2a0dcaa05c2d3258ea6edd3cc764a93adcb144bf
+Diagnostic source SHA256:
+ea4de4badaa48390fcdde8d0c12b0c7e4566dfaf8a29eb1e3bbdc862cd13459d  chr-r02/diagnostics/chr_r02_sector_model.py
+b2e08d454111ba9dd622973514669449cc6f8d7d73166c81a77ff85984ef46ff  chr-r02/diagnostics/chr_r02_upstream_repro.py
+CHR-R01 regression:
+CHR-R01 OFFLINE SELF-TEST PASS (synthetic packets and synthetic sector only)
+fixture_sha256=9d8eb96584a1659bc358d8b72c8944fa67bf8cfc9408039aa4286db66f2163fe
+physical_usb=NOT_TESTED cartridge=NOT_TOUCHED firmware=NOT_TOUCHED
+Exact upstream defect reproduction:
+REPRODUCED: SDHC failed read cached stale data and subsequent read returned RES_OK
+REPRODUCED: SDSC cache key was byte address; false hit for unrelated LBA
+UPSTREAM REPRODUCTION PASS (two defects, host SPI stub only)
+New in-memory model:
+test_bad_token (__main__.Tests.test_bad_token) ... ok
+test_busy_timeout (__main__.Tests.test_busy_timeout) ... ok
+test_cache_not_poisoned (__main__.Tests.test_cache_not_poisoned) ... ok
+test_corrupt_crc (__main__.Tests.test_corrupt_crc) ... ok
+test_corrupt_payload (__main__.Tests.test_corrupt_payload) ... ok
+test_crc_reference (__main__.Tests.test_crc_reference) ... ok
+test_extra_data (__main__.Tests.test_extra_data) ... ok
+test_lba_bounds (__main__.Tests.test_lba_bounds) ... ok
+test_pair_disagreement (__main__.Tests.test_pair_disagreement) ... ok
+test_r1_error (__main__.Tests.test_r1_error) ... ok
+test_r1_timeout (__main__.Tests.test_r1_timeout) ... ok
+test_read_fresh_cannot_use_cache (__main__.Tests.test_read_fresh_cannot_use_cache) ... ok
+test_reject_write_command (__main__.Tests.test_reject_write_command) ... ok
+test_same_fixture_rejected (__main__.Tests.test_same_fixture_rejected) ... ok
+test_sdsc_collision_prevented (__main__.Tests.test_sdsc_collision_prevented) ... ok
+test_slice_bounds (__main__.Tests.test_slice_bounds) ... ok
+test_token_timeout (__main__.Tests.test_token_timeout) ... ok
+test_truncated (__main__.Tests.test_truncated) ... ok
+test_verified_pair (__main__.Tests.test_verified_pair) ... ok
+test_wrong_lba (__main__.Tests.test_wrong_lba) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.010s
+
+OK
+Recovered Lab18N test:
+test_frame (__main__.Probe.test_frame) ... ok
+test_invalid_len (__main__.Probe.test_invalid_len) ... ok
+test_joint (__main__.Probe.test_joint) ... ok
+test_private (__main__.Probe.test_private) ... ok
+test_scan (__main__.Probe.test_scan) ... ok
+test_wrong_prefix_and_length (__main__.Probe.test_wrong_prefix_and_length) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+Tool availability:
+idf.py NOT AVAILABLE
+gw_sh NOT AVAILABLE
+openFPGALoader NOT AVAILABLE
+javac NOT AVAILABLE
+docker NOT AVAILABLE
+NO PHYSICAL USB CONNECTION, BLE SCAN/PAIR, FLASH, SD OR CARTRIDGE ACCESS ATTEMPTED.
