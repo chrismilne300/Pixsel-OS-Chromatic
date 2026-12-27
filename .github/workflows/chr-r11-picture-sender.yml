@@ -22,6 +22,9 @@ jobs:
           trap 'rm -rf "$work"' EXIT
           java -version
           cc --version | head -1
-          python3 "$d/qualify_sender.py" --work-dir "$work"
+          python3 "$d/qualify_sender.py" --work-dir "$work/v3"
+          python3 "$d/qualify_sender.py" --app-version 4 --work-dir "$work/v4"
+          for name in palette4.bin magenta4.bin palette32.bin; do cmp "$work/v3/$name" "$work/v4/$name"; done
           cc -std=c11 -Wall -Wextra -Werror -pedantic -g -fsanitize=address,undefined "$d/chr_r11_image_rx.c" "$d/test_image_rx.c" -o "$work/test_image_rx"
-          "$work/test_image_rx" "$work/palette4.bin"
+          "$work/test_image_rx" "$work/v3/palette4.bin"
+          "$work/test_image_rx" "$work/v4/palette4.bin"

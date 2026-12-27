@@ -36,11 +36,11 @@ static uint32_t panel_rgb666(uint16_t p) {
     uint32_t r=(p>>11)&31,g=(p>>6)&31,b=p&31;
     return (((b<<1)|(b&1))<<12)|(((g<<1)|(g&1))<<6)|((r<<1)|(r&1));
 }
-static const uint16_t expected[16] = {
+static uint16_t expected[16] = {
     0xf800,0x07e0,0x001f,0xffff, 0,0xffe0,0x07ff,0xfc00,
     0x8200,0x8410,0x0210,0x87f0, 0x2104,0x4208,0x841f,0xff14
 };
-static void render(const uint8_t *payload) {
+static void render(const uint8_t *payload,bool log_crop) {
     assert(sizeof(lv_color_t)==2);
     assert(panel_rgb666(0xf81f)==panel_rgb666(0xf83f));
     assert(opaque_pixel(0xf81f)!=0xf81f);
@@ -79,25 +79,44 @@ static void render(const uint8_t *payload) {
         if(x>=40 && x<44 && y>=40 && y<44)c=opaque_pixel(expected[(y-40)*IW+x-40]);
         assert(captured[y*W+x].full==c); ++checks;
     }
-    /* Exercise integer zoom in the real host renderer; not target memory
-     * or timing qualification. Check each source-cell centre. */
+    printf("CHR_R11_NATIVE_RGB565_RASTER_PASS pixels=%u\n",checks); fflush(stdout);
+    /* Pinned LVGL's software transform adds 0x80 before >>8, rounding
+     * to nearest source pixel. Prior +4 samples were half-pixel ties
+     * and selected the next pixel. Test all 32x32 output crop pixels
+     * against the exact inverse-zoom/rounding relationship instead. */
     lv_img_set_zoom(img,LV_IMG_ZOOM_NONE*8); refresh(d,s);
     unsigned zoom_checks=0;
-    for(int y=0;y<IH;++y)for(int x=0;x<IW;++x) {
-        assert(captured[(40+y*8+4)*W+40+x*8+4].full==opaque_pixel(expected[y*IW+x]));
-        ++zoom_checks;
+    for(int y=0;y<32;++y)for(int x=0;x<32;++x) {
+        int ix=(x+4)/8,iy=(y+4)/8;
+        uint16_t c=(ix<IW && iy<IH)?opaque_pixel(expected[iy*IW+ix]):BG;
+        uint16_t got=captured[(40+y)*W+40+x].full;
+        if(got!=c)fprintf(stderr,"zoom mismatch x=%d y=%d got=%04x expected=%04x\n",x,y,got,c);
+        assert(got==c); ++zoom_checks;
     }
     assert(captured[0].full==BG && captured[W*H-1].full==BG);
+    /* Actual 32x32 crop read back from LVGL's capture buffer, as
+     * explicit little-endian RGB565 (not re-rendered input). */
+    if(log_crop) {
+        printf("CHR_R11_LVGL_ZOOM_CROP_RGB565LE_HEX=");
+        for(int y=0;y<32;++y)for(int x=0;x<32;++x) {
+            uint16_t v=captured[(40+y)*W+40+x].full;
+            printf("%02x%02x",(unsigned)(v&255),(unsigned)(v>>8));
+        }
+        putchar('\n'); fflush(stdout);
+    }
     lv_obj_del(img); lv_img_cache_invalidate_src(&image); refresh(d,s);
     for(unsigned i=0;i<W*H;++i){assert(captured[i].full==BG);++checks;}
     memset(pixels,0,sizeof(pixels));
-    printf("CHR_R11_LVGL_RAM_IMAGE_PASS dims=4x4 payload_bytes=%zu native_teardown_checks=%u zoom_center_checks=%u chroma_key_math=PASS host_drawbuf_bytes=%zu\n",
+    printf("CHR_R11_LVGL_RAM_IMAGE_PASS dims=4x4 payload_bytes=%zu native_teardown_checks=%u zoom_crop_checks=%u chroma_key_math=PASS host_drawbuf_bytes=%zu\n",
         sizeof(pixels),checks,zoom_checks,sizeof(drawbuf));
 }
 /* Actual receiver source consumes an exact Java-sender-generated packet;
  * a bad checksum must not produce a displayable payload. */
 int main(int argc,char **argv) {
-    if(argc!=2){fprintf(stderr,"Usage: %s sender_packet.bin\n",argv[0]);return 2;}
+    if(argc!=3){fprintf(stderr,"Usage: %s sender_packet.bin palette|magenta\n",argv[0]);return 2;}
+    bool magenta=!strcmp(argv[2],"magenta");
+    assert(magenta || !strcmp(argv[2],"palette"));
+    if(magenta)expected[0]=0xf81f;
     FILE *fp=fopen(argv[1],"rb"); assert(fp);
     uint8_t packet[40], payload[CHR_R11_IMAGE_PIXELS_BYTES], bad[40];
     assert(fread(packet,1,sizeof(packet),fp)==sizeof(packet)); assert(fgetc(fp)==EOF);
@@ -118,7 +137,7 @@ int main(int argc,char **argv) {
     assert(!chr_r11_image_take(&rx,1,payload));
     assert(chr_r11_image_take(&rx,2,payload));
     assert(!chr_r11_image_take(&rx,2,payload));
-    render(payload);
+    render(payload,!magenta);
     memset(payload,0,sizeof(payload));
     return 0;
 }

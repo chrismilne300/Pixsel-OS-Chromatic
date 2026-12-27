@@ -1,0 +1,18 @@
+Run 52150880654, job 161261274292, head 3ed8176a90d541cc5f97a8515355f82e3c38b16b. Failure receipt: selected actual log lines only. Full native raster checks preceded the zoom assertion in test source, but no separate PASS marker was emitted.
+2026-12-27T18:15:26.2451927Z [36;1mecho "6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  $temp/palette4.bin" | sha256sum -c -[0m
+2026-12-27T18:15:26.2460916Z [36;1m  -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin --entrypoint /bin/bash "$image" -c '[0m
+2026-12-27T18:15:27.6565923Z ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+2026-12-27T18:15:27.6566776Z PIXELS palette4.bin a413983440cc805a852f7ba5a197fdd0d7d8224d1226004fab3e0afd594ab0a2
+2026-12-27T18:15:27.6567437Z HEX palette4.bin 2149100400040000f8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffdc
+2026-12-27T18:15:27.6571732Z PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+2026-12-27T18:15:27.6677738Z /tmp/tmp.GdfUcT7LZR/palette4.bin: OK
+2026-12-27T18:16:46.2754912Z COMPONENT_MANAGER=2.0.0 LOCK_FORMAT=2.0.0
+2026-12-27T18:16:49.1129471Z STOCK_MCU_COMMIT=63ed3b62b16768ad2415c9e3b865b438ca40fcc6
+2026-12-27T18:16:53.4062006Z ORIGINAL_LOCK_SHA=f82d0aa8d5404d1cd3042cb569bdaf8a6e3638cf7e23951252bdd8b0f7ef2f08
+2026-12-27T18:16:53.4079426Z CURRENT_LOCK_SHA=f82d0aa8d5404d1cd3042cb569bdaf8a6e3638cf7e23951252bdd8b0f7ef2f08
+2026-12-27T18:16:53.4090592Z STRICT_LOCK_PASS
+2026-12-27T18:16:53.6881563Z LVGL_CONTENT_HASH_PASS=d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53
+2026-12-27T18:16:53.7273559Z 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  /fixtures/palette4.bin
+2026-12-27T18:17:04.4498875Z render_test: /research/research/chr-r11/picture/lvgl_fixture.c:87: render: Assertion `captured[(40+y*8+4)*W+40+x*8+4].full==opaque_pixel(expected[y*IW+x])' failed.
+2026-12-27T18:17:04.5464803Z /fixtures/host.sh: line 77:   973 Aborted                 timeout 30 "$tmp/render_test" "$CHR_R11_SENDER_PACKET"
+2026-12-27T18:17:05.5361631Z ##[error]Process completed with exit code 134.

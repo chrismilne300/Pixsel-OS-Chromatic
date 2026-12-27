@@ -1,0 +1,39 @@
+openjdk 21.0.13.1 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-deb13u1-Debian, mixed mode, sharing)
+cc (Debian 14.2.0-19) 14.2.0
+APP_SOURCE_VERSION 3
+SOURCE_BLOB 3debe152db2f5e62fe01b56f40c3e8f9e229ab96 ImageTransferFragment.java
+SOURCE_BLOB c51a88916dc8b4eed40326173527a09812dbb859 BlePeripheralUart.java
+SOURCE_BLOB 058c1ec86ea92341ce80d3973d59ac10d4d2b1f5 ImageTransferFormatSelectorPageFragment.java
+ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+PIXELS palette4.bin a413983440cc805a852f7ba5a197fdd0d7d8224d1226004fab3e0afd594ab0a2
+HEX palette4.bin 2149100400040000f8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffdc
+ACTUAL_PINNED_JAVA magenta4.bin 40 bytes sha256 1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c
+PIXELS magenta4.bin e5a5c8a58d38beb48246e226d4b7aa6ee2be2418eb28f2a555ca41feb2c5e6fd
+HEX magenta4.bin 214910040004001ff8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffbd
+ACTUAL_PINNED_JAVA palette32.bin 2056 bytes sha256 a404eef81e9387d3f1526642f8ed8fcd4ac230dc3b2827c93f070cb14a691323
+PIXELS palette32.bin dc59b9b650f3dca9c9b63819e64ce61f9577acaee7ea75017fa0a002a7f64afa
+PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+ACTUAL_JAVA_FRAME verified exact expected bytes
+PASS 39 split points, byte-by-byte, 320 single-bit corruptions, 39 prefix aborts, owner isolation, overrun/extra/empty/null rejection, no early output, atomic take+clear
+RX_CONTEXT_BYTES 64 (host ABI only)
+APP_SOURCE_VERSION 4
+SOURCE_BLOB e4cfccd1210db8a32f6d8d80d6999ac79a99a716 ImageTransferFragment.java
+SOURCE_BLOB eba5245377e446e1a3d930c3a2801b5cb06f9bcc BlePeripheralUart.java
+SOURCE_BLOB 7c89d35af206afa07c09ca7056f17ee006feac60 ImageTransferFormatSelectorPageFragment.java
+ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+PIXELS palette4.bin a413983440cc805a852f7ba5a197fdd0d7d8224d1226004fab3e0afd594ab0a2
+HEX palette4.bin 2149100400040000f8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffdc
+ACTUAL_PINNED_JAVA magenta4.bin 40 bytes sha256 1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c
+PIXELS magenta4.bin e5a5c8a58d38beb48246e226d4b7aa6ee2be2418eb28f2a555ca41feb2c5e6fd
+HEX magenta4.bin 214910040004001ff8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffbd
+ACTUAL_PINNED_JAVA palette32.bin 2056 bytes sha256 a404eef81e9387d3f1526642f8ed8fcd4ac230dc3b2827c93f070cb14a691323
+PIXELS palette32.bin dc59b9b650f3dca9c9b63819e64ce61f9577acaee7ea75017fa0a002a7f64afa
+PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+ACTUAL_JAVA_FRAME verified exact expected bytes
+PASS 39 split points, byte-by-byte, 320 single-bit corruptions, 39 prefix aborts, owner isolation, overrun/extra/empty/null rejection, no early output, atomic take+clear
+RX_CONTEXT_BYTES 64 (host ABI only)
+BINARY_IDENTICAL palette4.bin
+BINARY_IDENTICAL magenta4.bin
+BINARY_IDENTICAL palette32.bin

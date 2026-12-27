@@ -22,15 +22,16 @@ jobs:
           set -euo pipefail
           temp="$(mktemp -d)"
           trap 'rm -rf "$temp"' EXIT
-          python3 research/chr-r11/bluetooth/qualify_sender.py --work-dir "$temp"
+          python3 research/chr-r11/bluetooth/qualify_sender.py --app-version 4 --work-dir "$temp"
           echo "6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e  $temp/palette4.bin" | sha256sum -c -
+          echo "1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c  $temp/magenta4.bin" | sha256sum -c -
           python3 tools/chr_r11_lvgl_host.py tools/chr_r07_size_matrix.sh "$temp/host.sh"
           bash -n "$temp/host.sh"
           image=espressif/idf@sha256:89df2532b2f5df278a8cca6a06358f6e615628aabeb0f7e639e27646a23208d7
           docker pull "$image"
           docker image inspect --format '{{json .RepoDigests}}' "$image"
           docker run --rm -v "$PWD:/research:ro" -v "$temp:/fixtures:ro" \
-            -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin --entrypoint /bin/bash "$image" -c '
+            -e CHR_R11_SENDER_PACKET=/fixtures/palette4.bin -e CHR_R11_MAGENTA_PACKET=/fixtures/magenta4.bin --entrypoint /bin/bash "$image" -c '
             set -euo pipefail
             . "$IDF_PATH/export.sh"
             bash /fixtures/host.sh

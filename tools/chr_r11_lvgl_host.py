@@ -22,12 +22,14 @@ mapfile -t lvfiles < <(find "$lv/src" -name '*.c' | sort)
 pic=/research/research/chr-r11/picture
 ble=/research/research/chr-r11/bluetooth
 test -r "$CHR_R11_SENDER_PACKET"
-sha256sum "$CHR_R11_SENDER_PACKET" "$ble/chr_r11_image_rx.c" "$ble/chr_r11_image_rx.h" "$pic/lvgl_fixture.c"
+test -r "$CHR_R11_MAGENTA_PACKET"
+sha256sum "$CHR_R11_SENDER_PACKET" "$CHR_R11_MAGENTA_PACKET" "$ble/chr_r11_image_rx.c" "$ble/chr_r11_image_rx.h" "$pic/lvgl_fixture.c"
 cc --version | head -1
 cc -std=c99 -O2 -DLV_CONF_SKIP -DLV_COLOR_DEPTH=16 -DLV_COLOR_16_SWAP=0 \
     '-DLV_COLOR_CHROMA_KEY=lv_color_hex(0xFF00FF)' -DLV_USE_ASSERT_STYLE=1 \
     -I"$lv" -I"$ble" "${lvfiles[@]}" "$ble/chr_r11_image_rx.c" "$pic/lvgl_fixture.c" -lm -o "$tmp/render_test"
-timeout 30 "$tmp/render_test" "$CHR_R11_SENDER_PACKET"
+timeout 30 "$tmp/render_test" "$CHR_R11_SENDER_PACKET" palette
+timeout 30 "$tmp/render_test" "$CHR_R11_MAGENTA_PACKET" magenta
 lock_gate
 component_gate
 test -z "$(git diff --name-only)"

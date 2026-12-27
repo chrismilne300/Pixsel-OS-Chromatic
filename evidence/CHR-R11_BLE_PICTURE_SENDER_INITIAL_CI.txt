@@ -1,0 +1,24 @@
+Repository: chrismilne300/Pixsel-OS-Chromatic
+Commit: 3ed8176a90d541cc5f97a8515355f82e3c38b16b
+Workflow: CHR-R11 exact Android image sender host qualification
+Run: https://github.com/chrismilne300/Pixsel-OS-Chromatic/actions/runs/52150880655
+Job: https://github.com/chrismilne300/Pixsel-OS-Chromatic/actions/runs/52150880655/job/161261274617
+Tool-observed run/job conclusion: success/completed.
+Selected retrieved log lines (not full log):
+2026-12-27T18:15:26.4418659Z openjdk version "17.0.21.1" 2026-11-17
+2026-12-27T18:15:26.4547969Z cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-12-27T18:15:26.6230146Z SOURCE_BLOB 3debe152db2f5e62fe01b56f40c3e8f9e229ab96 ImageTransferFragment.java
+2026-12-27T18:15:26.8895629Z SOURCE_BLOB c51a88916dc8b4eed40326173527a09812dbb859 BlePeripheralUart.java
+2026-12-27T18:15:27.0491915Z SOURCE_BLOB 058c1ec86ea92341ce80d3973d59ac10d4d2b1f5 ImageTransferFormatSelectorPageFragment.java
+2026-12-27T18:15:28.2489289Z ACTUAL_PINNED_JAVA palette4.bin 40 bytes sha256 6539eb26e7d0e7bf19c4aece8faea7de04c79ee6ea6c9993a0c954121a49832e
+2026-12-27T18:15:28.2490673Z PIXELS palette4.bin a413983440cc805a852f7ba5a197fdd0d7d8224d1226004fab3e0afd594ab0a2
+2026-12-27T18:15:28.2491526Z HEX palette4.bin 2149100400040000f8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffdc
+2026-12-27T18:15:28.2492353Z ACTUAL_PINNED_JAVA magenta4.bin 40 bytes sha256 1e4895dabde6d5b094e6c0d9dc52a4cfd393d5d55c5ea06a5d98aee77e9d613c
+2026-12-27T18:15:28.2493140Z PIXELS magenta4.bin e5a5c8a58d38beb48246e226d4b7aa6ee2be2418eb28f2a555ca41feb2c5e6fd
+2026-12-27T18:15:28.2493828Z HEX magenta4.bin 214910040004001ff8e0071f00ffff0000e0ffff0700fc008210841002f087042108421f8414ffbd
+2026-12-27T18:15:28.2494630Z ACTUAL_PINNED_JAVA palette32.bin 2056 bytes sha256 a404eef81e9387d3f1526642f8ed8fcd4ac230dc3b2827c93f070cb14a691323
+2026-12-27T18:15:28.2495355Z PIXELS palette32.bin dc59b9b650f3dca9c9b63819e64ce61f9577acaee7ea75017fa0a002a7f64afa
+2026-12-27T18:15:28.2496056Z PASS exact pinned Android sendImage + appendCrc; host synthetic RGBA stand-ins only
+2026-12-27T18:15:28.6289256Z ACTUAL_JAVA_FRAME verified exact expected bytes
+2026-12-27T18:15:28.6298106Z PASS 39 split points, byte-by-byte, 320 single-bit corruptions, 39 prefix aborts, owner isolation, overrun/extra/empty/null rejection, no early output, atomic take+clear
+2026-12-27T18:15:28.6330602Z RX_CONTEXT_BYTES 64 (host ABI only)

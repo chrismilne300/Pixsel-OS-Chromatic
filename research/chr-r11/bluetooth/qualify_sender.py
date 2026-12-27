@@ -16,18 +16,29 @@ FILES = {
     "BlePeripheralUart.java": (BASE+"ble/central/BlePeripheralUart.java","c51a88916dc8b4eed40326173527a09812dbb859"),
     "ImageTransferFormatSelectorPageFragment.java": (BASE+"app/imagetransfer/ImageTransferFormatSelectorPageFragment.java","058c1ec86ea92341ce80d3973d59ac10d4d2b1f5"),
 }
+V4_COMMIT = "1ad31a97f90315da7403585d9ad64f6e9c1ca3fa"
+V4_BASE = BASE+"v4/"
+V4_FILES = {
+    "ImageTransferFragment.java": (V4_BASE+"app/imagetransfer/ImageTransferFragment.java","e4cfccd1210db8a32f6d8d80d6999ac79a99a716"),
+    "BlePeripheralUart.java": (V4_BASE+"ble/central/BlePeripheralUart.java","eba5245377e446e1a3d930c3a2801b5cb06f9bcc"),
+    "ImageTransferFormatSelectorPageFragment.java": (V4_BASE+"app/imagetransfer/ImageTransferFormatSelectorPageFragment.java","7c89d35af206afa07c09ca7056f17ee006feac60"),
+}
 PALETTE = [0xff0000,0x00ff00,0x0000ff,0xffffff,0x000000,0xffff00,0x00ffff,0xff8000,
            0x804000,0x808080,0x004080,0x80ff80,0x202020,0x404040,0x8080ff,0xffe0a0]
 
 def git_blob(data):
     return hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
 
-def get_source(name, upstream):
-    path, sha = FILES[name]
+def get_source(name, upstream, version):
+    if version == "4":
+        files, repo, commit = V4_FILES, "Bluefruit_LE_Connect_Android_V4", V4_COMMIT
+    else:
+        files, repo, commit = FILES, "Bluefruit_LE_Connect_Android_v2", COMMIT
+    path, sha = files[name]
     if upstream:
         data = (upstream / name).read_bytes()
     else:
-        url = f"https://raw.githubusercontent.com/adafruit/Bluefruit_LE_Connect_Android_v2/{COMMIT}/{path}"
+        url = f"https://raw.githubusercontent.com/adafruit/{repo}/{commit}/{path}"
         with urllib.request.urlopen(url,timeout=40) as response:
             data = response.read(1024*1024)
     if git_blob(data) != sha:
@@ -117,15 +128,17 @@ def independent_expected(side,magenta):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--work-dir",type=pathlib.Path,required=True)
+    ap.add_argument("--app-version",choices=("3","4"),default="3",help="pinned legacy 3.5.0 or V4 4.0.0 source")
     ap.add_argument("--upstream-dir",type=pathlib.Path,help="local source copies; all verified against pinned Git blobs")
     args=ap.parse_args()
     w=args.work_dir.resolve()
     w.mkdir(parents=True,exist_ok=True)
-    frag=get_source("ImageTransferFragment.java",args.upstream_dir)
-    uart=get_source("BlePeripheralUart.java",args.upstream_dir)
-    presets=get_source("ImageTransferFormatSelectorPageFragment.java",args.upstream_dir)
+    print(f"APP_SOURCE_VERSION {args.app_version}",flush=True)
+    frag=get_source("ImageTransferFragment.java",args.upstream_dir,args.app_version)
+    uart=get_source("BlePeripheralUart.java",args.upstream_dir,args.app_version)
+    presets=get_source("ImageTransferFormatSelectorPageFragment.java",args.upstream_dir,args.app_version)
     assert "new Size(4, 4)," in presets and "new Size(32, 32)," in presets
-    send=extract(frag,777,859,"private void sendImage(")
+    send=extract(frag,774 if args.app_version=="4" else 777,856 if args.app_version=="4" else 859,"private void sendImage(")
     crc=extract(uart,308,322,"public static byte[] appendCrc(")
     java=w/"SenderFixture.java"
     java.write_text(WRAPPER+send+crc+"\n}\n",encoding="utf-8")
