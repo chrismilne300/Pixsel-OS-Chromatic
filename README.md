@@ -4,7 +4,13 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R13 (27 December 2026)
+## Research checkpoint: CHR-R14 (27 December 2026)
+
+- [Stock-first Kaico Flashmaster qualification](docs/CHR-R14_STOCK_FIRST_FLASHMASTER.md)
+- Owner archive matches vendor reference, static boot-name audit and fresh unchanged A21 SameBoy tests pass. Exact cartridge OS-loader contract, SD transport and stock native Bluetooth file receiver remain unqualified.
+- [Reproduction and actual emulator receipts](research/chr-r14/diag/README.md). Ordinary original ROM only; no physical writes, firmware override, or direct wireless transfer performed. Separate approval required for any physical test.
+
+## Earlier checkpoint: CHR-R13 (27 December 2026)
 
 - [Automatic flashcart library and both firmware tracks](docs/CHR-R13_AUTOMATIC_FLASHCART_LIBRARY.md)
 - Eleven host-only integration policy tests pass. Real Kaico detection and microSD transport are unqualified; no hardware firmware image or flashing.
