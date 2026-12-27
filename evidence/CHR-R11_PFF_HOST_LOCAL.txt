@@ -1,0 +1,62 @@
+SOURCE_BLOB txt LICENSE 0570f8ba54384ba8ac0bd798c4f65a9c5c50f238 3188
+SOURCE_BLOB txt README.md 9012e5f7aed4a0e8fce6b40afbe803ca70cc94db 2807
+SOURCE_BLOB txt Makefile 66b5bbc92da5b4698b1568959e24313298a1af4a 8964
+SOURCE_BLOB txt Makefile.targets 0589eb69f6f265badf4498ede32aa903bfeea140 1037
+SOURCE_BLOB txt include/diskio.h a1430d17b7ce0d158a9b8b205c633b4d823e4825 1108
+SOURCE_BLOB txt include/pff.h 78e9e50cc34730cf13a52c9f6503fae042fb7709 4851
+SOURCE_BLOB txt include/pffconf.h 2146c201173afe7cba8cb82a4ac3193419e6daca 1909
+SOURCE_BLOB txt src/pff.c c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5 48693
+SOURCE_BLOB txt include/gb/everdrivex/everdrivex.h 9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0 629
+SOURCE_BLOB txt include/gb/everdrivex/spi.h f9ac5dda32e99d7fee1a72701ab81ee94199e30b 979
+SOURCE_BLOB txt src/gb/everdrivex/diskio.c 66f6cf8b989c805ce62aa7c29230258c4d42e884 8934
+SOURCE_BLOB txt src/gb/everdrivex/spi.c c4c1b910e6a1cf5c981ec38586e4d206570a088d 331
+SOURCE_BLOB txt include/gb/ezflashjr/ezflashjr.h e3c76e2b8ef1bc529ae9423b296292cf79c9fc3d 2455
+SOURCE_BLOB txt src/gb/ezflashjr/diskio.c 27496c695604535811ab7da30cdb4f964559f30d 2885
+SOURCE_BLOB txt src/filebrowser.c 2335282c00cda6a42e17ceeb91fde33cf07054cb 11908
+SOURCE_BLOB txt src/main.c 2383c89340ec9915183131bd9cfa8b0fa7ef2f76 682
+SOURCE_BLOB txt src/globals.c acb98dfc3d3f49520d546c0d0c2a741ba26db8c9 91
+SOURCE_BLOB txt src/bankdata.c d80537bb57874054126b0114ca01690d1ce0f295 3364
+SOURCE_BLOB txt src/txt_player.c ba1e6b873eda3f43d01db0220959f21988cf3a00 14057
+SOURCE_BLOB txt include/txt_player.h 037c6d404858bd52ff1a4cb7a279b582d16c3651 1523
+SOURCE_BLOB txt src/pff_stub.c 339fa6a40ab979c79edd2d73bb895768217b0339 3107
+SOURCE_BLOB txt include/pff_stub.h e8ae881c93275811c8a7e8f896fbcd670dfb20f5 3435
+SOURCE_BLOB vgm LICENSE 7f784f74cc5445bf2329acbffe36701c7fafc9e4 1061
+SOURCE_BLOB vgm README.md 7f99ba6ff4986eb5e6679991b4dcf170ec71848f 408
+SOURCE_BLOB vgm Makefile e63541a9ebbf9e54d63941804b27d806f2554efd 8155
+SOURCE_BLOB vgm Makefile.targets a405357024eb89e368af96a9662a339a0d26bce8 883
+SOURCE_BLOB vgm include/diskio.h 9590c98847d599a8d5b52fce0dfa9331c119a895 1066
+SOURCE_BLOB vgm include/pff.h fc64eb9106a01850ee51539d30e4bd6227e5edd0 4704
+SOURCE_BLOB vgm include/pffconf.h 569138896fe87d929eb4f8d35f8ec1be201f69f6 1852
+SOURCE_BLOB vgm src/pff.c fbe6c3791db90730ae21e52cecaf73a72df16f46 47516
+SOURCE_BLOB vgm include/gb/everdrivex/everdrivex.h f61b23a7b3b569237e3ef3588d74bbd32ceb32f4 606
+SOURCE_BLOB vgm include/gb/everdrivex/spi.h f9ecaf7f8a47c35603886fdaa453783d888cee7e 945
+SOURCE_BLOB vgm src/gb/everdrivex/diskio.c 9bebdc173c953fc6964418a775b402cb0c93ed52 8670
+SOURCE_BLOB vgm src/gb/everdrivex/spi.c 5c6afd97e889bb8e78e28c69488590604b2074fc 315
+SOURCE_BLOB vgm include/gb/ezflashjr/ezflashjr.h fbc7d64a4ecc227cd3a4a98aa97e8564e9c766be 2395
+SOURCE_BLOB vgm src/gb/ezflashjr/diskio.c 2af7712e81d4fdc62f73027223ed7bcf1950cc1d 2781
+SOURCE_BLOB vgm src/filebrowser.c 2a93c4086dc3966d504e63f8183a2071467e17b3 10131
+SOURCE_BLOB vgm src/main.c c8eb6078a83c2db6364aa52853b56dd278130539 386
+SOURCE_BLOB vgm src/globals.c aa17818dced9a8fc74787636bdf9e9bef7ea5a33 86
+SOURCE_BLOB vgm src/bankdata.c 3be8e99f5d7fe306da72e2fc09dfaf009e7a8d0e 3241
+SOURCE_BLOB vgm src/gb/vgm_player.c fa2cc49c88705759c749d5036f44433a821bcdaf 6126
+SOURCE_BLOB vgm include/vgm_player.h 73292ce1c185df1c0e44167c75ed269f8b4fb075 732
+SOURCE_BLOB vgm src/buffers.s 38531f2a7d4ef48c36454196d19f53d861e408b3 100
+LF_IDENTICAL src/pff.c sha256=5e2803da920e6f57283a6b0db9f40a3dfaae0344adee16038bc3ec0bd82adace
+LF_IDENTICAL include/pff.h sha256=e01626263b36350d1e09963685ed5cdc19323fc23665102d26f10f63d21d71e3
+LF_IDENTICAL include/pffconf.h sha256=1aafc3ea4dad21d3bd8689df203b72a0ec26040a402598d693d35623f095cdfe
+LF_IDENTICAL include/diskio.h sha256=5815d90d5f35f70e946cb5b7202603aee18032703c2f7a7b6fa31cd70c1c7101
+LF_IDENTICAL src/gb/everdrivex/diskio.c sha256=d13695ff34bd1a8d4055d6a071951137f55e22d71466bf972928ca2f7a854d0c
+LF_IDENTICAL src/gb/everdrivex/spi.c sha256=4d4fb3e32e7d04941ab5d6c512bddb5c4748a2bf9f30e4418da9feb7666aeaa5
+LF_IDENTICAL include/gb/everdrivex/everdrivex.h sha256=097fb925fd7dc92cdf2ac879bb773f8ac84c4d87d65118124442ca9f28ffc372
+LF_IDENTICAL include/gb/everdrivex/spi.h sha256=530daa37b90c3dcdd66ec6416a133f70e7afc7a25ecc02792cf5790e81deafe6
+LF_IDENTICAL src/gb/ezflashjr/diskio.c sha256=fc19ff0feae330aa22432728d71ac0db815fbb23a8cc2b04a0bfd1fb3bb5e9d1
+LF_IDENTICAL include/gb/ezflashjr/ezflashjr.h sha256=2365b80347864664e1dad0c5f87dfa7723513c83c3b435d49738b65ed8413879
+SYNTHETIC_FIXTURE mbr_text sectors=8 bytes=1103 chain=3,7,5 sha256=a2b9f0ec7402afcbe19ecc5728f692137c91d79e22c13e324c2941e8e18e2e29
+SYNTHETIC_FIXTURE sfd_binary sectors=7 bytes=1103 chain=3,7,5 sha256=ec2d61c5e88ac2be4d07905b561e57725bd0d9c98c9b373fb6ff9c84e879db96
+HOST_TEST txt write_symbols_absent=1
+PFF_FIXTURE_PASS MBR_TEXT bytes=1103 entries=2 reads=37 fault_partial=2 failed_calls=1
+PFF_FIXTURE_PASS SFD_BINARY bytes=1103 entries=2 reads=34 fault_partial=2 failed_calls=1
+HOST_TEST vgm write_symbols_absent=1
+PFF_FIXTURE_PASS MBR_TEXT bytes=1103 entries=2 reads=37 fault_partial=2 failed_calls=1
+PFF_FIXTURE_PASS SFD_BINARY bytes=1103 entries=2 reads=34 fault_partial=2 failed_calls=1
+CHR_R11_PFF_REUSE_PASS

@@ -1,0 +1,28 @@
+name: CHR-R11 pinned Petit FatFs reuse
+on:
+  push:
+    branches: [dev/chr-r11]
+    paths:
+      - '.github/workflows/chr-r11-pff-reuse.yml'
+      - 'tools/chr_r11_pff_reuse.py'
+      - 'tools/chr_r11_pff_host_test.c'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pff-reuse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reuse exact pinned upstream filesystem, not hardware drivers
+        run: |
+          set -euo pipefail
+          python3 --version
+          gcc --version | head -1
+          echo "ea4de4badaa48390fcdde8d0c12b0c7e4566dfaf8a29eb1e3bbdc862cd13459d  diagnostics/chr_r02_sector_model.py" | sha256sum -c -
+          echo "739a9025a12b897c7646aec5e3c1696e43ec8cf09d763ace401689e0e039c806  diagnostics/chr_r06_fat32_model.py" | sha256sum -c -
+          echo "bc47ada550f4d92662bbe8da62136bcf9d1dc45d953d69a0503de5be6cb7718d  diagnostics/chr_r09_file_digest.py" | sha256sum -c -
+          python3 tools/chr_r11_pff_reuse.py
