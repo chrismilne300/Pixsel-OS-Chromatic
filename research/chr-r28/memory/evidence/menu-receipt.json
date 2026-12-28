@@ -1,0 +1,147 @@
+{
+  "lib_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+  "tests": {
+    "PXR19F-cgb": {
+      "rom_sha256": "f4b76ec1a4c0221443d41ad85fa653815d134dd296128d0a4576d92f1009c99f",
+      "nframes": 1679,
+      "assertions": 56,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "total_cpu_writes": 1808676,
+      "screens": {
+        "root": {
+          "sha256": "a0266404903ea3b7d0fa2a0685226be6808801d67908e23cb0ba533bb5b6050d",
+          "state": {
+            "magic": 25,
+            "depth": 0,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 4,
+            "total": 4,
+            "more": 0,
+            "seq": 1,
+            "path": ""
+          }
+        },
+        "rom-info": {
+          "sha256": "e842b2a74f09b9e7c3c303630475578f4886239930de732bb4a7b95afd004933",
+          "state": {
+            "magic": 25,
+            "depth": 0,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 1,
+            "valid": 1,
+            "count": 4,
+            "total": 4,
+            "more": 0,
+            "seq": 2,
+            "path": ""
+          }
+        },
+        "gb": {
+          "sha256": "6ddfce83e91bee6107deba2a7f8fe99f0a5b0591c1deb848b100178a76ff0f04",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 3,
+            "total": 3,
+            "more": 0,
+            "seq": 6,
+            "path": "GB"
+          }
+        },
+        "nested": {
+          "sha256": "55c6e7873dc7ff78500905ad6696cb42fad12d961b292f6ad4252918f7e12f5a",
+          "state": {
+            "magic": 25,
+            "depth": 2,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 1,
+            "total": 1,
+            "more": 0,
+            "seq": 7,
+            "path": "GB/NESTED"
+          }
+        },
+        "gbc-page1": {
+          "sha256": "85a0de22b8c4409305ebefcc94c6bfc7bb4a71ffcb985abb8d447d853c671565",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 6,
+            "total": 12,
+            "more": 1,
+            "seq": 11,
+            "path": "GBC"
+          }
+        },
+        "gbc-page2": {
+          "sha256": "67383cf3931261a33a854b5c325da57982b0748eaf70379e33462d376a2ef11f",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 1,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 6,
+            "total": 12,
+            "more": 0,
+            "seq": 12,
+            "path": "GBC"
+          }
+        },
+        "wrap": {
+          "sha256": "9a9445e9663721f2953765818f37992fe83c88cfe30260bc88594a23da2b1d33",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 5,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 6,
+            "total": 12,
+            "more": 1,
+            "seq": 14,
+            "path": "GBC"
+          }
+        }
+      }
+    }
+  },
+  "memory_audit": {
+    "shadow_oam": "C800-C89F",
+    "dma_base_c800": 1564,
+    "dma_base_c000": 0,
+    "workspace_changed_bytes": 0,
+    "fixture_selectors": "0100",
+    "actual_hardware_oam_bytes_equal": 160,
+    "r27_raw": 506,
+    "r27_pairs": 253,
+    "sticky": 0,
+    "physical_access": false
+  }
+}
