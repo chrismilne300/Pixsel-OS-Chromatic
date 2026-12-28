@@ -1,0 +1,2 @@
+ALLOWLIST_MATCH superfloppy count 8 exact [0, 32, 632, 1232, 1233, 1234, 1235, 1237] planned_pairs 16
+ALLOWLIST_MATCH mbr count 9 exact [0, 2048, 2080, 2680, 3280, 3281, 3282, 3283, 3285] planned_pairs 17
