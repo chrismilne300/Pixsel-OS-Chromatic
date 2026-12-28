@@ -1,0 +1,16 @@
+PRIOR_BLOB 98b62dc7ab18beff76f7b51840953c96aa7f9655 UPSTREAM f38b41dc689741e7a51eb4917077999e754c0600 0fbd462ffd5b26cac2d6eb919fb8f95fee223e5a
+PRECHECK changed-name PASS no send
+PRECHECK uppercase-suffix PASS no send
+PRECHECK long-name PASS no send
+PRECHECK metadata-is-not-ROM PASS no send
+PRECHECK bad-identity PASS no send
+PRECHECK short-identity PASS no send
+PRECHECK same-size-changed PASS no send
+PRECHECK larger-than-manifest PASS no send
+TLS verified-rom PASS events=Ask,Upload error=None
+TLS verified-gbc-unchanged-name PASS events=Ask,Upload error=None
+TLS wrong-certificate PASS events= error=The Chromatic code did not match. Start a fresh listening session.
+TLS ask-rejected PASS events=Ask error=The Chromatic could not accept the transfer (HTTP 403).
+TLS wrong-digest PASS events=Ask,Upload error=The Chromatic reported a different ROM checksum. Cancel on the console.
+TLS missing-digest-regression PASS events=Ask,Upload error=The verified transfer digest is missing; do not commit.
+R24_SEND_PREFLIGHT_PASS: 8 prechecks + 6 TLS loopback cases; no real hardware or wireless transfers
