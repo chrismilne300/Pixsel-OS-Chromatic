@@ -1,0 +1,332 @@
+{
+  "physical_access": false,
+  "fixture_only": true,
+  "actual_cpu": true,
+  "trials": [
+    {
+      "lba": 0,
+      "fault": null,
+      "status": 0,
+      "blocked_cart_writes": 22,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          3
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          3
+        ],
+        [
+          "BF00",
+          "0402",
+          1
+        ],
+        [
+          "BF00",
+          "0410",
+          1
+        ],
+        [
+          "BF80",
+          "03F4",
+          3
+        ],
+        [
+          "BF80",
+          "040A",
+          1
+        ],
+        [
+          "BF80",
+          "0416",
+          1
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": null,
+      "status": 0,
+      "blocked_cart_writes": 22,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          3
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          3
+        ],
+        [
+          "BF00",
+          "0402",
+          1
+        ],
+        [
+          "BF00",
+          "0410",
+          1
+        ],
+        [
+          "BF80",
+          "03F4",
+          3
+        ],
+        [
+          "BF80",
+          "040A",
+          1
+        ],
+        [
+          "BF80",
+          "0416",
+          1
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": "cmd_tx_timeout",
+      "status": 210,
+      "blocked_cart_writes": 7,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          2
+        ],
+        [
+          "BE00",
+          "0B6B",
+          1
+        ],
+        [
+          "BF00",
+          "03EE",
+          2
+        ],
+        [
+          "BF80",
+          "03F4",
+          2
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": "cmd_rx_timeout",
+      "status": 210,
+      "blocked_cart_writes": 15,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          2
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          2
+        ],
+        [
+          "BF80",
+          "03F4",
+          2
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": "token_timeout",
+      "status": 211,
+      "blocked_cart_writes": 25,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          4
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          4
+        ],
+        [
+          "BF00",
+          "0402",
+          1
+        ],
+        [
+          "BF00",
+          "0410",
+          1
+        ],
+        [
+          "BF80",
+          "03F4",
+          4
+        ],
+        [
+          "BF80",
+          "040A",
+          1
+        ],
+        [
+          "BF80",
+          "0416",
+          1
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": "bad_status",
+      "status": 210,
+      "blocked_cart_writes": 15,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          2
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          2
+        ],
+        [
+          "BF80",
+          "03F4",
+          2
+        ]
+      ],
+      "effective_cart_writes": 0
+    },
+    {
+      "lba": 42,
+      "fault": "corrupt_payload",
+      "status": 0,
+      "blocked_cart_writes": 22,
+      "blocked_by_address_pc": [
+        [
+          "0213",
+          "03E9",
+          3
+        ],
+        [
+          "BE00",
+          "0B6B",
+          9
+        ],
+        [
+          "BF00",
+          "03EE",
+          3
+        ],
+        [
+          "BF00",
+          "0402",
+          1
+        ],
+        [
+          "BF00",
+          "0410",
+          1
+        ],
+        [
+          "BF80",
+          "03F4",
+          3
+        ],
+        [
+          "BF80",
+          "040A",
+          1
+        ],
+        [
+          "BF80",
+          "0416",
+          1
+        ]
+      ],
+      "effective_cart_writes": 0
+    }
+  ],
+  "aggregate": [
+    [
+      "0213",
+      "03E9",
+      19
+    ],
+    [
+      "BE00",
+      "0B6B",
+      55
+    ],
+    [
+      "BF00",
+      "03EE",
+      19
+    ],
+    [
+      "BF00",
+      "0402",
+      4
+    ],
+    [
+      "BF00",
+      "0410",
+      4
+    ],
+    [
+      "BF80",
+      "03F4",
+      19
+    ],
+    [
+      "BF80",
+      "040A",
+      4
+    ],
+    [
+      "BF80",
+      "0416",
+      4
+    ]
+  ]
+}
