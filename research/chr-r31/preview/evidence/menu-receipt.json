@@ -1,0 +1,230 @@
+{
+  "lib_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+  "tests": {
+    "PXR31-dmg": {
+      "rom_sha256": "b6df144ac0b00971b5b5788b5e5b635c722174da00b49c5971436ad6e2ee4eed",
+      "nframes": 223,
+      "assertions": 49,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "total_cpu_writes": 131547,
+      "screens": {
+        "root": {
+          "sha256": "bbd251822cefdec28498d48395d71790d005263b3ed5e8fbc78356ad23c374a2",
+          "state": {
+            "magic": 25,
+            "depth": 0,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 4,
+            "total": 4,
+            "more": 0,
+            "seq": 1,
+            "path": ""
+          }
+        },
+        "gb": {
+          "sha256": "097a47e204561df01ec06ed4e891b1d6f79224fa1983c2ffd54aadca8845d308",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 3,
+            "total": 3,
+            "more": 0,
+            "seq": 2,
+            "path": "GB"
+          }
+        },
+        "rom-info": {
+          "sha256": "7943fdcdcbb7c82e5d215ca6342a85db82ae198ba4a2845572e08f6bc9f55be2",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 1,
+            "valid": 1,
+            "count": 3,
+            "total": 3,
+            "more": 0,
+            "seq": 3,
+            "path": "GB"
+          }
+        },
+        "examples-page1": {
+          "sha256": "0a5db69bde9a8beaee3bf17475a6b2b4aeb004358a16e25550b91574ab3f2a8e",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 6,
+            "total": 8,
+            "more": 1,
+            "seq": 8,
+            "path": "EXAMPLES"
+          }
+        },
+        "nested": {
+          "sha256": "1105b19c7bb8dae21bad2db073496d3858d90a70f45b607f12051b0cfffede23",
+          "state": {
+            "magic": 25,
+            "depth": 2,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 1,
+            "total": 1,
+            "more": 0,
+            "seq": 9,
+            "path": "EXAMPLES/NESTED"
+          }
+        },
+        "examples-page2": {
+          "sha256": "1dbe3745a22d779210e6c5804f2d6184190987ffe47e43b8d8804321f8d2f82d",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 1,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 2,
+            "total": 8,
+            "more": 0,
+            "seq": 11,
+            "path": "EXAMPLES"
+          }
+        }
+      }
+    },
+    "PXR31-cgb": {
+      "rom_sha256": "b6df144ac0b00971b5b5788b5e5b635c722174da00b49c5971436ad6e2ee4eed",
+      "nframes": 218,
+      "assertions": 49,
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "total_cpu_writes": 131359,
+      "screens": {
+        "root": {
+          "sha256": "36732fc98ab2f9d6bbb19d825d46a05c0d86d7666d13390847410da270d80003",
+          "state": {
+            "magic": 25,
+            "depth": 0,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 4,
+            "total": 4,
+            "more": 0,
+            "seq": 1,
+            "path": ""
+          }
+        },
+        "gb": {
+          "sha256": "cb621766baa0d8be1840e991865cab14fe8adb3e8ed599a32f5162feff44f713",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 3,
+            "total": 3,
+            "more": 0,
+            "seq": 2,
+            "path": "GB"
+          }
+        },
+        "rom-info": {
+          "sha256": "96cc5a392744dbb1564f6b339c9b6590bb6c7b34e1d4ee36a3f1e504f56d5c22",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 1,
+            "valid": 1,
+            "count": 3,
+            "total": 3,
+            "more": 0,
+            "seq": 3,
+            "path": "GB"
+          }
+        },
+        "examples-page1": {
+          "sha256": "3cc6e6aff9aadc398b651a7cb4a1eb5c9110c84d32a0492f18bba53bb272508d",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 6,
+            "total": 8,
+            "more": 1,
+            "seq": 8,
+            "path": "EXAMPLES"
+          }
+        },
+        "nested": {
+          "sha256": "c870705cfa711128810e1481f32079d710b202de5efb41a740d6de834d40cb04",
+          "state": {
+            "magic": 25,
+            "depth": 2,
+            "page": 0,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 1,
+            "total": 1,
+            "more": 0,
+            "seq": 9,
+            "path": "EXAMPLES/NESTED"
+          }
+        },
+        "examples-page2": {
+          "sha256": "55aa3cb92435a3af6388f9ed55e930c84f357f98513d2d656fb34cf33e688529",
+          "state": {
+            "magic": 25,
+            "depth": 1,
+            "page": 1,
+            "sel": 0,
+            "result": 0,
+            "detail": 0,
+            "valid": 1,
+            "count": 2,
+            "total": 8,
+            "more": 0,
+            "seq": 11,
+            "path": "EXAMPLES"
+          }
+        }
+      }
+    }
+  }
+}
