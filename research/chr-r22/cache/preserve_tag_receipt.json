@@ -1,0 +1,634 @@
+{
+  "prior_setup_git_blob": "c7c51e983046a72b1231b6502f208dfbeb1e1566",
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "owner_member_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "hardware_access": false,
+  "firmware_image_output": false,
+  "repair_modified_instruction_bytes": 4,
+  "extra_scratch_bytes": 0,
+  "cache_policy": "always-dispatch/preserve-stock-request-tag-metadata",
+  "trials": [
+    {
+      "wrapper": "131D",
+      "repair": false,
+      "relative_base": 0,
+      "records": [
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 43,
+          "reported_emulator_cycles": 872,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 0,
+          "lower_calls": 0,
+          "lower_arguments": [],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 22,
+          "reported_emulator_cycles": 424,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4661,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4661,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 43,
+          "reported_emulator_cycles": 872,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 211,
+          "reported_status": 0,
+          "lower_calls": 0,
+          "lower_arguments": [],
+          "tag": 4661,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 22,
+          "reported_emulator_cycles": 424,
+          "balanced_return": true
+        }
+      ],
+      "blocked_non_wram_writes": 0,
+      "unexpected_reads": 0
+    },
+    {
+      "wrapper": "131D",
+      "repair": true,
+      "relative_base": 0,
+      "records": [
+        {
+          "lba": 0,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              0,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              0,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              0,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": true,
+          "buffer_sha256": "40f9fd2a60808affe606e88a5194775a57353b66a4b718578d8016ffc35eb139",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              0,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": true,
+          "buffer_sha256": "516d7d34f0342c940a50806fec03336be7518799e91a5c2142f583057effe029",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "2569b80bf7f0b0d428148bfb620c919d2cae598c3bcf5e88f2c70837aeef02ae",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "9284f176137842fc1dd6a209739aa948225b85e72f941e4f26ca3bccbd6398c3",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4660,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "8c4295a758cde91d54055f61bc575be369f34cc0fe2a787897d58a8d495dfd30",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              4661,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4661,
+          "buffer_changed": true,
+          "buffer_sha256": "56b8652e5cde98d300a53e22d66793c317b6dd56084f93a9147f7e46e4674aaa",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 305419896,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              305419896,
+              50176,
+              1
+            ]
+          ],
+          "tag": 305419896,
+          "buffer_changed": true,
+          "buffer_sha256": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        },
+        {
+          "lba": 305419896,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              305419896,
+              50176,
+              1
+            ]
+          ],
+          "tag": 305419896,
+          "buffer_changed": false,
+          "buffer_sha256": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+          "steps": 39,
+          "reported_emulator_cycles": 792,
+          "balanced_return": true
+        }
+      ],
+      "blocked_non_wram_writes": 0,
+      "unexpected_reads": 0
+    },
+    {
+      "wrapper": "1373",
+      "repair": false,
+      "relative_base": 16909060,
+      "records": [
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 94,
+          "reported_emulator_cycles": 1752,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 0,
+          "lower_calls": 0,
+          "lower_arguments": [],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 26,
+          "reported_emulator_cycles": 552,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913721,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4661,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 94,
+          "reported_emulator_cycles": 1752,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 211,
+          "reported_status": 0,
+          "lower_calls": 0,
+          "lower_arguments": [],
+          "tag": 4661,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 26,
+          "reported_emulator_cycles": 552,
+          "balanced_return": true
+        }
+      ],
+      "blocked_non_wram_writes": 0,
+      "unexpected_reads": 0
+    },
+    {
+      "wrapper": "1373",
+      "repair": true,
+      "relative_base": 16909060,
+      "records": [
+        {
+          "lba": 0,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16909060,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16909060,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": false,
+          "buffer_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16909060,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": true,
+          "buffer_sha256": "40f9fd2a60808affe606e88a5194775a57353b66a4b718578d8016ffc35eb139",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 0,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16909060,
+              50176,
+              1
+            ]
+          ],
+          "tag": 0,
+          "buffer_changed": true,
+          "buffer_sha256": "516d7d34f0342c940a50806fec03336be7518799e91a5c2142f583057effe029",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "2569b80bf7f0b0d428148bfb620c919d2cae598c3bcf5e88f2c70837aeef02ae",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "9284f176137842fc1dd6a209739aa948225b85e72f941e4f26ca3bccbd6398c3",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": false,
+          "buffer_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4660,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913720,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4660,
+          "buffer_changed": true,
+          "buffer_sha256": "8c4295a758cde91d54055f61bc575be369f34cc0fe2a787897d58a8d495dfd30",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 4661,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              16913721,
+              50176,
+              1
+            ]
+          ],
+          "tag": 4661,
+          "buffer_changed": true,
+          "buffer_sha256": "56b8652e5cde98d300a53e22d66793c317b6dd56084f93a9147f7e46e4674aaa",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 305419896,
+          "scripted_status": 0,
+          "reported_status": 0,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              322328956,
+              50176,
+              1
+            ]
+          ],
+          "tag": 305419896,
+          "buffer_changed": true,
+          "buffer_sha256": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        },
+        {
+          "lba": 305419896,
+          "scripted_status": 211,
+          "reported_status": 211,
+          "lower_calls": 1,
+          "lower_arguments": [
+            [
+              322328956,
+              50176,
+              1
+            ]
+          ],
+          "tag": 305419896,
+          "buffer_changed": false,
+          "buffer_sha256": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+          "steps": 90,
+          "reported_emulator_cycles": 1672,
+          "balanced_return": true
+        }
+      ],
+      "blocked_non_wram_writes": 0,
+      "unexpected_reads": 0
+    }
+  ],
+  "archive_unchanged": true
+}
