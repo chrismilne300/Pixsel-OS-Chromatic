@@ -1,0 +1,91 @@
+{
+  "status": "IN_MEMORY_AUDIT_ONLY; NO ROM OUTPUT; NOT HARDWARE QUALIFIED",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "archive_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "in_memory_candidate_sha256": "473b460e8e63616a06af1bfa8abf7a971c06d00bcc090e70dc5cd43f19f57c91",
+  "labels": [
+    {
+      "offset": "0x4fed",
+      "length": 9,
+      "changed": 9,
+      "null_unchanged": true
+    },
+    {
+      "offset": "0x7016",
+      "length": 6,
+      "changed": 5,
+      "null_unchanged": true
+    }
+  ],
+  "total_changed_bytes": 14,
+  "changed_offsets": [
+    "0x4fed",
+    "0x4fee",
+    "0x4fef",
+    "0x4ff0",
+    "0x4ff1",
+    "0x4ff2",
+    "0x4ff3",
+    "0x4ff4",
+    "0x4ff5",
+    "0x7016",
+    "0x7017",
+    "0x7018",
+    "0x7019",
+    "0x701a"
+  ],
+  "lower_0800_identical": true,
+  "transport_regions_unchanged": true,
+  "inverse_matches_exact_capture": true,
+  "calls_verified": {
+    "0x900": "0x1892",
+    "0x91b": "0x6d6f",
+    "0xc2d": "0x1d0b",
+    "0x6f26": "0x1d0b",
+    "0x6e00": "0x6781",
+    "0x6f61": "0x6924",
+    "0x6f8c": "0x6924",
+    "0x6fb2": "0x6924",
+    "0x6fea": "0x6924",
+    "0x4fa9": "0x7035"
+  },
+  "stock_directory_table": {
+    "count_address": "C157-C158",
+    "locator_start": "C15E",
+    "locator_bytes": 4,
+    "entries_upper_bound": 1024,
+    "highest_possible_end": "D15D"
+  },
+  "header_checksums": {
+    "capture": {
+      "header_stored": 204,
+      "header_computed": 204,
+      "global_stored": 65535,
+      "global_computed": 10347
+    },
+    "archive": {
+      "header_stored": 204,
+      "header_computed": 204,
+      "global_stored": 65535,
+      "global_computed": 7102
+    },
+    "in_memory_candidate": {
+      "header_stored": 204,
+      "header_computed": 204,
+      "global_stored": 65535,
+      "global_computed": 10075
+    }
+  },
+  "archive_vs_capture": {
+    "whole_image_different_bytes": 29863,
+    "lower_0800_different_bytes": 597,
+    "overlay_0800_7fff_different_bytes": 29266,
+    "main_menu_offset_archive": "0x4d91",
+    "main_menu_offset_capture": "0x4fed",
+    "page_label_offset_archive": "0x6957",
+    "page_label_offset_capture": "0x7016"
+  },
+  "new_cartridge_io_added": false,
+  "physical_writes": false,
+  "files_written": false
+}
