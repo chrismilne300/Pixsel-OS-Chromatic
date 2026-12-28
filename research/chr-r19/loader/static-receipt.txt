@@ -1,0 +1,28 @@
+R08_KAICO_CFG_SELFTEST_PASS
+{
+  "aligned_instruction_starts": 19057,
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "device_actions": 0,
+  "entry_after_activation": "08E5",
+  "file_lookup_rom_offset": "4A67",
+  "file_lookup_shape": "slash path, padded basename, no dot in internal name",
+  "generic_open_reaches_sd_write_root": true,
+  "generic_open_static_starts": 6772,
+  "loader_path": "0216..7FFF overlay; re-entry 08E5",
+  "open_f0_normalized_without_loading": true,
+  "overlay_bytes": 32234,
+  "physical_ram_vs_flash_unknown": true,
+  "pure_lookup_static_starts": 2627,
+  "reentry_marker_cpu_address": "0201",
+  "retained_code_prefix_bytes": 534,
+  "safe_hardware_loading_qualified": false,
+  "stage_bank_iterations": 8,
+  "stage_branch": "ordinary buffer route",
+  "stage_generic_read_stack_deltas": [
+    -15
+  ],
+  "stage_generic_read_stack_nodes": 127,
+  "stage_sectors_per_bank": 8,
+  "staged_bytes": 32768,
+  "vendor_rom_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae"
+}
