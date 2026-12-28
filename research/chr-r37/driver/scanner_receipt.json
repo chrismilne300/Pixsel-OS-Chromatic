@@ -1,0 +1,1272 @@
+{
+  "scope": "Native owner-capture mount scan and materializer: synthetic D2/D3 faults; no real recovery",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "results": [
+    {
+      "model": 2,
+      "case": "mbr",
+      "error": "0xD2",
+      "mount_status": 210,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 255,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "mbr",
+      "error": "0xD3",
+      "mount_status": 211,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 255,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "bpb",
+      "error": "0xD2",
+      "mount_status": 210,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 519,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "bpb",
+      "error": "0xD3",
+      "mount_status": 211,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 519,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "first-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 0,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 1324,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "first-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 0,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 1324,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "second-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 3,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 2683,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "second-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 3,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 2683,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "fat",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 8162,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "fat",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 8162,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "chain-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0
+        },
+        {
+          "lba": 1320,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 8534,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "chain-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0
+        },
+        {
+          "lba": 1320,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 8534,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "materializer",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 0,
+      "scan_count": 5,
+      "materializer_status": 210,
+      "raw_repeat_status": 0,
+      "raw_wrong_name": "BETA    GBC",
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 4911,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "materializer",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 0,
+      "scan_count": 5,
+      "materializer_status": 211,
+      "raw_repeat_status": 0,
+      "raw_wrong_name": "BETA    GBC",
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 4911,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "mbr",
+      "error": "0xD2",
+      "mount_status": 210,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 255,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "mbr",
+      "error": "0xD3",
+      "mount_status": 211,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 255,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "bpb",
+      "error": "0xD2",
+      "mount_status": 210,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 519,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "bpb",
+      "error": "0xD3",
+      "mount_status": 211,
+      "scan_status": null,
+      "scan_count": null,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 519,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "first-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 0,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 1324,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "first-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 0,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 1324,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "second-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 3,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 2683,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "second-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 3,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 2683,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "fat",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 8162,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "fat",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 8162,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "chain-root",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 210,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0
+        },
+        {
+          "lba": 1320,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 8534,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "chain-root",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 211,
+      "scan_count": 5,
+      "materializer_status": null,
+      "raw_repeat_status": null,
+      "raw_wrong_name": null,
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1298,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1299,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1300,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1301,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1302,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1303,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0
+        },
+        {
+          "lba": 1320,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 8534,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "materializer",
+      "error": "0xD2",
+      "mount_status": 0,
+      "scan_status": 0,
+      "scan_count": 5,
+      "materializer_status": 210,
+      "raw_repeat_status": 0,
+      "raw_wrong_name": "BETA    GBC",
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 210
+        }
+      ],
+      "stock_instruction_steps": 4911,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "materializer",
+      "error": "0xD3",
+      "mount_status": 0,
+      "scan_status": 0,
+      "scan_count": 5,
+      "materializer_status": 211,
+      "raw_repeat_status": 0,
+      "raw_wrong_name": "BETA    GBC",
+      "published_rows": [],
+      "requests": [
+        {
+          "lba": 0,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 64,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0
+        },
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 211
+        }
+      ],
+      "stock_instruction_steps": 4911,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    }
+  ],
+  "emulator_notice": "Program is running, use 'interrupt' to stop execution."
+}
