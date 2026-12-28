@@ -1,0 +1,10 @@
+{
+  "cover_sha256": "3d84ddeb3aa237e3ba05aeb2c1e3b7443645aebecfd1b5bc1887b0cc2cdd1e89",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "assembler_sha256": "cc51e9c8b8bdc1d2216ff0552b011f8bd7e9b154f1216a97df5f550f6e175848",
+  "preview_pixels": 4608,
+  "pixel_mismatch_over_one": 0,
+  "max_channel_delta": 1,
+  "physical_access": false,
+  "executable_exported": false
+}
