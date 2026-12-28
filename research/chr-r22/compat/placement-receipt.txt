@@ -1,0 +1,13 @@
+R08_KAICO_CFG_SELFTEST_PASS
+CFG entry R08 19057 0 187 stops [('conditional_return', 4), ('outside_or_header', 1), ('ret', 181), ('stop', 1)]
+root 0x100 starts 19057 conflicts 0 indirect 0
+root 0x8e5 starts 19056 conflicts 0 indirect 0
+overlay padding >=12 bytes of uniform FF or 00:
+range=7ca1-7cff size=95 value=ff covered=0
+range=0270-027f size=16 value=ff covered=0
+aligned immediate pointer/address uses
+7c00-7cff []
+7ca1-7cff []
+0270-027f []
+7d00-7fff [('06d5', 'de_imm', '7f00'), ('0710', 'de_imm', '7f00'), ('6524', 'hl_imm', '7d00')]
+c012-c019 [('110d', 'hl_imm', 'c012'), ('111b', 'hl_imm', 'c016'), ('1320', 'hl_imm', 'c012'), ('1329', 'hl_imm', 'c013'), ('1332', 'hl_imm', 'c014'), ('133b', 'hl_imm', 'c015'), ('1347', 'hl_imm', 'c012'), ('1378', 'hl_imm', 'c016'), ('1381', 'hl_imm', 'c017'), ('138a', 'hl_imm', 'c018'), ('1393', 'hl_imm', 'c019'), ('13a1', 'hl_imm', 'c016'), ('2738', 'hl_imm', 'c017'), ('274d', 'hl_imm', 'c019'), ('27de', 'hl_imm', 'c014'), ('27e5', 'hl_imm', 'c012'), ('2e72', 'hl_imm', 'c012')]
