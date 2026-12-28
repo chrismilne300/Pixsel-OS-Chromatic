@@ -1,0 +1,88 @@
+{
+  "device_actions": 0,
+  "layout": {
+    "entry_from_staged": true,
+    "explicit_marker_offset": 513,
+    "overlay_bytes": 32234,
+    "reentry_offset": 2277,
+    "retained_prefix_bytes": 534,
+    "staged_banks": 8,
+    "staged_bytes": 32768
+  },
+  "pass_cases": {
+    "copy_boundaries": true,
+    "entry_08E5_not_0100": true,
+    "layout_and_marker": true
+  },
+  "physical_semantics_qualified": false,
+  "rejections": [
+    {
+      "case": "scope",
+      "input_unchanged": true,
+      "rejected": "scope"
+    },
+    {
+      "case": "size",
+      "input_unchanged": true,
+      "rejected": "image size"
+    },
+    {
+      "case": "stock_short",
+      "input_unchanged": true,
+      "rejected": "image size"
+    },
+    {
+      "case": "prefix",
+      "input_unchanged": true,
+      "rejected": "boot prefix boundary"
+    },
+    {
+      "case": "entry",
+      "input_unchanged": true,
+      "rejected": "entry mismatch"
+    },
+    {
+      "case": "wrong_stock_type",
+      "input_unchanged": true,
+      "rejected": "stock fixture"
+    },
+    {
+      "case": "missing_bank",
+      "input_unchanged": true,
+      "rejected": "incomplete bank staging"
+    },
+    {
+      "case": "extra_bank",
+      "input_unchanged": true,
+      "rejected": "incomplete bank staging"
+    },
+    {
+      "case": "short_bank",
+      "input_unchanged": true,
+      "rejected": "incomplete bank staging"
+    },
+    {
+      "case": "stage_wrong_type",
+      "input_unchanged": true,
+      "rejected": "staged fixture"
+    },
+    {
+      "case": "altered_sector",
+      "input_unchanged": true,
+      "rejected": "digest mismatch"
+    },
+    {
+      "case": "bank_order",
+      "input_unchanged": true,
+      "rejected": "digest mismatch"
+    },
+    {
+      "case": "wrong_hash",
+      "input_unchanged": true,
+      "rejected": "digest mismatch"
+    }
+  ],
+  "rom_files_written": 0,
+  "scope": "HOST_SYNTHETIC_ONLY",
+  "vendor_payload_bytes": 0
+}
