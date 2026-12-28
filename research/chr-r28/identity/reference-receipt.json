@@ -1,0 +1,12 @@
+{
+  "status": "REFERENCE_ONLY",
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "member_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "header": {
+    "length": 32768,
+    "mapper_code": 0,
+    "rom_size_code": 0,
+    "header_checksum_valid": true
+  },
+  "hardware_capture": false
+}
