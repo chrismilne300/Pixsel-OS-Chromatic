@@ -1,0 +1,13 @@
+test_consistent_different (test_identity.Tests.test_consistent_different) ... ok
+test_hardlink_identity (test_identity.Tests.test_hardlink_identity) ... ok
+test_match (test_identity.Tests.test_match) ... ok
+test_mismatch (test_identity.Tests.test_mismatch) ... ok
+test_modified_archive (test_identity.Tests.test_modified_archive) ... ok
+test_nonfiles (test_identity.Tests.test_nonfiles) ... ok
+test_ordinary_files (test_identity.Tests.test_ordinary_files) ... ok
+test_size (test_identity.Tests.test_size) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.037s
+
+OK
