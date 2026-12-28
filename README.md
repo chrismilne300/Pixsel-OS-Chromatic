@@ -4,7 +4,15 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R18 (28 December 2026)
+## Research checkpoint: CHR-R19 (28 December 2026)
+
+- Owner confirms R17P power-cycle returns to normal Kaico menu. This is ordinary-ROM recovery evidence, not arbitrary replacement-menu recovery.
+- [Exact GBOS loader discovery](docs/CHR-R19_LOADER_CONTRACT.md): archived firmware contains explicit SD path, 32 KiB staging, 32,234-byte overlay from 0216, re-entry at 08E5 rather than 0100. Exact reproducible static receipt and synthetic overlay model passed 3 positive groups + 13 rejection tests; physical staging and recovery not qualified. [Source and receipts](research/chr-r19/loader/).
+- [Interactive Pocket Milo-based native catalogue](research/chr-r19/menu/README.md): compiled 32 KiB fixture/blocked ROMs, 56 fixture and 16 blocked assertions each in SameBoy DMG/CGB, zero cart/serial CPU writes. Live SD remains blocked; fixture only and ordinary ROM, never GBOS.
+- [Paired read-only provider](research/chr-r19/paired/README.md): 1,076 host assertions against synthetic FAT32 regular-file images with two independent sector reads, sticky errors, metadata allowlist, identity and bounds. Non-test native object compiles, live attachment disabled; no physical provider.
+- No GBOS install, physical SD commands or firmware changes. Next gate: establish actual menu-overlay physical memory semantics and safe recovery, then qualify a hardware-backed metadata-only sector read.
+
+## Earlier checkpoint: CHR-R18 (28 December 2026)
 
 - [Owner physical R17P receipt](docs/CHR-R18_R17P_PHYSICAL_RECEIPT.md): R17P boots on Kaico/Chromatic. First 16 WRAM bytes CRC32 `3DE6E51B` matches archive's terminal loader prefix; full CRC32 `597D9828` differs from `EE9F73DB`. Corroborative partial fingerprint only, not revision identity or live SD access. No new firmware or device commands.
 
