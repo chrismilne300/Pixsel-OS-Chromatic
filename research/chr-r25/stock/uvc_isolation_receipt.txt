@@ -1,0 +1,7 @@
+PIN PASS esp32t/src/top.v fa60189ec47c85caad67815f07bdb326cfab59cf
+PIN PASS esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v a7873cda612cf8adaf297bca17f6b96366e85f1b
+PIN PASS esp32t/src/rtl/USB/USBUVCUART/uvc_control.v 59fb7ceb8154962923ec9962089ce017d76c31c3
+PIN PASS esp32t/src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v d94986bfa5066e2c1e911c054fa3065012f430d3
+PASS index exclusivity 131072 (header_ready,wIndex) cases: UVC=1, CDC=2
+PASS negative UVC / positive CDC line-state write predicate
+LIMITS source predicates only; no HDL simulator, USB transactions, board operations, or installed binary equivalence
