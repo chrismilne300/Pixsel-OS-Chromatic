@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+    "activation_destination_first": "0216",
+    "activation_destination_last": "7FFF",
+    "activation_payload_bytes": 32234,
+    "activation_bank_size_schedule": [
+      3562,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096
+    ],
+    "activation_continuation": "08E5",
+    "marker_A5_store_locations": [
+      "02FF",
+      "0769"
+    ],
+    "activation_marker_store_locations": [
+      "02C1",
+      "076C"
+    ],
+    "mode3_select_sequence_locations": [
+      "02F3",
+      "059C"
+    ],
+    "legacy_write_path_select_sequence_locations": [
+      "073A"
+    ],
+    "activation_has_explicit_NOR_unlock_signature": false,
+    "mirror_bytes": 32768,
+    "cold_boot_marker_initial_value": 0,
+    "overlay_marker_initial_value": 0
+  },
+  "capture": {
+    "sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+    "activation_destination_first": "0800",
+    "activation_destination_last": "7FFF",
+    "activation_payload_bytes": 30720,
+    "activation_bank_size_schedule": [
+      2048,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096
+    ],
+    "activation_continuation": "4B34",
+    "marker_A5_store_locations": [
+      "02FF"
+    ],
+    "activation_marker_store_locations": [
+      "02C1"
+    ],
+    "mode3_select_sequence_locations": [
+      "02F3",
+      "059C"
+    ],
+    "legacy_write_path_select_sequence_locations": [],
+    "activation_has_explicit_NOR_unlock_signature": false,
+    "mirror_bytes": 32768,
+    "cold_boot_marker_initial_value": 0,
+    "overlay_marker_initial_value": 0
+  },
+  "physical_decode_proven": false,
+  "physical_writes": false,
+  "scope": "Static logical bytes; single capture failed integrity; no exact hardware register behavior proven"
+}
