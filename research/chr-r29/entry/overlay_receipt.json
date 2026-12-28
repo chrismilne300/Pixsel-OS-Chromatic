@@ -1,0 +1,39 @@
+{
+  "scope": "static logical schedule only, not device access or memory type proof",
+  "capture": {
+    "destination_first": "0800",
+    "destination_last": "7FFF",
+    "copied": 30720,
+    "activation_range_overlap": 0,
+    "bank_counts": [
+      2048,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096
+    ],
+    "post_copy_jump": "4B34"
+  },
+  "archive": {
+    "destination_first": "0216",
+    "destination_last": "7FFF",
+    "copied": 32234,
+    "activation_range_overlap": 48,
+    "bank_counts": [
+      3562,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096,
+      4096
+    ],
+    "post_copy_jump": "08E5"
+  },
+  "old_marker_clear_padding": true,
+  "erase_shaped_region_same": true
+}
