@@ -1,0 +1,143 @@
+{
+  "scope": "Native scanner to \" + version + \" WRAM bridge, synthetic sectors, no physical access",
+  "r35_sha256": "3f8abb063ed5bfd22bdf348258f1c71cc8d90d3ab2ef9c814bbb3c17772aadc8",
+  "r36_test_sha256": "4842df2bf3b6464eb08f51a00b5d49730c4fe7a2f129b58148405c735b8a6b68",
+  "rom_sha256": "b1524504907ebf8539d3a8fa268a40212b8e1257d3f2e1bac683d5a190706c59",
+  "results": [
+    {
+      "count": 5,
+      "tag": 1297,
+      "displayed": [
+        "BETA.GBC",
+        "LAST HOME.GB"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "b681a4fe9869d711cd4f7a7fa764e808e62ff426ba091c8bd7961277383b352e",
+      "case": "root",
+      "stage": "after_scan",
+      "stock_scan_status": 0,
+      "sector_matches_tag": true,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111"
+      ]
+    },
+    {
+      "count": 5,
+      "tag": 1297,
+      "displayed": [
+        "BETA.GBC",
+        "LAST HOME.GB"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "b681a4fe9869d711cd4f7a7fa764e808e62ff426ba091c8bd7961277383b352e",
+      "case": "root",
+      "stage": "after_materialize",
+      "stock_scan_status": 0,
+      "sector_matches_tag": true,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111"
+      ]
+    },
+    {
+      "count": 6,
+      "tag": 1320,
+      "displayed": [
+        "CHAINED.GB"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "0010ca550a7214e45dae1d39831720fefd1d341b1b38432553c017e3d1524ec8",
+      "case": "chain",
+      "stage": "after_scan",
+      "stock_scan_status": 0,
+      "sector_matches_tag": true,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111",
+        "00005280"
+      ]
+    },
+    {
+      "count": 6,
+      "tag": 1320,
+      "displayed": [
+        "CHAINED.GB"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "0010ca550a7214e45dae1d39831720fefd1d341b1b38432553c017e3d1524ec8",
+      "case": "chain",
+      "stage": "after_materialize",
+      "stock_scan_status": 0,
+      "sector_matches_tag": true,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111",
+        "00005280"
+      ]
+    },
+    {
+      "count": 3,
+      "tag": 1297,
+      "displayed": [
+        "ALPHA.GB",
+        "PIXSEL LAB.GBC"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "0b8f1fd96d7a9d95784fcb8b1eb50ba07b89de098fa3041e19863e03c5b02742",
+      "case": "fault",
+      "stage": "after_scan",
+      "stock_scan_status": 211,
+      "sector_matches_tag": false,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105"
+      ]
+    },
+    {
+      "count": 3,
+      "tag": 1297,
+      "displayed": [
+        "ALPHA.GB",
+        "PIXSEL LAB.GBC"
+      ],
+      "status_line": "",
+      "attempted_protected_writes": 0,
+      "external_reads": 0,
+      "cache_sector_sha256": "0b8f1fd96d7a9d95784fcb8b1eb50ba07b89de098fa3041e19863e03c5b02742",
+      "case": "fault",
+      "stage": "after_materialize",
+      "stock_scan_status": 211,
+      "sector_matches_tag": false,
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105"
+      ]
+    }
+  ],
+  "emulator_log": "Program is running, use 'interrupt' to stop execution."
+}
