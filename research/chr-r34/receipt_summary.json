@@ -1,0 +1,28 @@
+{
+  "cases": 30,
+  "positive": 6,
+  "negative": 24,
+  "exact_fields_preserved": [
+    "model",
+    "lba",
+    "fault",
+    "status",
+    "cursor",
+    "commands",
+    "payload_sha256",
+    "copy_writes",
+    "stream_reads",
+    "steps",
+    "effective_cart_writes",
+    "stack_balanced",
+    "guards",
+    "distinct_pc"
+  ],
+  "all_remaining_cart_store_counts_identical": true,
+  "old_shadow_stores_total_removed": 78,
+  "success_cart_attempts_before": 22,
+  "success_cart_attempts_after": 19,
+  "physical_access": false,
+  "rom_emitted": false,
+  "receipt_sha256": "b646c4a87e21d1009fc10435bdb7785472a63a03ae608016522ea6551f19d87c"
+}
