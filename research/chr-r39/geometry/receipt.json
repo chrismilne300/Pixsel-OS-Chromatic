@@ -1,0 +1,704 @@
+{
+  "scope": "pure offline geometry validation and LBA arithmetic; no physical device or native firmware",
+  "r35_fixture_sha256": "3f8abb063ed5bfd22bdf348258f1c71cc8d90d3ab2ef9c814bbb3c17772aadc8",
+  "geometry_sha256": "34e1e3fcd2c85e3428550883525fc3cfe13cc4aa9d3549e2bce1daf21cb7cb96",
+  "cases_passed": 92,
+  "accepted": 20,
+  "rejected": 72,
+  "results": [
+    {
+      "case": "r35_root_geometry",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "MBR first entry",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "start": 64,
+        "end": 600064,
+        "card_sectors": 600064,
+        "index": 0,
+        "kind": 12
+      }
+    },
+    {
+      "case": "occupied independent partition after FAT volume",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 800000,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "explicit third primary FAT32",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "wrong primary selection",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "selected partition not primary FAT32 (0x0b/0x0c)"
+    },
+    {
+      "case": "negative index",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "primary partition index outside 0..3"
+    },
+    {
+      "case": "index out of range",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "primary partition index outside 0..3"
+    },
+    {
+      "case": "boolean index",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "partition index: integral value required"
+    },
+    {
+      "case": "truncated MBR",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "MBR: exact 512-byte sector required"
+    },
+    {
+      "case": "oversized BPB",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "BPB: exact 512-byte sector required"
+    },
+    {
+      "case": "MBR signature",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "MBR: missing boot signature"
+    },
+    {
+      "case": "invalid boot flag",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "invalid MBR boot flag"
+    },
+    {
+      "case": "wrong type FAT16",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "selected partition not primary FAT32 (0x0b/0x0c)"
+    },
+    {
+      "case": "GPT protective type",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "GPT protective/hybrid MBR unsupported"
+    },
+    {
+      "case": "unused type with stale fields",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "nonempty unused partition"
+    },
+    {
+      "case": "partition start=0",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "empty or sector-zero partition"
+    },
+    {
+      "case": "partition length=0",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "empty or sector-zero partition"
+    },
+    {
+      "case": "partition one sector beyond capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "partition overlaps",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "overlapping MBR partitions"
+    },
+    {
+      "case": "secondary partition beyond capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "hybrid GPT",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "GPT protective/hybrid MBR unsupported"
+    },
+    {
+      "case": "uint32 overflow partition",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "shorter card capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "zero card capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "card capacity not addressable by 32-bit LBA"
+    },
+    {
+      "case": "overflow card capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "card capacity not addressable by 32-bit LBA"
+    },
+    {
+      "case": "BPB signature",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "BPB: missing boot signature"
+    },
+    {
+      "case": "4096 byte logical sector unsupported",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "only 512 byte logical sectors supported"
+    },
+    {
+      "case": "zero sectors per cluster",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "invalid sectors per cluster"
+    },
+    {
+      "case": "nonpower-of-two sectors per cluster",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "invalid sectors per cluster"
+    },
+    {
+      "case": "128-sector cluster excluded by policy",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster size above 32KiB unsupported by policy"
+    },
+    {
+      "case": "zero reserved sectors",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "missing reserved sectors"
+    },
+    {
+      "case": "zero FAT copies",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "only 1 or 2 FAT copies supported"
+    },
+    {
+      "case": "three FAT copies unsupported",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "only 1 or 2 FAT copies supported"
+    },
+    {
+      "case": "FAT12/16 root entries",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "nonzero FAT12/16 fields in FAT32 BPB"
+    },
+    {
+      "case": "FAT12/16 total sectors",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "nonzero FAT12/16 fields in FAT32 BPB"
+    },
+    {
+      "case": "FAT12/16 FAT size",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "nonzero FAT12/16 fields in FAT32 BPB"
+    },
+    {
+      "case": "hidden sector contradicts MBR",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "BPB hidden-sector offset disagrees with partition"
+    },
+    {
+      "case": "zero volume sectors",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "volume length outside selected partition"
+    },
+    {
+      "case": "volume extends beyond MBR",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "volume length outside selected partition"
+    },
+    {
+      "case": "zero FAT size",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "empty FAT"
+    },
+    {
+      "case": "FAT copies overflow data region",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "FAT copies consume or overflow volume"
+    },
+    {
+      "case": "small FAT capacity",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "FAT too short for all data clusters"
+    },
+    {
+      "case": "reserved ext flags",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "reserved FAT32 extended flags set"
+    },
+    {
+      "case": "active FAT index invalid",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "active FAT index exceeds FAT copies"
+    },
+    {
+      "case": "mirroring with extra active bits",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "inactive FAT index in mirrored mode nonzero (strict policy)"
+    },
+    {
+      "case": "nonzero filesystem version",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "unsupported FAT32 filesystem version"
+    },
+    {
+      "case": "root cluster=0",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "root cluster outside data range"
+    },
+    {
+      "case": "root cluster=1",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "root cluster outside data range"
+    },
+    {
+      "case": "root cluster high reserved bits",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "root cluster outside data range"
+    },
+    {
+      "case": "root cluster past data range",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "root cluster outside data range"
+    },
+    {
+      "case": "FSInfo outside reserved sectors",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "FSInfo outside reserved area"
+    },
+    {
+      "case": "backup boot outside reserved sectors",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "backup boot outside reserved area"
+    },
+    {
+      "case": "FSInfo=ffff interpreted absent",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "backup boot=6",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "active FAT1 with no mirroring",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 1,
+        "fat_start": 696,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74846,
+        "max_cluster": 74847,
+        "root_cluster": 2,
+        "mirrored": false
+      }
+    },
+    {
+      "case": "selected active FAT1 LBA",
+      "expected": "accept",
+      "result": "accept",
+      "value": 696
+    },
+    {
+      "case": "single FAT copy",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600064,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 1,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 696,
+        "cluster_count": 74921,
+        "max_cluster": 74922,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "FAT32 min cluster count underflow via BPB total",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster count not valid FAT32 data range"
+    },
+    {
+      "case": "volume smaller than partition supported",
+      "expected": "accept",
+      "result": "accept",
+      "value": {
+        "card_sectors": 600064,
+        "partition_start": 64,
+        "partition_end": 600064,
+        "volume_end": 600063,
+        "sectors_per_cluster": 8,
+        "reserved_sectors": 32,
+        "fat_count": 2,
+        "first_fat_start": 96,
+        "active_fat": 0,
+        "fat_start": 96,
+        "fat_sectors": 600,
+        "data_start": 1296,
+        "cluster_count": 74845,
+        "max_cluster": 74846,
+        "root_cluster": 2,
+        "mirrored": true
+      }
+    },
+    {
+      "case": "card LBA0",
+      "expected": "accept",
+      "result": "accept",
+      "value": 0
+    },
+    {
+      "case": "last card LBA",
+      "expected": "accept",
+      "result": "accept",
+      "value": 600063
+    },
+    {
+      "case": "one-past card",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "negative LBA",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "zero count",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "negative count",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "fractional LBA",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "LBA: integral value required"
+    },
+    {
+      "case": "last 32-bit LBA permitted",
+      "expected": "accept",
+      "result": "accept",
+      "value": 4294967295
+    },
+    {
+      "case": "last 32-bit LBA count overflow",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "mount volume first",
+      "expected": "accept",
+      "result": "accept",
+      "value": 64
+    },
+    {
+      "case": "mount refuses MBR directly",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside mounted volume"
+    },
+    {
+      "case": "mount refuses partition one-before",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside mounted volume"
+    },
+    {
+      "case": "mount volume last",
+      "expected": "accept",
+      "result": "accept",
+      "value": 600063
+    },
+    {
+      "case": "mount rejects volume end",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "mount refuses straddling region",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "stock malformed chain LBA 0x800004f8 rejected",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "mount refuses unused partition tail",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside mounted volume"
+    },
+    {
+      "case": "root start",
+      "expected": "accept",
+      "result": "accept",
+      "value": 1296
+    },
+    {
+      "case": "highest valid cluster",
+      "expected": "accept",
+      "result": "accept",
+      "value": 600056
+    },
+    {
+      "case": "invalid cluster -1",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 0",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 1",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 74848",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 268435440",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 268435447",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 268435455",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster 268435458",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster outside valid data range"
+    },
+    {
+      "case": "invalid cluster True",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster: integral value required"
+    },
+    {
+      "case": "partition end sentinel 2^32",
+      "expected": "accept",
+      "result": "accept",
+      "value": 4294967296
+    },
+    {
+      "case": "mounted final 32-bit LBA",
+      "expected": "accept",
+      "result": "accept",
+      "value": 4294967295
+    },
+    {
+      "case": "mounted final LBA count overflow",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "request outside card or empty"
+    },
+    {
+      "case": "maximum legal data cluster geometry",
+      "expected": "accept",
+      "result": "accept",
+      "value": 268435439
+    },
+    {
+      "case": "first reserved cluster exceeds geometry",
+      "expected": "reject",
+      "result": "reject",
+      "reason": "cluster count not valid FAT32 data range"
+    }
+  ]
+}
