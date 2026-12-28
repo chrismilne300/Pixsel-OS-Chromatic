@@ -1,0 +1,75 @@
+{
+  "receipt_sha256": "65d845949507ef1dec75499f6741b6800a576d5ce87f68742b4b03ffb2c343e0",
+  "negative_auditor_checks": 4,
+  "physical_access": false,
+  "cases": {
+    "superfloppy": {
+      "blocked_cart_writes": 6556,
+      "cpu_transactions": 298,
+      "payload_cpu_bytes": 152576,
+      "verified_pairs": 149
+    },
+    "mbr": {
+      "blocked_cart_writes": 748,
+      "cpu_transactions": 34,
+      "payload_cpu_bytes": 17408,
+      "verified_pairs": 17
+    },
+    "dynamic_names": {
+      "blocked_cart_writes": 2464,
+      "cpu_transactions": 112,
+      "payload_cpu_bytes": 57344,
+      "verified_pairs": 56
+    },
+    "cmd_tx_timeout": {
+      "blocked_cart_writes": 1393,
+      "cpu_transactions": 64,
+      "payload_cpu_bytes": 32256,
+      "verified_pairs": 31,
+      "failed_cpu_transactions": 1,
+      "failed_gate_requests": 1,
+      "suppressed_requests": 1
+    },
+    "cmd_rx_timeout": {
+      "blocked_cart_writes": 1401,
+      "cpu_transactions": 64,
+      "payload_cpu_bytes": 32256,
+      "verified_pairs": 31,
+      "failed_cpu_transactions": 1,
+      "failed_gate_requests": 1,
+      "suppressed_requests": 1
+    },
+    "token_timeout": {
+      "blocked_cart_writes": 1411,
+      "cpu_transactions": 64,
+      "payload_cpu_bytes": 32256,
+      "verified_pairs": 31,
+      "failed_cpu_transactions": 1,
+      "failed_gate_requests": 1,
+      "suppressed_requests": 1
+    },
+    "corrupt_payload": {
+      "blocked_cart_writes": 1408,
+      "cpu_transactions": 64,
+      "payload_cpu_bytes": 32768,
+      "verified_pairs": 31,
+      "failed_gate_requests": 1,
+      "suppressed_requests": 1
+    },
+    "new_session": {
+      "blocked_cart_writes": 1232,
+      "cpu_transactions": 56,
+      "payload_cpu_bytes": 28672,
+      "verified_pairs": 28
+    }
+  },
+  "totals": {
+    "blocked_cart_writes": 16613,
+    "cpu_transactions": 756,
+    "payload_cpu_bytes": 385536,
+    "verified_pairs": 374,
+    "failed_cpu_transactions": 3,
+    "failed_gate_requests": 4,
+    "suppressed_requests": 4
+  }
+}
