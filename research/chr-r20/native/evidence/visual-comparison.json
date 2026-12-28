@@ -1,0 +1,72 @@
+{
+  "R20-OVERLAY-cgb-gb.png": {
+    "pixel_equal": true,
+    "new_sha256": "6ddfce83e91bee6107deba2a7f8fe99f0a5b0591c1deb848b100178a76ff0f04",
+    "reference_sha256": "6ddfce83e91bee6107deba2a7f8fe99f0a5b0591c1deb848b100178a76ff0f04"
+  },
+  "R20-OVERLAY-cgb-gbc-page1.png": {
+    "pixel_equal": true,
+    "new_sha256": "85a0de22b8c4409305ebefcc94c6bfc7bb4a71ffcb985abb8d447d853c671565",
+    "reference_sha256": "85a0de22b8c4409305ebefcc94c6bfc7bb4a71ffcb985abb8d447d853c671565"
+  },
+  "R20-OVERLAY-cgb-gbc-page2.png": {
+    "pixel_equal": true,
+    "new_sha256": "67383cf3931261a33a854b5c325da57982b0748eaf70379e33462d376a2ef11f",
+    "reference_sha256": "67383cf3931261a33a854b5c325da57982b0748eaf70379e33462d376a2ef11f"
+  },
+  "R20-OVERLAY-cgb-nested.png": {
+    "pixel_equal": true,
+    "new_sha256": "55c6e7873dc7ff78500905ad6696cb42fad12d961b292f6ad4252918f7e12f5a",
+    "reference_sha256": "55c6e7873dc7ff78500905ad6696cb42fad12d961b292f6ad4252918f7e12f5a"
+  },
+  "R20-OVERLAY-cgb-rom-info.png": {
+    "pixel_equal": true,
+    "new_sha256": "e842b2a74f09b9e7c3c303630475578f4886239930de732bb4a7b95afd004933",
+    "reference_sha256": "e842b2a74f09b9e7c3c303630475578f4886239930de732bb4a7b95afd004933"
+  },
+  "R20-OVERLAY-cgb-root.png": {
+    "pixel_equal": true,
+    "new_sha256": "a0266404903ea3b7d0fa2a0685226be6808801d67908e23cb0ba533bb5b6050d",
+    "reference_sha256": "a0266404903ea3b7d0fa2a0685226be6808801d67908e23cb0ba533bb5b6050d"
+  },
+  "R20-OVERLAY-cgb-wrap.png": {
+    "pixel_equal": true,
+    "new_sha256": "9a9445e9663721f2953765818f37992fe83c88cfe30260bc88594a23da2b1d33",
+    "reference_sha256": "9a9445e9663721f2953765818f37992fe83c88cfe30260bc88594a23da2b1d33"
+  },
+  "R20-OVERLAY-dmg-gb.png": {
+    "pixel_equal": true,
+    "new_sha256": "d1d6c6cec3113e09fc7d7e2a3d9a521a2966adc939efe57326b8f2cf0cc3a5cd",
+    "reference_sha256": "d1d6c6cec3113e09fc7d7e2a3d9a521a2966adc939efe57326b8f2cf0cc3a5cd"
+  },
+  "R20-OVERLAY-dmg-gbc-page1.png": {
+    "pixel_equal": true,
+    "new_sha256": "4a9aa9211b27d0fb7aa9e4c9c529b340c64a78beb3ad652ace0993eba6354a34",
+    "reference_sha256": "4a9aa9211b27d0fb7aa9e4c9c529b340c64a78beb3ad652ace0993eba6354a34"
+  },
+  "R20-OVERLAY-dmg-gbc-page2.png": {
+    "pixel_equal": true,
+    "new_sha256": "92be6ce9d953d541bd3e93e1fdc1dda0f237ee1090e3e2e3091de3760ad131c9",
+    "reference_sha256": "92be6ce9d953d541bd3e93e1fdc1dda0f237ee1090e3e2e3091de3760ad131c9"
+  },
+  "R20-OVERLAY-dmg-nested.png": {
+    "pixel_equal": true,
+    "new_sha256": "770a4d13e7c07323a3bc6e4accdf51bf26506f6fbd9d3dfcac5b63ae91bacb80",
+    "reference_sha256": "770a4d13e7c07323a3bc6e4accdf51bf26506f6fbd9d3dfcac5b63ae91bacb80"
+  },
+  "R20-OVERLAY-dmg-rom-info.png": {
+    "pixel_equal": true,
+    "new_sha256": "bceb1ea6fde5506560c8e478afaec4b0c9ffe98b56b1a2f7dc6923c3fb17c38e",
+    "reference_sha256": "bceb1ea6fde5506560c8e478afaec4b0c9ffe98b56b1a2f7dc6923c3fb17c38e"
+  },
+  "R20-OVERLAY-dmg-root.png": {
+    "pixel_equal": true,
+    "new_sha256": "decbce7bd9e0f098d53b94fb0afb63f5f511e6f2ff8c5a17dc00e233556a24a5",
+    "reference_sha256": "decbce7bd9e0f098d53b94fb0afb63f5f511e6f2ff8c5a17dc00e233556a24a5"
+  },
+  "R20-OVERLAY-dmg-wrap.png": {
+    "pixel_equal": true,
+    "new_sha256": "9409d9760511dd7087b0640f53a87dedbd65b3ca0bad1c498c8f7031b8901f59",
+    "reference_sha256": "9409d9760511dd7087b0640f53a87dedbd65b3ca0bad1c498c8f7031b8901f59"
+  }
+}
