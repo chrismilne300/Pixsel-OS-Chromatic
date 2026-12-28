@@ -1,0 +1,5 @@
+# CHR-R31 physical card geometry and no-SD boot
+
+Owner Windows readings for 4GB spare: MBR; FAT32 XINT13; 512-byte logical sectors; disk 4,008,706,048 bytes; partition offset 4,194,304 bytes, length 4,004,511,744; FAT32 volume 4,000,317,440 bytes, allocation unit 32,768 bytes. These values are conventional FAT32 geometry, not evidence of mount compatibility. Prior EDGB/SAVE-only attempt failed 0xD3.
+
+Owner reports that switching on the Chromatic with the Kaico inserted but microSD absent boots Pixsel OS R17P (previously loaded diagnostic). This is real owner-reported hardware behaviour, not yet photo/video confirmed. It supports retention/launch of previously loaded game from cartridge memory without SD, and does NOT establish SD controller accessibility or prove volatility of OS staging. No custom firmware installation; no hot swapping. Next: verify original known-working 8GB card boots stock menu and compare read-only partition geometry; only then consider reformatting spare with matching layout after approval.
