@@ -1,0 +1,47 @@
+PXR19P dmg 4 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 1, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 2, 'path': ''}
+PXR19P dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 3, 'path': ''}
+PXR19P dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 1, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 4, 'path': ''}
+PXR19P dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 5, 'path': ''}
+PXR19P dmg 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 6, 'path': 'GB'}
+PXR19P dmg 4 {'magic': 25, 'depth': 2, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 1, 'total': 1, 'more': 0, 'seq': 7, 'path': 'GB/NESTED'}
+PXR19P dmg 5 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 8, 'path': 'GB'}
+PXR19P dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 9, 'path': ''}
+PXR19P dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 10, 'path': ''}
+PXR19P dmg 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 11, 'path': 'GBC'}
+PXR19P dmg 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+PXR19P dmg 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+PXR19P dmg 1 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 13, 'path': 'GBC'}
+PXR19P dmg 2 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 5, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 14, 'path': 'GBC'}
+PXR19P dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 15, 'path': ''}
+PXR19P dmg 7 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 16, 'path': ''}
+PXR19P cgb 4 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 1, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 2, 'path': ''}
+PXR19P cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 3, 'path': ''}
+PXR19P cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 1, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 4, 'path': ''}
+PXR19P cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 5, 'path': ''}
+PXR19P cgb 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 6, 'path': 'GB'}
+PXR19P cgb 4 {'magic': 25, 'depth': 2, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 1, 'total': 1, 'more': 0, 'seq': 7, 'path': 'GB/NESTED'}
+PXR19P cgb 5 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 8, 'path': 'GB'}
+PXR19P cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 9, 'path': ''}
+PXR19P cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 10, 'path': ''}
+PXR19P cgb 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 11, 'path': 'GBC'}
+PXR19P cgb 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+PXR19P cgb 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+PXR19P cgb 1 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 13, 'path': 'GBC'}
+PXR19P cgb 2 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 5, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 14, 'path': 'GBC'}
+PXR19P cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 15, 'path': ''}
+PXR19P cgb 7 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 16, 'path': ''}
+{
+  "PXR19P-dmg": {
+    "frames": 811,
+    "assertions": 56,
+    "cart_writes": 0,
+    "serial_writes": 0
+  },
+  "PXR19P-cgb": {
+    "frames": 806,
+    "assertions": 56,
+    "cart_writes": 0,
+    "serial_writes": 0
+  }
+}
+Program is running, use 'interrupt' to stop execution.
