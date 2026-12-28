@@ -1,0 +1,383 @@
+{
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "rom_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "r22_source_sha256": "a741dd9311c7b716185da7f07d51178b31971a12f69197ee398e028123f51227",
+  "hardware_access": false,
+  "physical_reset_verified": false,
+  "effective_cart_writes": 0,
+  "fixture_only": true,
+  "trials": [
+    {
+      "case": "inactive-start-ok",
+      "initial_cursor": "FFFFFFFF",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 0,
+      "final_cursor": "0000002B",
+      "commands": [
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 3664,
+          "tx": "ff520000002affffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 1912,
+      "token_data_reads": 515,
+      "payload_writes": 512,
+      "payload_sha256": "b3226bdf7a874c798ad8435521ef59b170bdcc9d853333dc8a361d3a2018cf8a",
+      "blocked_cart_writes": 22,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "active-stop-ok",
+      "initial_cursor": "00000029",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 0,
+      "final_cursor": "0000002B",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 4103,
+          "tx": "ff4c00000000ffffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        },
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 3664,
+          "tx": "ff520000002affffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 2092,
+      "token_data_reads": 515,
+      "payload_writes": 512,
+      "payload_sha256": "b3226bdf7a874c798ad8435521ef59b170bdcc9d853333dc8a361d3a2018cf8a",
+      "blocked_cart_writes": 40,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "active-stop-raw-error",
+      "initial_cursor": "00000029",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 211,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 211,
+          "fail_tx": 0,
+          "return_pc": 4103,
+          "tx": "ff4c00000000ffffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 211,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 220,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 18,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "active-stop-tx-timeout",
+      "initial_cursor": "00000029",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 255,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 0,
+          "fail_tx": 1,
+          "return_pc": 4103,
+          "tx": "ff",
+          "rx": 0,
+          "status_reads": 65536,
+          "last_status_reads": 65536,
+          "e": 255,
+          "carry": true
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 328287,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 10,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "active-stop-rx-timeout",
+      "initial_cursor": "00000029",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 255,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 0,
+          "fail_tx": 9,
+          "return_pc": 4103,
+          "tx": "ff4c00000000ffffff",
+          "rx": 0,
+          "status_reads": 65544,
+          "last_status_reads": 65536,
+          "e": 255,
+          "carry": true
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 328404,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 18,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "inactive-start-error",
+      "initial_cursor": "FFFFFFFF",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 210,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 1,
+          "fail_tx": 0,
+          "return_pc": 3664,
+          "tx": "ff520000002affffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 1,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 243,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 15,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "active-start-tx-timeout",
+      "initial_cursor": "00000029",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 210,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 4103,
+          "tx": "ff4c00000000ffffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        },
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 0,
+          "fail_tx": 3,
+          "return_pc": 3664,
+          "tx": "ff5200",
+          "rx": 0,
+          "status_reads": 65538,
+          "last_status_reads": 65536,
+          "e": 255,
+          "carry": true
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 328519,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 27,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "inactive-start-rx-timeout",
+      "initial_cursor": "FFFFFFFF",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 210,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 0,
+          "fail_tx": 9,
+          "return_pc": 3664,
+          "tx": "ff520000002affffff",
+          "rx": 0,
+          "status_reads": 65544,
+          "last_status_reads": 65536,
+          "e": 255,
+          "carry": true
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 328427,
+      "token_data_reads": 0,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 15,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "sequential-copy-ok",
+      "initial_cursor": "0000002A",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 0,
+      "final_cursor": "0000002B",
+      "commands": [],
+      "stack_balanced": true,
+      "steps": 1670,
+      "token_data_reads": 515,
+      "payload_writes": 512,
+      "payload_sha256": "b3226bdf7a874c798ad8435521ef59b170bdcc9d853333dc8a361d3a2018cf8a",
+      "blocked_cart_writes": 4,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "sequential-copy-timeout",
+      "initial_cursor": "0000002A",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 211,
+      "final_cursor": "FFFFFFFF",
+      "commands": [],
+      "stack_balanced": true,
+      "steps": 328344,
+      "token_data_reads": 65537,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 7,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "new-copy-timeout",
+      "initial_cursor": "FFFFFFFF",
+      "lba": "0000002A",
+      "count": 1,
+      "e": 211,
+      "final_cursor": "FFFFFFFF",
+      "commands": [
+        {
+          "command": "52",
+          "argument": 42,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 3664,
+          "tx": "ff520000002affffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 328586,
+      "token_data_reads": 65537,
+      "payload_writes": 0,
+      "payload_sha256": "e8fb68ce4d4d002dba40c0a459d96807c96ded1c2fdefae3f56f8a0c06a4fecf",
+      "blocked_cart_writes": 25,
+      "effective_cart_writes": 0
+    },
+    {
+      "case": "wide-lba",
+      "initial_cursor": "0000FFFF",
+      "lba": "12FFFFFF",
+      "count": 1,
+      "e": 0,
+      "final_cursor": "13000000",
+      "commands": [
+        {
+          "command": "4C",
+          "argument": 0,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 4103,
+          "tx": "ff4c00000000ffffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        },
+        {
+          "command": "52",
+          "argument": 318767103,
+          "response": 0,
+          "fail_tx": 0,
+          "return_pc": 3664,
+          "tx": "ff5212ffffffffffff",
+          "rx": 1,
+          "status_reads": 9,
+          "last_status_reads": 1,
+          "e": 0,
+          "carry": false
+        }
+      ],
+      "stack_balanced": true,
+      "steps": 2110,
+      "token_data_reads": 515,
+      "payload_writes": 512,
+      "payload_sha256": "b3226bdf7a874c798ad8435521ef59b170bdcc9d853333dc8a361d3a2018cf8a",
+      "blocked_cart_writes": 40,
+      "effective_cart_writes": 0
+    }
+  ]
+}
