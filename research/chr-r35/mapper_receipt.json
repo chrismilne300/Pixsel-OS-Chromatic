@@ -1,0 +1,31 @@
+{
+  "owner_capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "mapper_options": [
+    "????",
+    "MBC1",
+    "MBC2",
+    "MBC3",
+    "ROM",
+    "MBC5"
+  ],
+  "options_bound": 6,
+  "ordinary_game_handoff": {
+    "call": "557E",
+    "vector": "0240",
+    "entry": "05A7",
+    "trampoline_source": "05D1",
+    "trampoline_dest": "C000",
+    "trampoline_bytes": 256,
+    "crc32": "597D9828",
+    "selector": 7,
+    "force_config_bit3": true,
+    "next_pc": "0100"
+  },
+  "stock_reset_entry": "0280",
+  "stock_menu_continuation": "4B34",
+  "sd_selector": 2,
+  "os_mode_menu_option_found": false,
+  "exact_physical_decode_qualified": false,
+  "physical_access": false,
+  "rom_emitted": false
+}
