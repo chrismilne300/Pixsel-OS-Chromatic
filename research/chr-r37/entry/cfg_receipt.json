@@ -1,0 +1,36 @@
+{
+  "scope": "direct CFG only: no model of dynamic stack/memory modification",
+  "roots": [
+    "0x0",
+    "0x100",
+    "0x216",
+    "0x267",
+    "0x4c4c",
+    "0x5028",
+    "0x54f9"
+  ],
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "instruction_starts": 18665,
+  "direct_out_of_rom_transfers": [
+    [
+      "0x5ce",
+      "0xc000",
+      "0xc3"
+    ]
+  ],
+  "jp_hl": [],
+  "invalid": [],
+  "overlap": [],
+  "halt_stop": [
+    "0x89d"
+  ],
+  "raw_e9_byte_locations": [
+    "0x399",
+    "0x4a5",
+    "0x2977",
+    "0x5aa2",
+    "0x633a",
+    "0x67b6"
+  ],
+  "physical_access": false
+}
