@@ -1,0 +1,18 @@
+catalogue_menu.c:
+menu_fixture_provider.c:
+../../chr-r17/native/src/r17_catalogue.c:
+../../chr-r17/native/build/txt/src/pff.c:
+../../chr-r17/native/build/txt/src/pff.c:502: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:529: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:533: warning 110: conditional flow changed by optimizer: so said EVELYN the modified DOG
+../../chr-r17/native/build/txt/src/pff.c:533: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:680: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:681: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:682: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:683: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:797: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:798: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:870: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:871: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:876: warning 126: unreachable code
+../../chr-r17/native/build/txt/src/pff.c:879: warning 126: unreachable code
