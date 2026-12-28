@@ -1,0 +1,497 @@
+R08_KAICO_CFG_SELFTEST_PASS
+{
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "buffer_no_status_branch_after_token_helper": true,
+  "busy_poll_software_deadline": false,
+  "cache_equal_key_bypasses_read": true,
+  "cache_tag_committed_before_read": true,
+  "conflicts": 0,
+  "count_width_comparison": {
+    "0": {
+      "nominal_sector_iterations": 256,
+      "stream_cursor_advance": 0
+    },
+    "1": {
+      "nominal_sector_iterations": 1,
+      "stream_cursor_advance": 1
+    },
+    "255": {
+      "nominal_sector_iterations": 255,
+      "stream_cursor_advance": 255
+    },
+    "256": {
+      "nominal_sector_iterations": 256,
+      "stream_cursor_advance": 256
+    },
+    "257": {
+      "nominal_sector_iterations": 1,
+      "stream_cursor_advance": 257
+    },
+    "512": {
+      "nominal_sector_iterations": 256,
+      "stream_cursor_advance": 512
+    },
+    "65535": {
+      "nominal_sector_iterations": 255,
+      "stream_cursor_advance": 65535
+    },
+    "8": {
+      "nominal_sector_iterations": 8,
+      "stream_cursor_advance": 8
+    }
+  },
+  "device_actions": 0,
+  "entry_rooted_instruction_starts": 19057,
+  "hardware_sd_mode_verified": false,
+  "instruction_footprints": {
+    "cache_literal": {
+      "instruction_starts": 474,
+      "retained_prefix_instruction_bytes": 0,
+      "unique_instruction_bytes": 741,
+      "within_overwrite_bytes": 741
+    },
+    "cache_relative": {
+      "instruction_starts": 525,
+      "retained_prefix_instruction_bytes": 0,
+      "unique_instruction_bytes": 804,
+      "within_overwrite_bytes": 804
+    },
+    "ordinary_buffer": {
+      "instruction_starts": 416,
+      "retained_prefix_instruction_bytes": 0,
+      "unique_instruction_bytes": 655,
+      "within_overwrite_bytes": 655
+    },
+    "stop_stream": {
+      "instruction_starts": 194,
+      "retained_prefix_instruction_bytes": 0,
+      "unique_instruction_bytes": 314,
+      "within_overwrite_bytes": 314
+    }
+  },
+  "ordinary_buffer_direct_call_sites": [
+    "136D",
+    "1400",
+    "2082"
+  ],
+  "physical_mapping_proven": false,
+  "safe_call_adapter_qualified": false,
+  "static_local_stack": {
+    "buffer_transfer": {
+      "argument_stack_reference_offsets": [],
+      "direct_calls_with_entry_sp": [
+        [
+          "0436",
+          "03FD",
+          -2
+        ],
+        [
+          "043F",
+          "0417",
+          -2
+        ],
+        [
+          "044D",
+          "040B",
+          -2
+        ]
+      ],
+      "local_sp_max": 6,
+      "local_sp_min": 0,
+      "return_pc_and_sp_after_ret": [
+        [
+          "0452",
+          2
+        ]
+      ],
+      "states": 23
+    },
+    "cache_literal": {
+      "argument_stack_reference_offsets": [
+        [
+          "131D",
+          2
+        ],
+        [
+          "1326",
+          3
+        ],
+        [
+          "132F",
+          4
+        ],
+        [
+          "1338",
+          5
+        ],
+        [
+          "1343",
+          2
+        ],
+        [
+          "1361",
+          4
+        ],
+        [
+          "1367",
+          2
+        ]
+      ],
+      "direct_calls_with_entry_sp": [
+        [
+          "136D",
+          "0E5F",
+          -10
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -8,
+      "return_pc_and_sp_after_ret": [
+        [
+          "1342",
+          2
+        ],
+        [
+          "1372",
+          2
+        ]
+      ],
+      "states": 58
+    },
+    "cache_relative": {
+      "argument_stack_reference_offsets": [
+        [
+          "1375",
+          2
+        ],
+        [
+          "137E",
+          3
+        ],
+        [
+          "1387",
+          4
+        ],
+        [
+          "1390",
+          5
+        ],
+        [
+          "139D",
+          2
+        ],
+        [
+          "13AF",
+          3
+        ],
+        [
+          "13C3",
+          5
+        ],
+        [
+          "13DB",
+          2
+        ],
+        [
+          "13F4",
+          4
+        ],
+        [
+          "13FA",
+          2
+        ]
+      ],
+      "direct_calls_with_entry_sp": [
+        [
+          "1400",
+          "0E5F",
+          -14
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -12,
+      "return_pc_and_sp_after_ret": [
+        [
+          "1407",
+          2
+        ]
+      ],
+      "states": 109
+    },
+    "command_stream": {
+      "argument_stack_reference_offsets": [
+        [
+          "0B1C",
+          2
+        ],
+        [
+          "0B26",
+          3
+        ],
+        [
+          "0B44",
+          3
+        ],
+        [
+          "0B62",
+          3
+        ],
+        [
+          "0B7F",
+          3
+        ]
+      ],
+      "direct_calls_with_entry_sp": [
+        [
+          "0B11",
+          "0222",
+          -5
+        ],
+        [
+          "0B18",
+          "0219",
+          -6
+        ],
+        [
+          "0B21",
+          "0219",
+          -6
+        ],
+        [
+          "0B3F",
+          "0219",
+          -6
+        ],
+        [
+          "0B5D",
+          "0219",
+          -6
+        ],
+        [
+          "0B7B",
+          "0219",
+          -6
+        ],
+        [
+          "0B84",
+          "0219",
+          -6
+        ],
+        [
+          "0B8C",
+          "0219",
+          -6
+        ],
+        [
+          "0B94",
+          "0219",
+          -6
+        ],
+        [
+          "0B9C",
+          "021C",
+          -6
+        ],
+        [
+          "0BB1",
+          "021C",
+          -8
+        ],
+        [
+          "0BC9",
+          "0225",
+          -5
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -7,
+      "return_pc_and_sp_after_ret": [
+        [
+          "0BD1",
+          2
+        ]
+      ],
+      "states": 132
+    },
+    "ordinary_buffer": {
+      "argument_stack_reference_offsets": [
+        [
+          "0E63",
+          2
+        ],
+        [
+          "0E6C",
+          3
+        ],
+        [
+          "0E75",
+          4
+        ],
+        [
+          "0E7E",
+          5
+        ],
+        [
+          "0E8D",
+          4
+        ],
+        [
+          "0E93",
+          2
+        ],
+        [
+          "0EA8",
+          2
+        ],
+        [
+          "0EC2",
+          8
+        ],
+        [
+          "0EC8",
+          9
+        ],
+        [
+          "0EFE",
+          8
+        ],
+        [
+          "0F04",
+          6
+        ]
+      ],
+      "direct_calls_with_entry_sp": [
+        [
+          "0E88",
+          "0FDD",
+          -8
+        ],
+        [
+          "0E99",
+          "0E22",
+          -12
+        ],
+        [
+          "0F0A",
+          "022B",
+          -12
+        ],
+        [
+          "0F16",
+          "0225",
+          -8
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -10,
+      "return_pc_and_sp_after_ret": [
+        [
+          "0F1D",
+          2
+        ]
+      ],
+      "states": 133
+    },
+    "start_stream": {
+      "argument_stack_reference_offsets": [
+        [
+          "0E2D",
+          2
+        ],
+        [
+          "0E3D",
+          4
+        ],
+        [
+          "0E43",
+          2
+        ]
+      ],
+      "direct_calls_with_entry_sp": [
+        [
+          "0E4D",
+          "0B0F",
+          -7
+        ],
+        [
+          "0E59",
+          "0222",
+          -2
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -6,
+      "return_pc_and_sp_after_ret": [
+        [
+          "0E58",
+          2
+        ],
+        [
+          "0E5E",
+          2
+        ]
+      ],
+      "states": 40
+    },
+    "stream_stop": {
+      "argument_stack_reference_offsets": [],
+      "direct_calls_with_entry_sp": [
+        [
+          "0FF5",
+          "0225",
+          -2
+        ],
+        [
+          "1004",
+          "0B0F",
+          -7
+        ]
+      ],
+      "local_sp_max": 0,
+      "local_sp_min": -6,
+      "return_pc_and_sp_after_ret": [
+        [
+          "0FF1",
+          2
+        ],
+        [
+          "1017",
+          2
+        ]
+      ],
+      "states": 36
+    },
+    "token_wait": {
+      "argument_stack_reference_offsets": [],
+      "direct_calls_with_entry_sp": [
+        [
+          "0428",
+          "040B",
+          -4
+        ]
+      ],
+      "local_sp_max": 2,
+      "local_sp_min": -2,
+      "return_pc_and_sp_after_ret": [
+        [
+          "042F",
+          2
+        ],
+        [
+          "042F",
+          4
+        ]
+      ],
+      "states": 16
+    }
+  },
+  "stock_startup_state_required": true,
+  "stop_status_propagated": false,
+  "token_helper_direct_call_sites": [
+    "043F",
+    "046D"
+  ],
+  "token_timeout_corrupts_return_stack": true,
+  "token_wait_counter_iterations": 65536,
+  "vendor_os_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae"
+}
