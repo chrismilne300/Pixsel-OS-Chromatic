@@ -1,0 +1,687 @@
+{
+  "record_count": 22,
+  "checks": 25,
+  "max_raw": 298,
+  "max_accepted": 149,
+  "receipt_sha256": "b502d8679e5fc2db485f975968a12a43dfeb0b231d9cf2248044d2cff8ce77c3",
+  "cases": [
+    {
+      "index": 0,
+      "scenario": "superfloppy",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 28,
+      "accepted_pairs": 14,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 1,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 1,
+      "scenario": "superfloppy",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 92,
+      "accepted_pairs": 46,
+      "entries": [
+        {
+          "name": "NESTED",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "DEMO.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "LONGNA~1.GBC",
+          "kind": 2,
+          "bytes": 65536
+        }
+      ],
+      "total": 3,
+      "fingerprint": 3647484908,
+      "epoch": 1,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 2,
+      "scenario": "superfloppy",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 130,
+      "accepted_pairs": 65,
+      "entries": [
+        {
+          "name": "TEST2.GB",
+          "kind": 2,
+          "bytes": 32768
+        }
+      ],
+      "total": 1,
+      "fingerprint": 2206653734,
+      "epoch": 1,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 3,
+      "scenario": "superfloppy",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 186,
+      "accepted_pairs": 93,
+      "entries": [
+        {
+          "name": "COLOUR.GBC",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "ITEM0001.GB",
+          "kind": 2,
+          "bytes": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "bytes": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "bytes": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "bytes": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "bytes": 32773
+        }
+      ],
+      "total": 12,
+      "fingerprint": 839765410,
+      "epoch": 1,
+      "valid": true,
+      "more": true
+    },
+    {
+      "index": 4,
+      "scenario": "superfloppy",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 1,
+      "sticky": false,
+      "raw_reads": 242,
+      "accepted_pairs": 121,
+      "entries": [
+        {
+          "name": "ITEM0006.GB",
+          "kind": 2,
+          "bytes": 32774
+        },
+        {
+          "name": "ITEM0007.GB",
+          "kind": 2,
+          "bytes": 32775
+        },
+        {
+          "name": "ITEM0008.GB",
+          "kind": 2,
+          "bytes": 32776
+        },
+        {
+          "name": "ITEM0009.GB",
+          "kind": 2,
+          "bytes": 32777
+        },
+        {
+          "name": "ITEM0010.GB",
+          "kind": 2,
+          "bytes": 32778
+        },
+        {
+          "name": "ITEM0011.GB",
+          "kind": 2,
+          "bytes": 32779
+        }
+      ],
+      "total": 12,
+      "fingerprint": 839765410,
+      "epoch": 1,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 5,
+      "scenario": "superfloppy",
+      "status": 5,
+      "fixture": 0,
+      "fault": 0,
+      "page": 2,
+      "sticky": false,
+      "raw_reads": 298,
+      "accepted_pairs": 149,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 6,
+      "scenario": "mbr",
+      "status": 0,
+      "fixture": 1,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 34,
+      "accepted_pairs": 17,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 2,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 7,
+      "scenario": "dynamic_names",
+      "status": 0,
+      "fixture": 3,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 56,
+      "accepted_pairs": 28,
+      "entries": [
+        {
+          "name": "MILO.GBC",
+          "kind": 2,
+          "bytes": 262144
+        },
+        {
+          "name": "POCKET.GB",
+          "kind": 2,
+          "bytes": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "bytes": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "bytes": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "bytes": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "bytes": 32773
+        }
+      ],
+      "total": 12,
+      "fingerprint": 1420348567,
+      "epoch": 3,
+      "valid": true,
+      "more": true
+    },
+    {
+      "index": 8,
+      "scenario": "dynamic_names",
+      "status": 0,
+      "fixture": 3,
+      "fault": 0,
+      "page": 1,
+      "sticky": false,
+      "raw_reads": 112,
+      "accepted_pairs": 56,
+      "entries": [
+        {
+          "name": "ITEM0006.GB",
+          "kind": 2,
+          "bytes": 32774
+        },
+        {
+          "name": "ITEM0007.GB",
+          "kind": 2,
+          "bytes": 32775
+        },
+        {
+          "name": "ITEM0008.GB",
+          "kind": 2,
+          "bytes": 32776
+        },
+        {
+          "name": "ITEM0009.GB",
+          "kind": 2,
+          "bytes": 32777
+        },
+        {
+          "name": "ITEM0010.GB",
+          "kind": 2,
+          "bytes": 32778
+        },
+        {
+          "name": "PIXSEL.GB",
+          "kind": 2,
+          "bytes": 32779
+        }
+      ],
+      "total": 12,
+      "fingerprint": 1420348567,
+      "epoch": 3,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 9,
+      "scenario": "cmd_tx_timeout",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 28,
+      "accepted_pairs": 14,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 4,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 10,
+      "scenario": "cmd_tx_timeout",
+      "status": 3,
+      "fixture": 0,
+      "fault": 1,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 11,
+      "scenario": "cmd_tx_timeout",
+      "status": 1,
+      "fixture": 0,
+      "fault": 1,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 12,
+      "scenario": "cmd_rx_timeout",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 28,
+      "accepted_pairs": 14,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 5,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 13,
+      "scenario": "cmd_rx_timeout",
+      "status": 3,
+      "fixture": 0,
+      "fault": 2,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 14,
+      "scenario": "cmd_rx_timeout",
+      "status": 1,
+      "fixture": 0,
+      "fault": 2,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 15,
+      "scenario": "token_timeout",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 28,
+      "accepted_pairs": 14,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 6,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 16,
+      "scenario": "token_timeout",
+      "status": 3,
+      "fixture": 0,
+      "fault": 3,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 17,
+      "scenario": "token_timeout",
+      "status": 1,
+      "fixture": 0,
+      "fault": 3,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 18,
+      "scenario": "corrupt_payload",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 28,
+      "accepted_pairs": 14,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "bytes": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "bytes": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "bytes": 0
+        }
+      ],
+      "total": 4,
+      "fingerprint": 3025423151,
+      "epoch": 7,
+      "valid": true,
+      "more": false
+    },
+    {
+      "index": 19,
+      "scenario": "corrupt_payload",
+      "status": 3,
+      "fixture": 0,
+      "fault": 4,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 20,
+      "scenario": "corrupt_payload",
+      "status": 1,
+      "fixture": 0,
+      "fault": 4,
+      "page": 0,
+      "sticky": true,
+      "raw_reads": 64,
+      "accepted_pairs": 31,
+      "entries": [],
+      "total": 0,
+      "fingerprint": 0,
+      "epoch": 0,
+      "valid": false,
+      "more": false
+    },
+    {
+      "index": 21,
+      "scenario": "new_session",
+      "status": 0,
+      "fixture": 0,
+      "fault": 0,
+      "page": 0,
+      "sticky": false,
+      "raw_reads": 56,
+      "accepted_pairs": 28,
+      "entries": [
+        {
+          "name": "COLOUR.GBC",
+          "kind": 2,
+          "bytes": 32768
+        },
+        {
+          "name": "ITEM0001.GB",
+          "kind": 2,
+          "bytes": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "bytes": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "bytes": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "bytes": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "bytes": 32773
+        }
+      ],
+      "total": 12,
+      "fingerprint": 839765410,
+      "epoch": 8,
+      "valid": true,
+      "more": true
+    }
+  ],
+  "negative_mutations_rejected": 4
+}
