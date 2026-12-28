@@ -1,0 +1,67 @@
+R08_KAICO_CFG_SELFTEST_PASS
+{
+  "activation": {
+    "activation_code_bytes": 48,
+    "copy_bytes": 32234,
+    "first_hazard_after_copied_bytes": 151,
+    "first_later_bank_setup_hazard_after_copied_bytes": 3562,
+    "first_overwritten_code_fetch": "02AC",
+    "isolated_fetch_hazard_cases": 0,
+    "live_overwritten_fetch_bytes": 35,
+    "live_overwritten_fetch_range": "02A7..02C9",
+    "model_following_existing_control_flow_only": true,
+    "physical_fetch_mapping_qualified": false,
+    "synthetic_single_byte_mutation_cases": 48,
+    "unified_fetch_hazard_cases": 35
+  },
+  "aligned_start_count": 19057,
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "conditional_reentry_operand_patch": {
+    "activation_recalled": true,
+    "first_code_offset": "49A6",
+    "patched_operand_addresses": [
+      "02A0",
+      "02A1",
+      "02A3",
+      "02A4"
+    ]
+  },
+  "device_actions": 0,
+  "explicit_erase_root_static_count": 61,
+  "explicit_marker_store_sites": {
+    "0200": [
+      "02FF",
+      "0769"
+    ],
+    "0201": [
+      "02C1",
+      "076C"
+    ]
+  },
+  "marker_clear_route": {
+    "erase_shaped_absolute_stores": 4,
+    "program_shaped_loop_bytes": 32768,
+    "safe_reset_qualified": false,
+    "source": "026A->0767",
+    "target_cpu": "C000",
+    "terminal_jump": "0100",
+    "trampoline_copy_bytes": 256,
+    "trampoline_source_rom": "0790"
+  },
+  "ordinary_read_static_count": 416,
+  "own_rom_stage": {
+    "bytes": 32768,
+    "logical_stage_bank_range": "18..1F",
+    "source_cpu_range": "0000..7FFF",
+    "static_instruction_starts": 30
+  },
+  "physical_staging_storage_type_proven": false,
+  "power_cycle_restoration_proven": false,
+  "read_root_does_not_reach_known_erase_or_sd_write_roots": true,
+  "sd_overlay_stage": {
+    "bytes": 32768,
+    "disjoint_logical_bank_sets": true,
+    "logical_stage_bank_range": "08..0F"
+  },
+  "vendor_rom_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae"
+}
