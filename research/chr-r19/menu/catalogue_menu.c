@@ -14,7 +14,7 @@ static char tmp[19];
 static uint8_t glyph(char c,uint8_t inverse){
     uint8_t n=(uint8_t)c;
     uint8_t g=glyph_lut[n<128u?n:63u];
-    if(g==192u)return g+inverse;
+    if(g>=192u)return g+inverse;
     return g+96u*inverse;
 }
 static void row(uint8_t y,const char *s,uint8_t inverse,uint8_t selected){
@@ -145,7 +145,7 @@ void main(void){
     uint8_t prev=0,now;
     DISPLAY_OFF;
     BGP_REG=0xE4;SCX_REG=SCY_REG=0;
-    set_bkg_data(0,194,native_tiles);SHOW_BKG;
+    set_bkg_data(0,NATIVE_TILE_COUNT,native_tiles);SHOW_BKG;
     reset_root();paint();
     for(;;){wait_vbl_done();now=joypad();action(now&~prev);prev=now;}
 }
