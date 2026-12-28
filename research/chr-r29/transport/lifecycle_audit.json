@@ -1,0 +1,16 @@
+{
+  "scenarios": 22,
+  "calls": 58,
+  "driver_calls": 40,
+  "commands": 38,
+  "CMD12": 14,
+  "CMD18": 24,
+  "native_sticky_refusals": 18,
+  "successful_reads": 18,
+  "native_copied_bytes": 9216,
+  "steps": 4634594,
+  "blocked_attempts": 734,
+  "effective_writes": 0,
+  "models_identical": true,
+  "physical_access": false
+}
