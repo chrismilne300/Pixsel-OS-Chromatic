@@ -1,0 +1,32 @@
+{
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "vendor_rom_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "one_byte_original": "DF",
+  "one_byte_hypothesis": "EA",
+  "one_byte_hypothesis_offset_hex": "14",
+  "original_second_block_crc32": "08C9D920",
+  "hypothetical_second_block_crc32": "84439834",
+  "original_tail_after_C014_crc32": "2FFE7D69",
+  "reference_sha256": "d70c57fd54537d9971f20d1c3ae99a6d7af03566a28d53623891c85ce0f5d1a4",
+  "target": "597D9828",
+  "reference_crc32": "EE9F73DB",
+  "reference_prefix16": "3DE6E51B",
+  "single_byte_candidates": 61200,
+  "single_byte_hits": [
+    [
+      20,
+      234
+    ]
+  ],
+  "two_arbitrary_byte_hits": 1,
+  "constant_contiguous_candidates": 7403520,
+  "constant_contiguous_hits": [
+    [
+      20,
+      21,
+      234
+    ]
+  ],
+  "archived_rom_suffix_candidates": 7606285,
+  "archived_rom_suffix_hits": []
+}
