@@ -1,0 +1,541 @@
+{
+  "evidence": {
+    "full_receipt_sha256": "2760e7b52e33ebfaa7d0207a9711bbfb9c311a76f1d082300af3256b06b1f117",
+    "data": {
+      "lib_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+      "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+      "tests": {
+        "R30-FIXTURE-DO-NOT-INSTALL-dmg": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 1544,
+          "assertions": 56,
+          "cart_writes": 0,
+          "simulated_cart_writes": 21164,
+          "serial_writes": 0,
+          "total_cpu_writes": 1601868,
+          "screens": {
+            "root": {
+              "sha256": "49eec82ee51734c0a646717e89e675c9721b41791044fbb2a65ffffb495cc42d",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 4,
+                "total": 4,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "rom-info": {
+              "sha256": "521603ba06479cfb3974cba683d78b8892269e3cc201e13bb6ec001f517abec8",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 1,
+                "valid": 1,
+                "count": 4,
+                "total": 4,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            },
+            "gb": {
+              "sha256": "3307b149cf4352204a3402dce2ac276e2e8435128a7292048be7d2071d14d150",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 3,
+                "total": 3,
+                "more": 0,
+                "seq": 6,
+                "path": "GB"
+              }
+            },
+            "nested": {
+              "sha256": "64b1068d93f59ce6332fd5f1f1d5654f2e8e58b8ec7c40f464fa3967443f6aac",
+              "state": {
+                "magic": 25,
+                "depth": 2,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 1,
+                "total": 1,
+                "more": 0,
+                "seq": 7,
+                "path": "GB/NESTED"
+              }
+            },
+            "gbc-page1": {
+              "sha256": "c8a8fd2521fff12a4fe7230fb3f9e138b3f86f930fb4095763d558fc89ccb50a",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 1,
+                "seq": 11,
+                "path": "GBC"
+              }
+            },
+            "gbc-page2": {
+              "sha256": "84b7a0cbeb9f178422b19eec86bbaa962058fc91cd6c7f4100b7dfee48f29333",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 1,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 0,
+                "seq": 12,
+                "path": "GBC"
+              }
+            },
+            "wrap": {
+              "sha256": "9ccfc109c2428b3bbedd53b79d59a105da61574a3239b7689219ea4c68badba0",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 5,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 1,
+                "seq": 14,
+                "path": "GBC"
+              }
+            }
+          },
+          "transport": {
+            "counts": {
+              "read": 530,
+              "close": 111
+            },
+            "command_counts": {
+              "82": 529,
+              "76": 529
+            },
+            "effective_cart_writes": 0,
+            "blocked_simulated_cart_writes": 21164,
+            "min_native_sp": 57063,
+            "dmas": {
+              "204": 1390
+            },
+            "final_state": "idle"
+          }
+        },
+        "R30-FIXTURE-DO-NOT-INSTALL-cgb": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 1542,
+          "assertions": 56,
+          "cart_writes": 0,
+          "simulated_cart_writes": 21164,
+          "serial_writes": 0,
+          "total_cpu_writes": 1601778,
+          "screens": {
+            "root": {
+              "sha256": "81892dab1a230221fe88a1bd46172cbe5178f224b6fde4f81a822b6eba642890",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 4,
+                "total": 4,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "rom-info": {
+              "sha256": "7decd5d1a06c953b70446a7ca0590750f165d32a554510820e237bf8a4b066b9",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 1,
+                "valid": 1,
+                "count": 4,
+                "total": 4,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            },
+            "gb": {
+              "sha256": "fe1499afbdc464f0a93af2f37ce267a8ae924d19c338ccd3cfaa09f97eeb133b",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 3,
+                "total": 3,
+                "more": 0,
+                "seq": 6,
+                "path": "GB"
+              }
+            },
+            "nested": {
+              "sha256": "a317b0972cd1fd0084a414a583d5d7df291288a43dff94a63ab6a6270098714a",
+              "state": {
+                "magic": 25,
+                "depth": 2,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 1,
+                "total": 1,
+                "more": 0,
+                "seq": 7,
+                "path": "GB/NESTED"
+              }
+            },
+            "gbc-page1": {
+              "sha256": "331079d6ff90b86b9aaad410065364615e42a57f533539941f33a2092154dc73",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 1,
+                "seq": 11,
+                "path": "GBC"
+              }
+            },
+            "gbc-page2": {
+              "sha256": "ed68b0a265475a9a84bbbb6e6356bf2ff938c9213396d92131007d84733f9896",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 1,
+                "sel": 0,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 0,
+                "seq": 12,
+                "path": "GBC"
+              }
+            },
+            "wrap": {
+              "sha256": "03ca003bbeca0e2aa7042b8cf70cee5971a7c97988bafa738f0d684ca5228c64",
+              "state": {
+                "magic": 25,
+                "depth": 1,
+                "page": 0,
+                "sel": 5,
+                "result": 0,
+                "detail": 0,
+                "valid": 1,
+                "count": 6,
+                "total": 12,
+                "more": 1,
+                "seq": 14,
+                "path": "GBC"
+              }
+            }
+          },
+          "transport": {
+            "counts": {
+              "read": 530,
+              "close": 111
+            },
+            "command_counts": {
+              "82": 529,
+              "76": 529
+            },
+            "effective_cart_writes": 0,
+            "blocked_simulated_cart_writes": 21164,
+            "min_native_sp": 57063,
+            "dmas": {
+              "204": 1388
+            },
+            "final_state": "idle"
+          }
+        }
+      }
+    }
+  },
+  "evidence-negative": {
+    "full_receipt_sha256": "f164249b80ea222e2327bd777a07aa157cfec777e9e36f62f894456931541f56",
+    "data": {
+      "lib_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+      "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+      "tests": {
+        "R30-FIXTURE-DO-NOT-INSTALL-dmg": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 59,
+          "assertions": 16,
+          "cart_writes": 0,
+          "simulated_cart_writes": 15,
+          "serial_writes": 0,
+          "total_cpu_writes": 22921,
+          "screens": {
+            "blocked": {
+              "sha256": "b505e4d3729ff4f141f8b888847d90aff8d089ce1adcff1116b0e9830abd62b3",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "retry": {
+              "sha256": "b505e4d3729ff4f141f8b888847d90aff8d089ce1adcff1116b0e9830abd62b3",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            }
+          },
+          "transport": {
+            "counts": {
+              "read": 1,
+              "close": 2
+            },
+            "command_counts": {
+              "82": 1
+            },
+            "effective_cart_writes": 0,
+            "blocked_simulated_cart_writes": 15,
+            "min_native_sp": 57138,
+            "dmas": {
+              "204": 47
+            },
+            "final_state": "idle"
+          }
+        },
+        "R30-FIXTURE-DO-NOT-INSTALL-cgb": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 59,
+          "assertions": 16,
+          "cart_writes": 0,
+          "simulated_cart_writes": 15,
+          "serial_writes": 0,
+          "total_cpu_writes": 22927,
+          "screens": {
+            "blocked": {
+              "sha256": "690bcb1def22ab02b289b028630cb593ace5f46cca7da29ad08ad97f452712c7",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "retry": {
+              "sha256": "690bcb1def22ab02b289b028630cb593ace5f46cca7da29ad08ad97f452712c7",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            }
+          },
+          "transport": {
+            "counts": {
+              "read": 1,
+              "close": 2
+            },
+            "command_counts": {
+              "82": 1
+            },
+            "effective_cart_writes": 0,
+            "blocked_simulated_cart_writes": 15,
+            "min_native_sp": 57138,
+            "dmas": {
+              "204": 47
+            },
+            "final_state": "idle"
+          }
+        }
+      }
+    }
+  },
+  "evidence-no-overlay": {
+    "full_receipt_sha256": "b1de2f67be5d7637f375a6d36895091824df655a8c76f5d5724e49ae3f824326",
+    "data": {
+      "lib_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+      "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
+      "tests": {
+        "R30-FIXTURE-DO-NOT-INSTALL-dmg": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 59,
+          "assertions": 16,
+          "cart_writes": 0,
+          "simulated_cart_writes": 0,
+          "serial_writes": 0,
+          "total_cpu_writes": 22833,
+          "screens": {
+            "blocked": {
+              "sha256": "b505e4d3729ff4f141f8b888847d90aff8d089ce1adcff1116b0e9830abd62b3",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "retry": {
+              "sha256": "b505e4d3729ff4f141f8b888847d90aff8d089ce1adcff1116b0e9830abd62b3",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            }
+          },
+          "transport": {
+            "blocked_simulated_cart_writes": 0
+          }
+        },
+        "R30-FIXTURE-DO-NOT-INSTALL-cgb": {
+          "rom_sha256": "a36c45ec35528dd0690f4592adf2ef1cbf386964eb2321d2e565046ac9ae879e",
+          "nframes": 59,
+          "assertions": 16,
+          "cart_writes": 0,
+          "simulated_cart_writes": 0,
+          "serial_writes": 0,
+          "total_cpu_writes": 22839,
+          "screens": {
+            "blocked": {
+              "sha256": "690bcb1def22ab02b289b028630cb593ace5f46cca7da29ad08ad97f452712c7",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 1,
+                "path": ""
+              }
+            },
+            "retry": {
+              "sha256": "690bcb1def22ab02b289b028630cb593ace5f46cca7da29ad08ad97f452712c7",
+              "state": {
+                "magic": 25,
+                "depth": 0,
+                "page": 0,
+                "sel": 0,
+                "result": 1,
+                "detail": 0,
+                "valid": 0,
+                "count": 0,
+                "total": 0,
+                "more": 0,
+                "seq": 2,
+                "path": ""
+              }
+            }
+          },
+          "transport": {
+            "blocked_simulated_cart_writes": 0
+          }
+        }
+      }
+    }
+  }
+}
