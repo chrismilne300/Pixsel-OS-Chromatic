@@ -1,0 +1,200 @@
+{
+  "scope": "pure synthetic protocol replay, selected upstream Python functions only; no physical access",
+  "git_blob": "807070dde20de227aa9e41201beb580ab67337b4",
+  "cases_passed": 9,
+  "results": [
+    {
+      "case": "verify_rom_1_banks",
+      "return_code": 0,
+      "requests": {
+        "2": 16384
+      },
+      "mapper_writes": [],
+      "modeled_session": [
+        "mock-enter",
+        "mock-exit"
+      ],
+      "result_len": null
+    },
+    {
+      "case": "verify_rom_2_banks",
+      "return_code": 0,
+      "requests": {
+        "2": 32768,
+        "3": 2
+      },
+      "mapper_writes": [
+        [
+          12288,
+          0
+        ],
+        [
+          8448,
+          1
+        ]
+      ],
+      "modeled_session": [
+        "mock-enter",
+        "mock-exit"
+      ],
+      "result_len": null
+    },
+    {
+      "case": "verify_rom_4_banks",
+      "return_code": 0,
+      "requests": {
+        "2": 65536,
+        "3": 6
+      },
+      "mapper_writes": [
+        [
+          12288,
+          0
+        ],
+        [
+          8448,
+          1
+        ],
+        [
+          12288,
+          0
+        ],
+        [
+          8448,
+          2
+        ],
+        [
+          12288,
+          0
+        ],
+        [
+          8448,
+          3
+        ]
+      ],
+      "modeled_session": [
+        "mock-enter",
+        "mock-exit"
+      ],
+      "result_len": null
+    },
+    {
+      "case": "backup_save",
+      "return_code": 0,
+      "requests": {
+        "3": 6,
+        "2": 32768
+      },
+      "mapper_writes": [
+        [
+          0,
+          10
+        ],
+        [
+          16384,
+          0
+        ],
+        [
+          16384,
+          1
+        ],
+        [
+          16384,
+          2
+        ],
+        [
+          16384,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "modeled_session": [
+        "mock-enter",
+        "mock-exit"
+      ],
+      "result_len": null
+    },
+    {
+      "case": "loopback",
+      "return_code": 0,
+      "requests": {
+        "1": 1
+      },
+      "mapper_writes": [],
+      "modeled_session": [
+        "mock-enter",
+        "mock-exit"
+      ],
+      "result_len": null
+    },
+    {
+      "case": "rom_upper_address_echo_alias",
+      "return_code": 0,
+      "requests": {
+        "2": 2
+      },
+      "mapper_writes": [],
+      "modeled_session": [],
+      "result_len": 2
+    },
+    {
+      "case": "ram_upper_address_echo_alias",
+      "return_code": 0,
+      "requests": {
+        "3": 6,
+        "2": 32768
+      },
+      "mapper_writes": [
+        [
+          0,
+          10
+        ],
+        [
+          16384,
+          0
+        ],
+        [
+          16384,
+          1
+        ],
+        [
+          16384,
+          2
+        ],
+        [
+          16384,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "modeled_session": [],
+      "result_len": 32768
+    },
+    {
+      "case": "rom_low_address_echo_mismatch",
+      "return_code": "Address mismatch: asked 0x4000, got 0x4001",
+      "requests": {
+        "2": 1
+      },
+      "mapper_writes": [],
+      "modeled_session": [],
+      "result_len": null
+    },
+    {
+      "case": "short_reply",
+      "return_code": "Short reply: wanted 4 bytes, got 3",
+      "requests": {
+        "2": 1
+      },
+      "mapper_writes": [],
+      "modeled_session": [],
+      "result_len": null
+    }
+  ]
+}
