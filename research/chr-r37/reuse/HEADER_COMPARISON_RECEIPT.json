@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "source-only; no device I/O",
+  "checks": {
+    "header_blob_hashes": 4,
+    "normalized_header_pairs_identical": 2
+  },
+  "files": [
+    {
+      "i": 0,
+      "sha": "f61b23a7b3b569237e3ef3588d74bbd32ceb32f4",
+      "display_url": "https://github.com/untoxa/VGM_player/blob/d2c30b2cce92fdbeaf2dba5d71d92f8633c505ff/include/gb/everdrivex/everdrivex.h",
+      "recomputed_blob_sha": "f61b23a7b3b569237e3ef3588d74bbd32ceb32f4"
+    },
+    {
+      "i": 1,
+      "sha": "f9ecaf7f8a47c35603886fdaa453783d888cee7e",
+      "display_url": "https://github.com/untoxa/VGM_player/blob/d2c30b2cce92fdbeaf2dba5d71d92f8633c505ff/include/gb/everdrivex/spi.h",
+      "recomputed_blob_sha": "f9ecaf7f8a47c35603886fdaa453783d888cee7e"
+    },
+    {
+      "i": 2,
+      "sha": "9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0",
+      "display_url": "https://github.com/RodrigoCard/TXTReaderGB/blob/b473b93aa8e83988a23dc35e83aa2093d51cf00b/include/gb/everdrivex/everdrivex.h",
+      "recomputed_blob_sha": "9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0"
+    },
+    {
+      "i": 3,
+      "sha": "f9ac5dda32e99d7fee1a72701ab81ee94199e30b",
+      "display_url": "https://github.com/RodrigoCard/TXTReaderGB/blob/b473b93aa8e83988a23dc35e83aa2093d51cf00b/include/gb/everdrivex/spi.h",
+      "recomputed_blob_sha": "f9ac5dda32e99d7fee1a72701ab81ee94199e30b"
+    }
+  ]
+}
