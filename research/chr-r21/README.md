@@ -1,0 +1,12 @@
+# CHR-R21 — Existing Kaico OS recovery and reuse decision
+28 December 2026. Parent revision be4f96f83b2f8771842e67a71c82cd65319c19c7. Research branch only, no master change.
+
+**Outcome: native catalogue and verification are qualified offline; actual Kaico SD listing is not yet qualified. Do not install a GBOS override.**
+
+- [Recovered Kaico ABI](abi/CHR-R21_KAICO_READ_ABI.md): exact owner ZIP, call boundary and dependency graph. Nominal routine uses 655 aligned instruction bytes all inside the loader overwrite range, not the retained prefix. Timeout stack corruption, cache false-success, unchecked stop and unbounded busy wait prevent unmodified reuse.
+- [Actual archived-code replay](vendor-replay/README.md): three valid synthetic token timings, one missing-token wrong-return reproduction; two cache wrappers and two LBAs each, failure followed by false success, no physical accesses. No vendor ROM distribution.
+- [Prior art / MIT driver](prior-art/README.md): exact pinned TXTReaderGB X-series module; actual host mock reproduces invalid CRC acceptance, stale cache and byte-address alias. Related community OS reports do not identify owner's exact Kaico. Reuse filesystem and validation, not unqualified physical driver. Source retained with notices.
+- [Native gate](diagnostic/README.md): 78 host checks under sanitizers; 217 assertions per DMG and CGB compatibility mode (1694 frames each), zero emulator cartridge/serial writes. Positive fixture requires two matching complete sector reads and independently encoded reference bytes. Error cases show zero rows. Reuses existing R17/R19/R20 components. Atlas SHA256 737965973c80d34bddb25008b1bff8c7771c4622a87863f8c811553f212f4c2e delivered separately. Not a physical diagnostic.
+
+## Next actionable gate — hardware-specific only
+Freeze generic menu and filesystem work. Request Kaico's exact board identification for KY Technology BIOS/CPLD/OS 1 (16.12.2016), documented menu read interface/permissioned driver source, and supported nonpersistent recovery procedure. Also seek confirmation from related authors on exact compatible boards, read mode and cleanup. With a qualified interface and separate test authorisation, compare one approved sector twice to a known independently acquired card reference, then expose root metadata. Reject disagreement, stale/cache-only reads, missing token, timeout, identity drift or cleanup failure. No physical override, saves, SD writes, soldering, or Chromatic firmware changes before those gates. Do not claim a hardware-compatible build until proven.
