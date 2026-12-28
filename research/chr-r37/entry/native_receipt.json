@@ -1,0 +1,318 @@
+{
+  "scope": "exact captured CPU paths; all non-WRAM cartridge effects blocked; cart decode is explicitly modeled",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "results": [
+    {
+      "model": 2,
+      "case": "cold",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 196693,
+      "pc_min": "0x280",
+      "pc_max": "0x306",
+      "modeled_selector_stores": [
+        [
+          48896,
+          4
+        ],
+        [
+          49024,
+          2
+        ],
+        [
+          48896,
+          5
+        ],
+        [
+          49024,
+          24
+        ],
+        [
+          49024,
+          25
+        ],
+        [
+          49024,
+          26
+        ],
+        [
+          49024,
+          27
+        ],
+        [
+          49024,
+          28
+        ],
+        [
+          49024,
+          29
+        ],
+        [
+          49024,
+          30
+        ],
+        [
+          49024,
+          31
+        ],
+        [
+          48896,
+          4
+        ],
+        [
+          49024,
+          3
+        ]
+      ],
+      "modeled_mirror_payload_writes": 32768,
+      "modeled_logical_rom_writes": 2,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "warm",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 12,
+      "pc_min": "0x280",
+      "pc_max": "0x297",
+      "modeled_selector_stores": [],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 0,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "overlay",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 123426,
+      "pc_min": "0x267",
+      "pc_max": "0x2c7",
+      "modeled_selector_stores": [
+        [
+          48896,
+          5
+        ],
+        [
+          49024,
+          8
+        ],
+        [
+          49024,
+          9
+        ],
+        [
+          49024,
+          10
+        ],
+        [
+          49024,
+          11
+        ],
+        [
+          49024,
+          12
+        ],
+        [
+          49024,
+          13
+        ],
+        [
+          49024,
+          14
+        ],
+        [
+          49024,
+          15
+        ]
+      ],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 30721,
+      "modeled_window_reads": 30720,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "handoff",
+      "stop_pc": "0x100",
+      "stock_cpu_steps": 1302,
+      "pc_min": "0x240",
+      "pc_max": "0xc00d",
+      "modeled_selector_stores": [
+        [
+          48896,
+          7
+        ],
+        [
+          49024,
+          12
+        ]
+      ],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 6,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "cold",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 196693,
+      "pc_min": "0x280",
+      "pc_max": "0x306",
+      "modeled_selector_stores": [
+        [
+          48896,
+          4
+        ],
+        [
+          49024,
+          2
+        ],
+        [
+          48896,
+          5
+        ],
+        [
+          49024,
+          24
+        ],
+        [
+          49024,
+          25
+        ],
+        [
+          49024,
+          26
+        ],
+        [
+          49024,
+          27
+        ],
+        [
+          49024,
+          28
+        ],
+        [
+          49024,
+          29
+        ],
+        [
+          49024,
+          30
+        ],
+        [
+          49024,
+          31
+        ],
+        [
+          48896,
+          4
+        ],
+        [
+          49024,
+          3
+        ]
+      ],
+      "modeled_mirror_payload_writes": 32768,
+      "modeled_logical_rom_writes": 2,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "warm",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 12,
+      "pc_min": "0x280",
+      "pc_max": "0x297",
+      "modeled_selector_stores": [],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 0,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "overlay",
+      "stop_pc": "0x4b34",
+      "stock_cpu_steps": 123426,
+      "pc_min": "0x267",
+      "pc_max": "0x2c7",
+      "modeled_selector_stores": [
+        [
+          48896,
+          5
+        ],
+        [
+          49024,
+          8
+        ],
+        [
+          49024,
+          9
+        ],
+        [
+          49024,
+          10
+        ],
+        [
+          49024,
+          11
+        ],
+        [
+          49024,
+          12
+        ],
+        [
+          49024,
+          13
+        ],
+        [
+          49024,
+          14
+        ],
+        [
+          49024,
+          15
+        ]
+      ],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 30721,
+      "modeled_window_reads": 30720,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "handoff",
+      "stop_pc": "0x100",
+      "stock_cpu_steps": 1302,
+      "pc_min": "0x240",
+      "pc_max": "0xc00d",
+      "modeled_selector_stores": [
+        [
+          48896,
+          7
+        ],
+        [
+          49024,
+          12
+        ]
+      ],
+      "modeled_mirror_payload_writes": 0,
+      "modeled_logical_rom_writes": 6,
+      "modeled_window_reads": 0,
+      "actual_cartridge_writes": 0,
+      "physical_access": false
+    }
+  ]
+}
+Program is running, use 'interrupt' to stop execution.
