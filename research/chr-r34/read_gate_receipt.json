@@ -1,0 +1,52 @@
+{
+  "capture_digest": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "handoff": {
+    "source": "05D1",
+    "wram_crc32": "597D9828",
+    "selector": 7,
+    "config_expression": "C OR 08h",
+    "entry": "0100"
+  },
+  "stock_helper": {
+    "entry": "03E6",
+    "selector": 2,
+    "logical_config_shadow": "0213",
+    "selector_address": "BF00",
+    "config_address": "BF80",
+    "data_address": "BE00",
+    "ready_mask": 64
+  },
+  "game_mode_selector_differs": true,
+  "raw": {
+    "source_digest": "c5dd88cf3362673c5f51489c479d549140f3abf1eff933e091916d53614a018b",
+    "successful_reads": 6,
+    "cart_stores_per_success": {
+      "0213": 3,
+      "bf00": 5,
+      "bf80": 5,
+      "be00": 9
+    },
+    "cart_stores_total_per_success": 22,
+    "external_ram_window_stores_per_success": 19,
+    "effective_writes": 0,
+    "status_and_data_modeled": true
+  },
+  "adapted": {
+    "source_digest": "ffff6e7ae09ccc94d7ed0c7f8a2a9851ff608e6a0c19dee98d0e8adab86b3ea0",
+    "successful_reads": 6,
+    "cart_stores_per_success": {
+      "0213": 3,
+      "bf00": 5,
+      "bf80": 5,
+      "be00": 9
+    },
+    "cart_stores_total_per_success": 22,
+    "external_ram_window_stores_per_success": 19,
+    "effective_writes": 0,
+    "status_and_data_modeled": true
+  },
+  "physical_decode_proven": false,
+  "no_bus_write_listing_proven": false,
+  "physical_access": false,
+  "rom_emitted": false
+}
