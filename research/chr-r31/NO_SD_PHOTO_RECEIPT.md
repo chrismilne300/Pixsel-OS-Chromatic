@@ -1,0 +1,5 @@
+# CHR-R31 no-SD boot — owner photographic evidence
+
+Owner supplied photograph on 28 Dec 2026, identifying the run as Kaico inserted in Chromatic, microSD physically absent. Image displays Pixsel OS R17P / KAICO BOOT CHECK, WRAM C000–C0FF CRC32 597D9828, FIRST16 3DE6E51B, HL 007C, DE 0008, entry C 00, CRC DIFFERENT / INCONCLUSIVE / MODE UNPROVEN / NO SD ACCESS. These match prior R17P with SD as documented in earlier physical receipt; R29 matched the full 256-byte CRC to the recovered owner capture, despite R17P comparing to older reference. The image is saved in owner Library; no raw vendor ROM or identifying photo distributed.
+
+Interpretation: previously loaded test ROM boots with card absent as reported by owner, and its observed handoff fingerprint is consistent across SD-present and SD-absent runs. Photo confirms display, not physical absence independently. No evidence of SD controller access in ordinary game mode or volatile OS activation, and 'NO SD ACCESS' was a diagnostic guard, not a hardware read test. No writes initiated. Next: confirm original 8GB card returns to stock menu; compare its partition geometry with spare.
