@@ -1,0 +1,5 @@
+# CHR-R35C — first physical cache filename enumeration (2026-12-28)
+
+Owner photograph shows Pixsel R35C CACHE / NO LIVE SD ACCESS, followed by short filename aliases PXR17P.GB and PXR35C.GB on the ModRetro Chromatic. The R35C artifact SHA256 44c9eeb83300e32d7023ae010732f4256a1376ebc5eab73bb4ccfcd4ab048385 contained no hard-coded filename rows. This is positive owner-observed evidence that the guarded stock directory WRAM cache at D6A2 survived this normal launch and contained plausible GB file entries. Photo not published; original owner evidence retained privately. Exact card, launch menu choice, complete folder contents and freshness of the sector not independently verified. This is NOT direct SD transport, complete catalogue enumeration, long filename handling on real hardware, or authorization for any register writes or replacement GBOS.
+
+Next: optionally confirm with a new uniquely named copy on a known-working backed-up test card, compare names against the PC folder listing, and capture bounded WRAM locator/count/tag metadata in a later passive diagnostic. Do not alter live saves or firmware. No physical access or writes performed by agents.
