@@ -1,0 +1,18 @@
+PIN src/pff.c c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5
+PIN include/pff.h 78e9e50cc34730cf13a52c9f6503fae042fb7709
+PIN include/pffconf.h 2146c201173afe7cba8cb82a4ac3193419e6daca
+PIN include/diskio.h a1430d17b7ce0d158a9b8b205c633b4d823e4825
+PIN LICENSE 0570f8ba54384ba8ac0bd798c4f65a9c5c50f238
+PASS True entries 12 unique 9 pair reads 17 LBAs [0, 2048, 2080, 2680, 3280, 3281, 3282, 3283, 3285]
+PASS False entries 12 unique 8 pair reads 16 LBAs [0, 32, 632, 1232, 1233, 1234, 1235, 1237]
+REJECT loop chain conflict
+REJECT mirror mirror disagreement
+REJECT pair drift independent sector reads disagree
+REJECT duplicate directory chain conflict
+REJECT file/dir chain conflict
+REJECT bad dot dot
+REJECT missing directory missing synthetic sector
+REJECT cycle after end marker chain conflict
+PASS non-first FAT sector [0, 2048, 2080, 2081, 2680, 2681, 3280, 3281, 3283, 3285, 3406]
+REJECT non-first mirror mirror disagreement
+TOTAL 3 positive 9 rejections
