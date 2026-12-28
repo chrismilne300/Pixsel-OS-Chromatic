@@ -1,0 +1,671 @@
+{
+  "scope": "Strict offline FAT32 chain preflight; no physical/device access; existing R35/R38 fixture builders extracted without emulator/ROM import",
+  "geometry_sha256": "34e1e3fcd2c85e3428550883525fc3cfe13cc4aa9d3549e2bce1daf21cb7cb96",
+  "r35_sha256": "3f8abb063ed5bfd22bdf348258f1c71cc8d90d3ab2ef9c814bbb3c17772aadc8",
+  "r38_sha256": "c901d54c3554fdd58e6ce7e62109671939243b1aad10c2d679874eb4bd5723f0",
+  "physical_access": false,
+  "case_count": 39,
+  "accepted": 13,
+  "rejected": 26,
+  "metadata_read_count": 97,
+  "data_reads": 0,
+  "results": [
+    {
+      "case": "R35_root",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "R35_fragmented_root",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2,
+        5
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ],
+        [
+          1320,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "R38_exact_file",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        5,
+        11,
+        17,
+        23,
+        29,
+        35,
+        41,
+        47
+      ],
+      "extents": [
+        [
+          1320,
+          8
+        ],
+        [
+          1368,
+          8
+        ],
+        [
+          1416,
+          8
+        ],
+        [
+          1464,
+          8
+        ],
+        [
+          1512,
+          8
+        ],
+        [
+          1560,
+          8
+        ],
+        [
+          1608,
+          8
+        ],
+        [
+          1656,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "R38_early_eoc",
+      "expected": "early_eoc",
+      "actual": "early_eoc",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "R38_file_plus_one_byte",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        5,
+        11,
+        17,
+        23,
+        29,
+        35,
+        41,
+        47,
+        53
+      ],
+      "extents": [
+        [
+          1320,
+          8
+        ],
+        [
+          1368,
+          8
+        ],
+        [
+          1416,
+          8
+        ],
+        [
+          1464,
+          8
+        ],
+        [
+          1512,
+          8
+        ],
+        [
+          1560,
+          8
+        ],
+        [
+          1608,
+          8
+        ],
+        [
+          1656,
+          8
+        ],
+        [
+          1704,
+          1
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "zero_file",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [],
+      "extents": [],
+      "metadata_reads": [],
+      "latched": false
+    },
+    {
+      "case": "zero_file_badcluster",
+      "expected": "zero_size_cluster",
+      "actual": "zero_size_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad_start_0",
+      "expected": "start_or_next_cluster",
+      "actual": "start_or_next_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad_start_1",
+      "expected": "start_or_next_cluster",
+      "actual": "start_or_next_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad_start_negative",
+      "expected": "start_or_next_cluster",
+      "actual": "start_or_next_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad_start_bool",
+      "expected": "start_or_next_cluster",
+      "actual": "start_or_next_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad_start_overflow",
+      "expected": "start_or_next_cluster",
+      "actual": "start_or_next_cluster",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "free",
+      "expected": "free_cluster",
+      "actual": "free_cluster",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "reserved_1",
+      "expected": "reserved_cluster",
+      "actual": "reserved_cluster",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "reserved_high",
+      "expected": "reserved_cluster",
+      "actual": "reserved_cluster",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "reserved_last",
+      "expected": "reserved_cluster",
+      "actual": "reserved_cluster",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "bad",
+      "expected": "bad_cluster",
+      "actual": "bad_cluster",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "next_overflow",
+      "expected": "cluster_range",
+      "actual": "cluster_range",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "EOC_0ffffff8",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "EOC_0ffffffe",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "EOC_ffffffff",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "self_loop",
+      "expected": "cluster_loop",
+      "actual": "cluster_loop",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "two_cluster_loop",
+      "expected": "cluster_loop",
+      "actual": "cluster_loop",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "host_budget",
+      "expected": "chain_budget",
+      "actual": "chain_budget",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "cross_FAT_sector",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2,
+        5,
+        130
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ],
+        [
+          1320,
+          8
+        ],
+        [
+          2320,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696,
+        97,
+        697
+      ],
+      "latched": false
+    },
+    {
+      "case": "last_cluster_in_volume",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2,
+        74847
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ],
+        [
+          600056,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        680,
+        1280
+      ],
+      "latched": false
+    },
+    {
+      "case": "mask_reserved_high_nibble",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2,
+        5
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ],
+        [
+          1320,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696,
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "mirror_mask_normalized",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": false
+    },
+    {
+      "case": "mirror_disagreement",
+      "expected": "fat_mirror_mismatch",
+      "actual": "fat_mirror_mismatch",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "mirror_missing_read",
+      "expected": "sector_failure",
+      "actual": "sector_failure",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "mirror_truncated_read",
+      "expected": "sector_size",
+      "actual": "sector_size",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "file_overallocated",
+      "expected": "overallocated_chain",
+      "actual": "overallocated_chain",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "file_budget",
+      "expected": "chain_budget",
+      "actual": "chain_budget",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "file_volume_overflow",
+      "expected": "size_exceeds_volume",
+      "actual": "size_exceeds_volume",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "negative_size",
+      "expected": "file_size",
+      "actual": "file_size",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "oversized_integer",
+      "expected": "file_size",
+      "actual": "file_size",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "directory_with_size",
+      "expected": "directory_size",
+      "actual": "directory_size",
+      "accepted": false,
+      "metadata_reads": [],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "revoked_plan_after_fault",
+      "accepted": false,
+      "metadata_reads": [
+        96,
+        696
+      ],
+      "latched": true,
+      "retry_reads": 0
+    },
+    {
+      "case": "active_second_FAT",
+      "expected": "accept",
+      "accepted": true,
+      "clusters": [
+        2
+      ],
+      "extents": [
+        [
+          1296,
+          8
+        ]
+      ],
+      "metadata_reads": [
+        696
+      ],
+      "latched": false
+    }
+  ]
+}
