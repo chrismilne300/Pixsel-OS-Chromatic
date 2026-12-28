@@ -1,0 +1,660 @@
+{
+  "scope": "Native stock FAT32 allocator+mount+scanner+materializer; synthetic sector provider intercepted; no firmware output or physical access",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "results": [
+    {
+      "model": 2,
+      "case": "root",
+      "mount_status": 0,
+      "scan_status": 0,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111"
+      ],
+      "rows": [
+        {
+          "name": "ALPHA   GB ",
+          "locator": "00005100",
+          "attribute": 0,
+          "cluster": 8,
+          "size": 32768
+        },
+        {
+          "name": "SUBDIR     ",
+          "locator": "00005104",
+          "attribute": 16,
+          "cluster": 9,
+          "size": 0
+        },
+        {
+          "name": "PIXSEL LAB.GBC",
+          "locator": "00005105",
+          "attribute": 0,
+          "cluster": 10,
+          "size": 65536
+        },
+        {
+          "name": "BETA    GBC",
+          "locator": "00005110",
+          "attribute": 0,
+          "cluster": 11,
+          "size": 65536
+        },
+        {
+          "name": "LAST HOME.GB",
+          "locator": "00005111",
+          "attribute": 0,
+          "cluster": 12,
+          "size": 32768
+        }
+      ],
+      "count": 5,
+      "stock_instruction_steps": 11005,
+      "distinct_stock_pcs": 1728,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "chain",
+      "mount_status": 0,
+      "scan_status": 0,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1298,
+          54946,
+          1
+        ],
+        [
+          1299,
+          54946,
+          1
+        ],
+        [
+          1300,
+          54946,
+          1
+        ],
+        [
+          1301,
+          54946,
+          1
+        ],
+        [
+          1302,
+          54946,
+          1
+        ],
+        [
+          1303,
+          54946,
+          1
+        ],
+        [
+          96,
+          54434,
+          1
+        ],
+        [
+          1320,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1320,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111",
+        "00005280"
+      ],
+      "rows": [
+        {
+          "name": "ALPHA   GB ",
+          "locator": "00005100",
+          "attribute": 0,
+          "cluster": 8,
+          "size": 32768
+        },
+        {
+          "name": "SUBDIR     ",
+          "locator": "00005104",
+          "attribute": 16,
+          "cluster": 9,
+          "size": 0
+        },
+        {
+          "name": "PIXSEL LAB.GBC",
+          "locator": "00005105",
+          "attribute": 0,
+          "cluster": 10,
+          "size": 65536
+        },
+        {
+          "name": "BETA    GBC",
+          "locator": "00005110",
+          "attribute": 0,
+          "cluster": 11,
+          "size": 65536
+        },
+        {
+          "name": "LAST HOME.GB",
+          "locator": "00005111",
+          "attribute": 0,
+          "cluster": 12,
+          "size": 32768
+        },
+        {
+          "name": "CHAINED GB ",
+          "locator": "00005280",
+          "attribute": 0,
+          "cluster": 13,
+          "size": 32768
+        }
+      ],
+      "count": 6,
+      "stock_instruction_steps": 18009,
+      "distinct_stock_pcs": 2054,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "fault",
+      "mount_status": 0,
+      "scan_status": 211,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105"
+      ],
+      "rows": [],
+      "count": 3,
+      "stock_instruction_steps": 2683,
+      "distinct_stock_pcs": 911,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "root",
+      "mount_status": 0,
+      "scan_status": 0,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111"
+      ],
+      "rows": [
+        {
+          "name": "ALPHA   GB ",
+          "locator": "00005100",
+          "attribute": 0,
+          "cluster": 8,
+          "size": 32768
+        },
+        {
+          "name": "SUBDIR     ",
+          "locator": "00005104",
+          "attribute": 16,
+          "cluster": 9,
+          "size": 0
+        },
+        {
+          "name": "PIXSEL LAB.GBC",
+          "locator": "00005105",
+          "attribute": 0,
+          "cluster": 10,
+          "size": 65536
+        },
+        {
+          "name": "BETA    GBC",
+          "locator": "00005110",
+          "attribute": 0,
+          "cluster": 11,
+          "size": 65536
+        },
+        {
+          "name": "LAST HOME.GB",
+          "locator": "00005111",
+          "attribute": 0,
+          "cluster": 12,
+          "size": 32768
+        }
+      ],
+      "count": 5,
+      "stock_instruction_steps": 11005,
+      "distinct_stock_pcs": 1728,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "chain",
+      "mount_status": 0,
+      "scan_status": 0,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1298,
+          54946,
+          1
+        ],
+        [
+          1299,
+          54946,
+          1
+        ],
+        [
+          1300,
+          54946,
+          1
+        ],
+        [
+          1301,
+          54946,
+          1
+        ],
+        [
+          1302,
+          54946,
+          1
+        ],
+        [
+          1303,
+          54946,
+          1
+        ],
+        [
+          96,
+          54434,
+          1
+        ],
+        [
+          1320,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ],
+        [
+          1320,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105",
+        "00005110",
+        "00005111",
+        "00005280"
+      ],
+      "rows": [
+        {
+          "name": "ALPHA   GB ",
+          "locator": "00005100",
+          "attribute": 0,
+          "cluster": 8,
+          "size": 32768
+        },
+        {
+          "name": "SUBDIR     ",
+          "locator": "00005104",
+          "attribute": 16,
+          "cluster": 9,
+          "size": 0
+        },
+        {
+          "name": "PIXSEL LAB.GBC",
+          "locator": "00005105",
+          "attribute": 0,
+          "cluster": 10,
+          "size": 65536
+        },
+        {
+          "name": "BETA    GBC",
+          "locator": "00005110",
+          "attribute": 0,
+          "cluster": 11,
+          "size": 65536
+        },
+        {
+          "name": "LAST HOME.GB",
+          "locator": "00005111",
+          "attribute": 0,
+          "cluster": 12,
+          "size": 32768
+        },
+        {
+          "name": "CHAINED GB ",
+          "locator": "00005280",
+          "attribute": 0,
+          "cluster": 13,
+          "size": 32768
+        }
+      ],
+      "count": 6,
+      "stock_instruction_steps": 18009,
+      "distinct_stock_pcs": 2054,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "fault",
+      "mount_status": 0,
+      "scan_status": 211,
+      "root_lba": 1296,
+      "allocator_requests": [
+        [
+          215,
+          55458
+        ],
+        [
+          512,
+          54946
+        ],
+        [
+          512,
+          54434
+        ],
+        [
+          4096,
+          50338
+        ]
+      ],
+      "sector_requests": [
+        [
+          0,
+          54946,
+          1
+        ],
+        [
+          64,
+          54946,
+          1
+        ],
+        [
+          1296,
+          54946,
+          1
+        ],
+        [
+          1297,
+          54946,
+          1
+        ]
+      ],
+      "locators": [
+        "00005100",
+        "00005104",
+        "00005105"
+      ],
+      "rows": [],
+      "count": 3,
+      "stock_instruction_steps": 2683,
+      "distinct_stock_pcs": 911,
+      "attempted_cart_writes": 0,
+      "effective_cart_writes": 0,
+      "physical_access": false
+    }
+  ]
+}
+Program is running, use 'interrupt' to stop execution.
