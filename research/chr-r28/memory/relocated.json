@@ -1,0 +1,20 @@
+{
+  "native_model": 517,
+  "shadow_base": "c800",
+  "frames": 64,
+  "cpu_steps": 9635098,
+  "dma_count": 1029,
+  "dma_c0": 0,
+  "dma_c8": 1029,
+  "driver_workspace_mismatches": 0,
+  "cursor_mismatches": 0,
+  "selector_mismatches": 0,
+  "hardware_oam_mismatch": 0,
+  "receipt_mismatches": 0,
+  "static_mismatches": 0,
+  "native_fault": 0,
+  "minimum_sp": "dfd8",
+  "cart_writes": 0,
+  "serial_writes": 0,
+  "physical_access": false
+}
