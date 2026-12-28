@@ -1,0 +1,18 @@
+test_bad_second_copy (test_gate.GateTest.test_bad_second_copy) ... ok
+test_budget_reserves_pair (test_gate.GateTest.test_budget_reserves_pair) ... ok
+test_crc_collision_still_blocked (test_gate.GateTest.test_crc_collision_still_blocked) ... ok
+test_denied_lba_no_io (test_gate.GateTest.test_denied_lba_no_io) ... ok
+test_good_pair_repeated_not_cached (test_gate.GateTest.test_good_pair_repeated_not_cached) ... ok
+test_identical_bad_pair (test_gate.GateTest.test_identical_bad_pair) ... ok
+test_invalid_ref_map (test_gate.GateTest.test_invalid_ref_map) ... ok
+test_pair_mismatch (test_gate.GateTest.test_pair_mismatch) ... ok
+test_pin_and_immutable_copy (test_gate.GateTest.test_pin_and_immutable_copy) ... ok
+test_reentrant_fails_closed (test_gate.GateTest.test_reentrant_fails_closed) ... ok
+test_terminal_close_new_session (test_gate.GateTest.test_terminal_close_new_session) ... ok
+test_transport_bad_returns_sticky (test_gate.GateTest.test_transport_bad_returns_sticky) ... ok
+test_transport_exception (test_gate.GateTest.test_transport_exception) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK
