@@ -1,0 +1,9 @@
+REJECT mode=0 status=1 probe=0 catalogue=0 crc=00000000 valid=0
+REJECT mode=255 status=1 probe=0 catalogue=0 crc=00000000 valid=0
+REJECT mode=2 status=2 probe=2 catalogue=0 crc=00000000 valid=0
+REJECT mode=3 status=3 probe=2 catalogue=0 crc=7c450343 valid=0
+REJECT mode=4 status=2 probe=2 catalogue=0 crc=00000000 valid=0
+REJECT mode=5 status=4 probe=2 catalogue=0 crc=d14828f1 valid=0
+REJECT mode=6 status=4 probe=2 catalogue=3 crc=d14828f1 valid=0
+ROOT PASS rows=4 probe_reads=2 catalogue_reads=34 crc=d14828f1
+PASS 78 checks
