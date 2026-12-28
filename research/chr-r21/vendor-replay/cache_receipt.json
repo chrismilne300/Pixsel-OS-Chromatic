@@ -1,0 +1,72 @@
+{
+  "synthetic_failed_read_stub": true,
+  "hardware_access": false,
+  "trials": [
+    {
+      "wrapper": "131D",
+      "records": [
+        {
+          "lba": 4660,
+          "reported_status": 211,
+          "scripted_read_calls": 1,
+          "cache_tag": 4660,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4660,
+          "reported_status": 0,
+          "scripted_read_calls": 0,
+          "cache_tag": 4660,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4661,
+          "reported_status": 211,
+          "scripted_read_calls": 1,
+          "cache_tag": 4661,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4661,
+          "reported_status": 0,
+          "scripted_read_calls": 0,
+          "cache_tag": 4661,
+          "buffer_unchanged": true
+        }
+      ]
+    },
+    {
+      "wrapper": "1373",
+      "records": [
+        {
+          "lba": 4660,
+          "reported_status": 211,
+          "scripted_read_calls": 1,
+          "cache_tag": 4660,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4660,
+          "reported_status": 0,
+          "scripted_read_calls": 0,
+          "cache_tag": 4660,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4661,
+          "reported_status": 211,
+          "scripted_read_calls": 1,
+          "cache_tag": 4661,
+          "buffer_unchanged": true
+        },
+        {
+          "lba": 4661,
+          "reported_status": 0,
+          "scripted_read_calls": 0,
+          "cache_tag": 4661,
+          "buffer_unchanged": true
+        }
+      ]
+    }
+  ]
+}
