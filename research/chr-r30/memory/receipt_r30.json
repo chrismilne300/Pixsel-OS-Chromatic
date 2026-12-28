@@ -1,0 +1,65 @@
+{
+  "kind": "independent emulator-only R28 native memory A/B with R30 reservations, not integrated transport",
+  "gbdk_archive_sha256": "8a292e767610ccfa73c2c14d73e7900075b425f68329f1a8eb7697015915edad",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "full_menu_data_pressure": 1168,
+  "total_link_data": 1185,
+  "physical_access": false,
+  "release_rom": false,
+  "reports": [
+    {
+      "native_model": 517,
+      "data_base": "c100",
+      "shadow_base": "c800",
+      "frames": 64,
+      "cpu_steps": 1730272,
+      "dma_count": 133,
+      "dma_c0": 0,
+      "dma_c8": 133,
+      "driver_workspace_mismatches": 224,
+      "cursor_mismatches": 5,
+      "selector_mismatches": 3,
+      "hardware_oam_mismatch": 0,
+      "receipt_mismatches": 0,
+      "static_mismatches": 0,
+      "native_fault": 1,
+      "minimum_sp": "dfde",
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "physical_access": false,
+      "link_data_range": [
+        "C100",
+        "C5A0"
+      ],
+      "link_pressure_start": "C111",
+      "map_sha256": "3b37b0cdf487b3aea598d1f118cb6a9085a3983c70ddcfdb362ebb80566e4786"
+    },
+    {
+      "native_model": 517,
+      "data_base": "c200",
+      "shadow_base": "c800",
+      "frames": 64,
+      "cpu_steps": 11553192,
+      "dma_count": 1220,
+      "dma_c0": 0,
+      "dma_c8": 1220,
+      "driver_workspace_mismatches": 0,
+      "cursor_mismatches": 0,
+      "selector_mismatches": 0,
+      "hardware_oam_mismatch": 0,
+      "receipt_mismatches": 0,
+      "static_mismatches": 0,
+      "native_fault": 0,
+      "minimum_sp": "dfd8",
+      "cart_writes": 0,
+      "serial_writes": 0,
+      "physical_access": false,
+      "link_data_range": [
+        "C200",
+        "C6A0"
+      ],
+      "link_pressure_start": "C211",
+      "map_sha256": "602a2eec50fb5acccd3ffcacb0288ab27826ebb07135aca32dbbf39c5bd9665c"
+    }
+  ]
+}
