@@ -1,0 +1,30 @@
+{
+  "fixture": "actual owner Milo build + owner artwork",
+  "prepared": {
+    "schema": "CHR-R24 local-preflight/1",
+    "source_filename": "Milo_UI07Z_EXPERIMENTAL.gbc",
+    "proposed_path": "GBC/Milo_UI07Z_EXPERIMENTAL.gbc",
+    "rom_bytes": 262144,
+    "rom_sha256": "391b22495d0921bd0f84b14b1622f1ba7a474ff8361dfc9b6e984c3dbceb7127",
+    "display_title": "Milo - Bedtime",
+    "native_title": "MILO - BEDTIME",
+    "cover_bytes": 1288,
+    "cover_sha256": "3d84ddeb3aa237e3ba05aeb2c1e3b7443645aebecfd1b5bc1887b0cc2cdd1e89",
+    "actual_sfn": null,
+    "device_binding": false,
+    "wire_transfer_performed": false
+  },
+  "loopback_rom_received_sha256": "391b22495d0921bd0f84b14b1622f1ba7a474ff8361dfc9b6e984c3dbceb7127",
+  "loopback_rom_filename": "Milo_UI07Z_EXPERIMENTAL.gbc",
+  "events": [
+    "Ask",
+    "Upload"
+  ],
+  "cover_transmitted": false,
+  "custom_title_transmitted": false,
+  "destination_folder_transmitted": false,
+  "loopback_only": true,
+  "mock_ceiling_changed_from": 32768,
+  "mock_ceiling_to": 4194304,
+  "physical_writes": 0
+}
