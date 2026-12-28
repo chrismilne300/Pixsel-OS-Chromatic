@@ -1,0 +1,30 @@
+{
+  "raw": {
+    "cases": 18,
+    "models": [
+      2,
+      517
+    ],
+    "native_records_identical": true,
+    "steps": 1989270,
+    "successful_sectors": 6,
+    "native_copied_bytes": 3072,
+    "intercepted_cart_attempts": 372,
+    "effective_writes": 0,
+    "token_fail_cursor_invalidated": false
+  },
+  "adapted": {
+    "cases": 30,
+    "models": [
+      2,
+      517
+    ],
+    "native_records_identical": true,
+    "steps": 5924616,
+    "successful_sectors": 6,
+    "native_copied_bytes": 3072,
+    "intercepted_cart_attempts": 504,
+    "effective_writes": 0,
+    "token_fail_cursor_invalidated": true
+  }
+}
