@@ -1,0 +1,52 @@
+/tmp/r19-root/work/r19_provider.c: OK
+/tmp/r19-root/work/r19_provider.h: OK
+R20-OVERLAY dmg 4 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 1, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 2, 'path': ''}
+R20-OVERLAY dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 3, 'path': ''}
+R20-OVERLAY dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 1, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 4, 'path': ''}
+R20-OVERLAY dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 5, 'path': ''}
+R20-OVERLAY dmg 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 6, 'path': 'GB'}
+R20-OVERLAY dmg 4 {'magic': 25, 'depth': 2, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 1, 'total': 1, 'more': 0, 'seq': 7, 'path': 'GB/NESTED'}
+R20-OVERLAY dmg 5 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 8, 'path': 'GB'}
+R20-OVERLAY dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 9, 'path': ''}
+R20-OVERLAY dmg 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 10, 'path': ''}
+R20-OVERLAY dmg 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 11, 'path': 'GBC'}
+R20-OVERLAY dmg 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+R20-OVERLAY dmg 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+R20-OVERLAY dmg 1 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 13, 'path': 'GBC'}
+R20-OVERLAY dmg 2 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 5, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 14, 'path': 'GBC'}
+R20-OVERLAY dmg 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 15, 'path': ''}
+R20-OVERLAY dmg 7 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 16, 'path': ''}
+LIFECYCLE {'entry_hits': 1, 'main_hits': 1, 'pre_entry_wram': 8192, 'post_init': {'zero_data_bytes': 1679, 'init_bytes': '0100', 'observer_zero': True}, 'marker': 1, 'gsinit_hits': 1} PREFIX {}
+R20-OVERLAY cgb 4 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 1, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 2, 'path': ''}
+R20-OVERLAY cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 3, 'path': ''}
+R20-OVERLAY cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 1, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 4, 'path': ''}
+R20-OVERLAY cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 5, 'path': ''}
+R20-OVERLAY cgb 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 6, 'path': 'GB'}
+R20-OVERLAY cgb 4 {'magic': 25, 'depth': 2, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 1, 'total': 1, 'more': 0, 'seq': 7, 'path': 'GB/NESTED'}
+R20-OVERLAY cgb 5 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 3, 'total': 3, 'more': 0, 'seq': 8, 'path': 'GB'}
+R20-OVERLAY cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 2, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 9, 'path': ''}
+R20-OVERLAY cgb 3 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 10, 'path': ''}
+R20-OVERLAY cgb 4 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 11, 'path': 'GBC'}
+R20-OVERLAY cgb 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+R20-OVERLAY cgb 0 {'magic': 25, 'depth': 1, 'page': 1, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 0, 'seq': 12, 'path': 'GBC'}
+R20-OVERLAY cgb 1 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 13, 'path': 'GBC'}
+R20-OVERLAY cgb 2 {'magic': 25, 'depth': 1, 'page': 0, 'sel': 5, 'result': 0, 'detail': 0, 'valid': 1, 'count': 6, 'total': 12, 'more': 1, 'seq': 14, 'path': 'GBC'}
+R20-OVERLAY cgb 5 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 3, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 15, 'path': ''}
+R20-OVERLAY cgb 7 {'magic': 25, 'depth': 0, 'page': 0, 'sel': 0, 'result': 0, 'detail': 0, 'valid': 1, 'count': 4, 'total': 4, 'more': 0, 'seq': 16, 'path': ''}
+LIFECYCLE {'entry_hits': 1, 'main_hits': 1, 'pre_entry_wram': 8192, 'post_init': {'zero_data_bytes': 1679, 'init_bytes': '0100', 'observer_zero': True}, 'marker': 1, 'gsinit_hits': 1} PREFIX {}
+{
+  "R20-OVERLAY-dmg": {
+    "frames": 806,
+    "assertions": 63,
+    "cart_writes": 0,
+    "serial_writes": 0
+  },
+  "R20-OVERLAY-cgb": {
+    "frames": 808,
+    "assertions": 63,
+    "cart_writes": 0,
+    "serial_writes": 0
+  }
+}
+Program is running, use 'interrupt' to stop execution.
+14 R20 screenshots pixel-identical to R19 paired fixture.
