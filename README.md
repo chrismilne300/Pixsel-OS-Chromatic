@@ -8,6 +8,9 @@ A proposed lightweight native system service layer for retro connectivity, takin
 
 - [Owner physical R17P receipt](docs/CHR-R18_R17P_PHYSICAL_RECEIPT.md): R17P boots on Kaico/Chromatic. First 16 WRAM bytes CRC32 `3DE6E51B` matches archive's terminal loader prefix; full CRC32 `597D9828` differs from `EE9F73DB`. Corroborative partial fingerprint only, not revision identity or live SD access. No new firmware or device commands.
 
+- [Offline residue analysis](docs/CHR-R18_RESIDUE_ANALYSIS.md): exhaustive single-byte substitutions produce exactly one candidate at C014; other CRC collisions possible. No actual byte read or SD mode inferred. [Reproducer and receipt](research/chr-r18/residue/).
+- [Stock USB re-audit](docs/CHR-R18_STOCK_USB_REAUDIT.md): official MCU and FPGA pinned; no supported direct Kaico cart/SD command found. No COM/JTAG probes or firmware loads.
+
 ## Earlier checkpoint: CHR-R17 (27 December 2026)
 
 - [Kaico launch residue preflight](docs/CHR-R17P_KAICO_BOOT_PREFLIGHT.md): original Pocket Milo-derived 32 KiB ROM PXR17P.gb, SHA-256 dd12819789e52cca93a28b84809e64c35c6e4c1c05daef3f9d0f0230c2580674. Six SameBoy tests passed, zero CPU cartridge/serial/snapshot-region writes. Hardware observation requested; this is **not live SD access**. [Rebuild](research/chr-r17/preflight/README.md).
