@@ -1,0 +1,1296 @@
+{
+  "scenarios": {
+    "superfloppy": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 298,
+      "target_hits": 90,
+      "gate_clean": true,
+      "gate_fault": "None",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 14,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GB",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "NESTED",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "DEMO.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "LONGNA~1.GBC",
+                "kind": 2,
+                "bytes": 65536
+              }
+            ],
+            "total": 3,
+            "fingerprint": 3647484908,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 32,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              1233,
+              32,
+              1237,
+              1237,
+              1237
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GB/NESTED",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "TEST2.GB",
+                "kind": 2,
+                "bytes": 32768
+              }
+            ],
+            "total": 1,
+            "fingerprint": 2206653734,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 19,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1233,
+              1233,
+              1233,
+              1235,
+              1235,
+              1235,
+              1235
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "COLOUR.GBC",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "ITEM0001.GB",
+                "kind": 2,
+                "bytes": 32769
+              },
+              {
+                "name": "ITEM0002.GB",
+                "kind": 2,
+                "bytes": 32770
+              },
+              {
+                "name": "ITEM0003.GB",
+                "kind": 2,
+                "bytes": 32771
+              },
+              {
+                "name": "ITEM0004.GB",
+                "kind": 2,
+                "bytes": 32772
+              },
+              {
+                "name": "ITEM0005.GB",
+                "kind": 2,
+                "bytes": 32773
+              }
+            ],
+            "total": 12,
+            "fingerprint": 839765410,
+            "epoch": 1,
+            "more": true,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 1,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "ITEM0006.GB",
+                "kind": 2,
+                "bytes": 32774
+              },
+              {
+                "name": "ITEM0007.GB",
+                "kind": 2,
+                "bytes": 32775
+              },
+              {
+                "name": "ITEM0008.GB",
+                "kind": 2,
+                "bytes": 32776
+              },
+              {
+                "name": "ITEM0009.GB",
+                "kind": 2,
+                "bytes": 32777
+              },
+              {
+                "name": "ITEM0010.GB",
+                "kind": 2,
+                "bytes": 32778
+              },
+              {
+                "name": "ITEM0011.GB",
+                "kind": 2,
+                "bytes": 32779
+              }
+            ],
+            "total": 12,
+            "fingerprint": 839765410,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 2,
+          "result": {
+            "status": 5,
+            "status_name": "PAGE_RANGE",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": true,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 149
+      },
+      "cpu_success": 298,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 6556,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "mbr": {
+      "capacity": 69280,
+      "fixture_sha256": "4cb0bad871a99888fa65e886acef7bc88dd76b2136b579aa6808df88271a720c",
+      "cpu_calls": 34,
+      "target_hits": 0,
+      "gate_clean": true,
+      "gate_fault": "None",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 17,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              2048,
+              2048,
+              2048,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280,
+              3280
+            ],
+            "errors": []
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 17
+      },
+      "cpu_success": 34,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 748,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "dynamic_names": {
+      "capacity": 67232,
+      "fixture_sha256": "c6d803f87ff9e9426f0aa0915398fc12ba3c39284767312bba71f32269bed56b",
+      "cpu_calls": 112,
+      "target_hits": 60,
+      "gate_clean": true,
+      "gate_fault": "None",
+      "pages": [
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "MILO.GBC",
+                "kind": 2,
+                "bytes": 262144
+              },
+              {
+                "name": "POCKET.GB",
+                "kind": 2,
+                "bytes": 32769
+              },
+              {
+                "name": "ITEM0002.GB",
+                "kind": 2,
+                "bytes": 32770
+              },
+              {
+                "name": "ITEM0003.GB",
+                "kind": 2,
+                "bytes": 32771
+              },
+              {
+                "name": "ITEM0004.GB",
+                "kind": 2,
+                "bytes": 32772
+              },
+              {
+                "name": "ITEM0005.GB",
+                "kind": 2,
+                "bytes": 32773
+              }
+            ],
+            "total": 12,
+            "fingerprint": 1420348567,
+            "epoch": 1,
+            "more": true,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 1,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "ITEM0006.GB",
+                "kind": 2,
+                "bytes": 32774
+              },
+              {
+                "name": "ITEM0007.GB",
+                "kind": 2,
+                "bytes": 32775
+              },
+              {
+                "name": "ITEM0008.GB",
+                "kind": 2,
+                "bytes": 32776
+              },
+              {
+                "name": "ITEM0009.GB",
+                "kind": 2,
+                "bytes": 32777
+              },
+              {
+                "name": "ITEM0010.GB",
+                "kind": 2,
+                "bytes": 32778
+              },
+              {
+                "name": "PIXSEL.GB",
+                "kind": 2,
+                "bytes": 32779
+              }
+            ],
+            "total": 12,
+            "fingerprint": 1420348567,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 56
+      },
+      "cpu_success": 112,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 2464,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "cmd_tx_timeout": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 64,
+      "target_hits": 10,
+      "gate_clean": false,
+      "gate_fault": "transport-failed",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 14,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 18,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        },
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 1,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 31,
+        "transport-failed": 2
+      },
+      "cpu_success": 63,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 1393,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "cmd_rx_timeout": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 64,
+      "target_hits": 10,
+      "gate_clean": false,
+      "gate_fault": "transport-failed",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 14,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 18,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        },
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 1,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 31,
+        "transport-failed": 2
+      },
+      "cpu_success": 63,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 1401,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "token_timeout": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 64,
+      "target_hits": 10,
+      "gate_clean": false,
+      "gate_fault": "transport-failed",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 14,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 18,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        },
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 1,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 31,
+        "transport-failed": 2
+      },
+      "cpu_success": 63,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 1411,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "corrupt_payload": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 64,
+      "target_hits": 10,
+      "gate_clean": false,
+      "gate_fault": "paired-byte-mismatch",
+      "pages": [
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "PXR15A.GB",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "OTHER.GBC",
+                "kind": 2,
+                "bytes": 65536
+              },
+              {
+                "name": "GB",
+                "kind": 1,
+                "bytes": 0
+              },
+              {
+                "name": "GBC",
+                "kind": 1,
+                "bytes": 0
+              }
+            ],
+            "total": 4,
+            "fingerprint": 3025423151,
+            "epoch": 1,
+            "more": false,
+            "provider_calls": 14,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232
+            ],
+            "errors": []
+          }
+        },
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 18,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        },
+        {
+          "path": "",
+          "page": 0,
+          "result": {
+            "status": 3,
+            "status_name": "IO",
+            "valid": false,
+            "entries": [],
+            "total": 0,
+            "fingerprint": 0,
+            "epoch": 0,
+            "more": false,
+            "provider_calls": 1,
+            "sticky": true,
+            "raw_zeroed": true,
+            "lbas": [
+              0
+            ],
+            "errors": [
+              "Rejected or malformed sector"
+            ]
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 31,
+        "paired-byte-mismatch": 2
+      },
+      "cpu_success": 64,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 1408,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    },
+    "new_session": {
+      "capacity": 67232,
+      "fixture_sha256": "0d526df3002229e3136cc21dba81ebf0c0a22b81584aa3314b15a0512903513b",
+      "cpu_calls": 56,
+      "target_hits": 30,
+      "gate_clean": true,
+      "gate_fault": "None",
+      "pages": [
+        {
+          "path": "GBC",
+          "page": 0,
+          "result": {
+            "status": 0,
+            "status_name": "OK",
+            "valid": true,
+            "entries": [
+              {
+                "name": "COLOUR.GBC",
+                "kind": 2,
+                "bytes": 32768
+              },
+              {
+                "name": "ITEM0001.GB",
+                "kind": 2,
+                "bytes": 32769
+              },
+              {
+                "name": "ITEM0002.GB",
+                "kind": 2,
+                "bytes": 32770
+              },
+              {
+                "name": "ITEM0003.GB",
+                "kind": 2,
+                "bytes": 32771
+              },
+              {
+                "name": "ITEM0004.GB",
+                "kind": 2,
+                "bytes": 32772
+              },
+              {
+                "name": "ITEM0005.GB",
+                "kind": 2,
+                "bytes": 32773
+              }
+            ],
+            "total": 12,
+            "fingerprint": 839765410,
+            "epoch": 1,
+            "more": true,
+            "provider_calls": 28,
+            "sticky": false,
+            "raw_zeroed": false,
+            "lbas": [
+              0,
+              0,
+              0,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1232,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234,
+              1234
+            ],
+            "errors": []
+          }
+        }
+      ],
+      "gate_results": {
+        "verified": 28
+      },
+      "cpu_success": 56,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 1232,
+      "stack_balanced": true,
+      "guards_unchanged": true
+    }
+  },
+  "full_raw_sha256": "65d845949507ef1dec75499f6741b6800a576d5ce87f68742b4b03ffb2c343e0",
+  "physical_access": false,
+  "native_parser_cpu": false
+}
