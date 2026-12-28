@@ -3,12 +3,12 @@
   "lib_commit": "ea667ad79aa28409f034b1fd6da7304e1844750d",
   "tests": {
     "PXR19F-dmg": {
-      "rom_sha256": "955a0c80d68e73772727c308cfdbcc52b94f19372c6fbb396fca71801b7a9205",
-      "nframes": 540,
+      "rom_sha256": "eb46dd19d596bffd351354c04cf71e0a556a0c2dc75a0cf11769e044a75bbd93",
+      "nframes": 543,
       "assertions": 56,
       "cart_writes": 0,
       "serial_writes": 0,
-      "total_cpu_writes": 590429,
+      "total_cpu_writes": 590925,
       "screens": {
         "root": {
           "sha256": "decbce7bd9e0f098d53b94fb0afb63f5f511e6f2ff8c5a17dc00e233556a24a5",
@@ -45,7 +45,7 @@
           }
         },
         "gb": {
-          "sha256": "19d6e32bfca872e719506708f2a983f4feb7c47ce582d2d782361c13dc238265",
+          "sha256": "d1d6c6cec3113e09fc7d7e2a3d9a521a2966adc939efe57326b8f2cf0cc3a5cd",
           "state": {
             "magic": 25,
             "depth": 1,
@@ -132,12 +132,12 @@
       }
     },
     "PXR19F-cgb": {
-      "rom_sha256": "955a0c80d68e73772727c308cfdbcc52b94f19372c6fbb396fca71801b7a9205",
-      "nframes": 540,
+      "rom_sha256": "eb46dd19d596bffd351354c04cf71e0a556a0c2dc75a0cf11769e044a75bbd93",
+      "nframes": 547,
       "assertions": 56,
       "cart_writes": 0,
       "serial_writes": 0,
-      "total_cpu_writes": 590407,
+      "total_cpu_writes": 591039,
       "screens": {
         "root": {
           "sha256": "a0266404903ea3b7d0fa2a0685226be6808801d67908e23cb0ba533bb5b6050d",
@@ -174,7 +174,7 @@
           }
         },
         "gb": {
-          "sha256": "c4b6585b81642792258dd624d874be4c85d2efb47b728adaf5a093858e3a7b13",
+          "sha256": "6ddfce83e91bee6107deba2a7f8fe99f0a5b0591c1deb848b100178a76ff0f04",
           "state": {
             "magic": 25,
             "depth": 1,
@@ -261,12 +261,12 @@
       }
     },
     "PXR19B-dmg": {
-      "rom_sha256": "929c990d78697831780772b5257e39b2f2eca59a174434fff27fa680e56b8af3",
+      "rom_sha256": "752176c8a3dcfaab57d85404cef9adb7692cac0cbb72ddf432bca74d6d23b317",
       "nframes": 56,
       "assertions": 16,
       "cart_writes": 0,
       "serial_writes": 0,
-      "total_cpu_writes": 17449,
+      "total_cpu_writes": 17833,
       "screens": {
         "blocked": {
           "sha256": "6539c068d980e7f52fa392584ce436f4a588dd3ce10d1b74ea034d41cf02007f",
@@ -305,12 +305,12 @@
       }
     },
     "PXR19B-cgb": {
-      "rom_sha256": "929c990d78697831780772b5257e39b2f2eca59a174434fff27fa680e56b8af3",
+      "rom_sha256": "752176c8a3dcfaab57d85404cef9adb7692cac0cbb72ddf432bca74d6d23b317",
       "nframes": 56,
       "assertions": 16,
       "cart_writes": 0,
       "serial_writes": 0,
-      "total_cpu_writes": 17455,
+      "total_cpu_writes": 17839,
       "screens": {
         "blocked": {
           "sha256": "3a9a4cc2650b86230372ddff2c6d4b1aade735f60fd15cd3aa90004cccae1a77",
