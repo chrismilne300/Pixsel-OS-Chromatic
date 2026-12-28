@@ -1,0 +1,3 @@
+# CHR-R31 original-card control
+
+Owner reports original 8GB card still boots to cartridge menu after spare 4GB FAT32 card 0xD3 and the no-SD R17P fallback. This confirms the stock boot path remains operational in the original configuration (owner report; no new photo supplied). D3 is associated with spare configuration, not evidence of generalized cartridge failure. No device firmware was installed or original card deliberately modified. Next comparison: read original partition style, sector length, allocation unit and partition offset. No formatting or installation pending.
