@@ -1,0 +1,12 @@
+PIN src/pff.c c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5
+PIN include/pff.h 78e9e50cc34730cf13a52c9f6503fae042fb7709
+PIN include/pffconf.h 2146c201173afe7cba8cb82a4ac3193419e6daca
+PIN include/diskio.h a1430d17b7ce0d158a9b8b205c633b4d823e4825
+PIN LICENSE 0570f8ba54384ba8ac0bd798c4f65a9c5c50f238
+{
+  "capacity": 69280,
+  "lba": 0,
+  "crc32": "d14828f1",
+  "sha256": "402347e478dd035051a0af0a2b7cc50fccac5f69a2f58d3f9bbd94eb5f994179",
+  "provenance": "R16 synthetic MBR LBA0, independent byte encoding; not physical independent source"
+}
