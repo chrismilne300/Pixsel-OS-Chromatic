@@ -1,0 +1,25 @@
+{
+  "scope": "Synthetic ambiguity and duplicate controls; no physical access",
+  "false_match": {
+    "count": 3,
+    "tag": 1297,
+    "displayed": [
+      "ALPHA.GB",
+      "PIXSEL LAB.GBC"
+    ],
+    "status_line": "",
+    "attempted_protected_writes": 0,
+    "external_reads": 0,
+    "cache_sector_sha256": "0b8f1fd96d7a9d95784fcb8b1eb50ba07b89de098fa3041e19863e03c5b02742"
+  },
+  "duplicate": {
+    "count": 3,
+    "tag": 1297,
+    "displayed": [],
+    "status_line": "NO STOCK CACHE",
+    "attempted_protected_writes": 0,
+    "external_reads": 0,
+    "cache_sector_sha256": "0b8f1fd96d7a9d95784fcb8b1eb50ba07b89de098fa3041e19863e03c5b02742"
+  }
+}
+Program is running, use 'interrupt' to stop execution.
