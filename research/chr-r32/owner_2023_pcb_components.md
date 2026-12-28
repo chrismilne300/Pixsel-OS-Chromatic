@@ -1,0 +1,7 @@
+# CHR-R33 owner PCB hardware identification — 2026-12-28
+
+Owner component-side photographs show a black 2023 GAME BOY PRO MAX (Kaico Flashmaster Pro GB/GBC) PCB, 32-pin cartridge edge, microSD socket, K1 menu switch, six-pad header (function unverified), CR1220 3 V coin cell, Altera MAX II EPM240T100C5N, ST M29W640FT (8 MiB parallel NOR), two LVCH162245A bus transceivers at U4/U5, and U3 memory package with marking not yet confidently decoded (appears to end in 010-70LE). Do not infer U3 manufacturer or capacity from the different 2024 PCB. Board photo is private; transcription only.
+
+Comparative hardware: https://www.beyondconsoles.tk/2024/08/edgb-pro-everdrive-klon-fur-game-boy.html (2024 Pro Max shares CPLD and NOR family; reported BSI SRAM differs in markings). NOR datasheet: https://www.mouser.com/datasheet/2/671/M29W640F-1282850.pdf (64 Mbit = 8 MiB, top boot variant FT). This strengthens the retained-game explanation for R17P boot without SD, but cannot establish CPLD decode or volatile OS shadow mapping. No evidence that header is safe to connect to, no probing or flashing recommended.
+
+Preserve R29 driver and R32 native scanner, qualify actual memory window and recovery before any replacement GBOS. Existing captures are not authenticated full firmware dumps. No new executable, no device writes, no changes to saves. The owner can reassemble the cart with battery intact.
