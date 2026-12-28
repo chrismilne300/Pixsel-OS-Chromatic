@@ -1,0 +1,272 @@
+{
+  "models": [
+    2,
+    517
+  ],
+  "scenarios_per_model": 12,
+  "identical_native_results": true,
+  "raw_calls": 46,
+  "command_count": 46,
+  "copy_count": 24,
+  "blocked_writes": 930,
+  "steps": 5098240,
+  "CMD12": 20,
+  "CMD18": 26,
+  "effective_cart_writes": 0,
+  "raw_sha256": "06d24e5e702ed4d9e71fc898d8c88ea0bb2c890c443ef873489548b7a80e4233",
+  "per_model": [
+    {
+      "name": "healthy-contiguous-repeat-jump-close",
+      "backend_final": "idle",
+      "raw_calls": 5,
+      "outputs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "stop-tx-timeout",
+      "backend_final": "reading",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        255
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "stop-rx-timeout",
+      "backend_final": "reading",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        255
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "stop-nonzero-status",
+      "backend_final": "reading",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        211
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "post-stop-ready-timeout",
+      "backend_final": "stop_pending",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        255
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        65536
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "initial-token-timeout",
+      "backend_final": "reading",
+      "raw_calls": 1,
+      "outputs": [
+        211
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ]
+      ],
+      "post_ready": [
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "restart-rx-timeout",
+      "backend_final": "idle",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        210
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12",
+          "18"
+        ]
+      ],
+      "post_ready": [
+        0,
+        3
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "sequential-token-timeout",
+      "backend_final": "reading",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        211
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        []
+      ],
+      "post_ready": [
+        0,
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "close-ready-timeout",
+      "backend_final": "stop_pending",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        255
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        65536
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "inactive-close",
+      "backend_final": "idle",
+      "raw_calls": 1,
+      "outputs": [
+        0
+      ],
+      "command_sequences": [
+        []
+      ],
+      "post_ready": [
+        0
+      ],
+      "terminal_rejected": true
+    },
+    {
+      "name": "sentinel-LBA-preflight",
+      "backend_final": "idle",
+      "raw_calls": 0,
+      "outputs": [],
+      "command_sequences": [],
+      "post_ready": [],
+      "terminal_rejected": true
+    },
+    {
+      "name": "upper-valid-LBA-close",
+      "backend_final": "idle",
+      "raw_calls": 2,
+      "outputs": [
+        0,
+        0
+      ],
+      "command_sequences": [
+        [
+          "18"
+        ],
+        [
+          "12"
+        ]
+      ],
+      "post_ready": [
+        0,
+        3
+      ],
+      "terminal_rejected": true
+    }
+  ]
+}
