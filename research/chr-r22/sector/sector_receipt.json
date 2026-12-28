@@ -1,0 +1,63 @@
+{
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "trials": {
+    "correct": {
+      "vendor_status": 0,
+      "stream_reads": 515,
+      "payload_copies": 512,
+      "trailer_reads": 1,
+      "guard_bytes_ok": true,
+      "payload_crc16": "9996",
+      "expected_crc16": "9996",
+      "complete_reference_match": true,
+      "fixture_trailer_available": "9996",
+      "trailer_fully_observed": false,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 4
+    },
+    "bad_trailer": {
+      "vendor_status": 0,
+      "stream_reads": 515,
+      "payload_copies": 512,
+      "trailer_reads": 1,
+      "guard_bytes_ok": true,
+      "payload_crc16": "9996",
+      "expected_crc16": "9996",
+      "complete_reference_match": true,
+      "fixture_trailer_available": "0000",
+      "trailer_fully_observed": false,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 4
+    },
+    "corrupt_payload": {
+      "vendor_status": 0,
+      "stream_reads": 515,
+      "payload_copies": 512,
+      "trailer_reads": 1,
+      "guard_bytes_ok": true,
+      "payload_crc16": "C058",
+      "expected_crc16": "9996",
+      "complete_reference_match": false,
+      "fixture_trailer_available": "9996",
+      "trailer_fully_observed": false,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 4
+    },
+    "second_trailer_only_changed": {
+      "vendor_status": 0,
+      "stream_reads": 515,
+      "payload_copies": 512,
+      "trailer_reads": 1,
+      "guard_bytes_ok": true,
+      "payload_crc16": "9996",
+      "expected_crc16": "9996",
+      "complete_reference_match": true,
+      "fixture_trailer_available": "9997",
+      "trailer_fully_observed": false,
+      "effective_cart_writes": 0,
+      "blocked_cart_writes": 4
+    }
+  },
+  "physical_hardware_qualified": false
+}
