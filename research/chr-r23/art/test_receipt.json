@@ -1,0 +1,163 @@
+{
+  "format": "PXA1",
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "original_art_sha256": "fd2cd4f73c4ac9efc16bf90abddd8a57a28de9dc1029ebd2bc6621523878d5e7",
+  "handcrafted_plane_test_sha256": "44aa4cd389fe7e5ad3b88c8f564bcf8b210292fed2080de82dbf21c944323b60",
+  "cases": [
+    {
+      "name": "solid red",
+      "sha256": "271d2c3d16026617aae0c6265913def1dc172becf302deb62807adc6dac77c76",
+      "bytes": 1288,
+      "deterministic": true,
+      "colors": 1,
+      "used_palette_indices": [
+        0
+      ],
+      "exact_rgb": true,
+      "malformed_rejected": [
+        "attr_flag_crc_valid",
+        "bad_attribute_crc_valid",
+        "bad_crc",
+        "bad_payload",
+        "empty",
+        "height",
+        "magic",
+        "palette_count",
+        "payload_length",
+        "reserved_header",
+        "reserved_rgb_bit_crc_valid",
+        "trailing",
+        "truncated",
+        "version",
+        "width"
+      ]
+    },
+    {
+      "name": "native four-color stripes",
+      "sha256": "0b569c1aa454700b6130a89cb553bf1f171bb0217dead474d1cf7b6fe5b1eaf0",
+      "bytes": 1288,
+      "deterministic": true,
+      "colors": 4,
+      "used_palette_indices": [
+        0
+      ],
+      "exact_rgb": true,
+      "malformed_rejected": [
+        "attr_flag_crc_valid",
+        "bad_attribute_crc_valid",
+        "bad_crc",
+        "bad_payload",
+        "empty",
+        "height",
+        "magic",
+        "palette_count",
+        "payload_length",
+        "reserved_header",
+        "reserved_rgb_bit_crc_valid",
+        "trailing",
+        "truncated",
+        "version",
+        "width"
+      ]
+    },
+    {
+      "name": "transparent portrait",
+      "sha256": "59cf7c909eaa9d6fa2177b214499ba9659216e542cabf90aa3733141075f4e15",
+      "bytes": 1288,
+      "deterministic": true,
+      "colors": 6,
+      "used_palette_indices": [
+        0,
+        1,
+        2
+      ],
+      "exact_rgb": false,
+      "malformed_rejected": [
+        "attr_flag_crc_valid",
+        "bad_attribute_crc_valid",
+        "bad_crc",
+        "bad_payload",
+        "empty",
+        "height",
+        "magic",
+        "palette_count",
+        "payload_length",
+        "reserved_header",
+        "reserved_rgb_bit_crc_valid",
+        "trailing",
+        "truncated",
+        "version",
+        "width"
+      ]
+    },
+    {
+      "name": "random landscape",
+      "sha256": "cc7c6eff7fe9dc04e591ebb3e7781cff57ed715144359f9d6c0cd301225396b8",
+      "bytes": 1288,
+      "deterministic": true,
+      "colors": 24,
+      "used_palette_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "exact_rgb": false,
+      "malformed_rejected": [
+        "attr_flag_crc_valid",
+        "bad_attribute_crc_valid",
+        "bad_crc",
+        "bad_payload",
+        "empty",
+        "height",
+        "magic",
+        "palette_count",
+        "payload_length",
+        "reserved_header",
+        "reserved_rgb_bit_crc_valid",
+        "trailing",
+        "truncated",
+        "version",
+        "width"
+      ]
+    },
+    {
+      "name": "owner original Milo branding",
+      "sha256": "3d84ddeb3aa237e3ba05aeb2c1e3b7443645aebecfd1b5bc1887b0cc2cdd1e89",
+      "bytes": 1288,
+      "deterministic": true,
+      "colors": 24,
+      "used_palette_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "exact_rgb": false,
+      "malformed_rejected": [
+        "attr_flag_crc_valid",
+        "bad_attribute_crc_valid",
+        "bad_crc",
+        "bad_payload",
+        "empty",
+        "height",
+        "magic",
+        "palette_count",
+        "payload_length",
+        "reserved_header",
+        "reserved_rgb_bit_crc_valid",
+        "trailing",
+        "truncated",
+        "version",
+        "width"
+      ]
+    }
+  ],
+  "malformed_cases_each": 15,
+  "hardware_access": false
+}
