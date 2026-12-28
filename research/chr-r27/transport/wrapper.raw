@@ -1,0 +1,205 @@
+{
+  "image_sha256": "a3c206ccf53157102f9c09fdef7d03ca05a4aba7056558652eeac01c71a36048",
+  "model": 2,
+  "steps": 997632,
+  "elapsed_sec": 2.413,
+  "mode": "native C plus R25 exact CPU overlay and independent simulated transaction resets, not a physical card session",
+  "min_sp": "DFD0",
+  "driver_calls": 5,
+  "effective_cart_writes": 0,
+  "blocked_native_cart_writes": [],
+  "native_write_counts": {
+    "wram": 861,
+    "other": 32
+  },
+  "physical_access": false,
+  "receipt": [
+    82,
+    50,
+    55,
+    78,
+    0,
+    0,
+    210,
+    210,
+    211,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "trials": [
+    {
+      "case": 0,
+      "mode": 0,
+      "lba": 318767103,
+      "fault": null,
+      "dest": "C111",
+      "status": 0,
+      "packet": {
+        "command": 82,
+        "argument": 318767103,
+        "return_pc": 3664,
+        "tx": "ff5212ffffffffffff",
+        "rx": 1,
+        "status_reads": 9,
+        "last_status_reads": 1,
+        "wire_lba": 318767103,
+        "e": 0,
+        "carry": false
+      },
+      "copy_writes": 512,
+      "copy_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "source_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "stream_reads": 515,
+      "blocked_writes": 22,
+      "blocked_by_address": {
+        "0213": 3,
+        "BF00": 5,
+        "BF80": 5,
+        "BE00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "cursor": 318767104
+    },
+    {
+      "case": 0,
+      "mode": 1,
+      "lba": 318767103,
+      "fault": "cmd_tx_timeout",
+      "dest": "C111",
+      "status": 210,
+      "packet": {
+        "command": 82,
+        "argument": 318767103,
+        "return_pc": 3664,
+        "tx": "ff",
+        "rx": 0,
+        "status_reads": 65536,
+        "last_status_reads": 65536,
+        "e": 255,
+        "carry": true
+      },
+      "copy_writes": 0,
+      "copy_sha256": null,
+      "source_sha256": null,
+      "stream_reads": 0,
+      "blocked_writes": 7,
+      "blocked_by_address": {
+        "0213": 2,
+        "BF00": 2,
+        "BF80": 2,
+        "BE00": 1
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "cursor": 4294967295
+    },
+    {
+      "case": 0,
+      "mode": 2,
+      "lba": 318767103,
+      "fault": "cmd_rx_timeout",
+      "dest": "C111",
+      "status": 210,
+      "packet": {
+        "command": 82,
+        "argument": 318767103,
+        "return_pc": 3664,
+        "tx": "ff5212ffffffffffff",
+        "rx": 0,
+        "status_reads": 65544,
+        "last_status_reads": 65536,
+        "e": 255,
+        "carry": true
+      },
+      "copy_writes": 0,
+      "copy_sha256": null,
+      "source_sha256": null,
+      "stream_reads": 0,
+      "blocked_writes": 15,
+      "blocked_by_address": {
+        "0213": 2,
+        "BF00": 2,
+        "BF80": 2,
+        "BE00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "cursor": 4294967295
+    },
+    {
+      "case": 0,
+      "mode": 3,
+      "lba": 318767103,
+      "fault": "token_timeout",
+      "dest": "C111",
+      "status": 211,
+      "packet": {
+        "command": 82,
+        "argument": 318767103,
+        "return_pc": 3664,
+        "tx": "ff5212ffffffffffff",
+        "rx": 1,
+        "status_reads": 9,
+        "last_status_reads": 1,
+        "wire_lba": 318767103,
+        "e": 0,
+        "carry": false
+      },
+      "copy_writes": 0,
+      "copy_sha256": null,
+      "source_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "stream_reads": 65537,
+      "blocked_writes": 25,
+      "blocked_by_address": {
+        "0213": 4,
+        "BF00": 6,
+        "BF80": 6,
+        "BE00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "cursor": 4294967295
+    },
+    {
+      "case": 0,
+      "mode": 4,
+      "lba": 318767103,
+      "fault": "corrupt_payload",
+      "dest": "C111",
+      "status": 0,
+      "packet": {
+        "command": 82,
+        "argument": 318767103,
+        "return_pc": 3664,
+        "tx": "ff5212ffffffffffff",
+        "rx": 1,
+        "status_reads": 9,
+        "last_status_reads": 1,
+        "wire_lba": 318767103,
+        "e": 0,
+        "carry": false
+      },
+      "copy_writes": 512,
+      "copy_sha256": "acef018bc4fefc7681c46e3afacc5460511e83ec573daa7fe2fe1086bb692738",
+      "source_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "stream_reads": 515,
+      "blocked_writes": 22,
+      "blocked_by_address": {
+        "0213": 3,
+        "BF00": 5,
+        "BF80": 5,
+        "BE00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "cursor": 318767104
+    }
+  ]
+}
+Program is running, use 'interrupt' to stop execution.
