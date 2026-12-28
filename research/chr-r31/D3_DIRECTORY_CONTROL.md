@@ -1,0 +1,3 @@
+# CHR-R31 D3 directory control
+
+Owner created EDGB/SAVE on the backed-up spare 4GB FAT32 card, confirmed via PowerShell dated 2026-12-28 18:17. Stock Chromatic/Kaico still returned 0xD3. Missing EDGB/SAVE alone did not resolve this configuration. No external OS file added; no custom firmware flashed. Next: compare known previously working original card and inspect spare partition style, logical sector size, offset and allocation unit size from Windows. D3 token timeout does not identify physical root cause; no reformat pending separate approval. Original SD and backups remain separate.
