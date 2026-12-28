@@ -1,0 +1,25 @@
+test_bad_token (__main__.Tests.test_bad_token) ... ok
+test_busy_timeout (__main__.Tests.test_busy_timeout) ... ok
+test_cache_not_poisoned (__main__.Tests.test_cache_not_poisoned) ... ok
+test_corrupt_crc (__main__.Tests.test_corrupt_crc) ... ok
+test_corrupt_payload (__main__.Tests.test_corrupt_payload) ... ok
+test_crc_reference (__main__.Tests.test_crc_reference) ... ok
+test_extra_data (__main__.Tests.test_extra_data) ... ok
+test_lba_bounds (__main__.Tests.test_lba_bounds) ... ok
+test_pair_disagreement (__main__.Tests.test_pair_disagreement) ... ok
+test_r1_error (__main__.Tests.test_r1_error) ... ok
+test_r1_timeout (__main__.Tests.test_r1_timeout) ... ok
+test_read_fresh_cannot_use_cache (__main__.Tests.test_read_fresh_cannot_use_cache) ... ok
+test_reject_write_command (__main__.Tests.test_reject_write_command) ... ok
+test_same_fixture_rejected (__main__.Tests.test_same_fixture_rejected) ... ok
+test_sdsc_collision_prevented (__main__.Tests.test_sdsc_collision_prevented) ... ok
+test_slice_bounds (__main__.Tests.test_slice_bounds) ... ok
+test_token_timeout (__main__.Tests.test_token_timeout) ... ok
+test_truncated (__main__.Tests.test_truncated) ... ok
+test_verified_pair (__main__.Tests.test_verified_pair) ... ok
+test_wrong_lba (__main__.Tests.test_wrong_lba) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.007s
+
+OK
