@@ -1,0 +1,16 @@
+scratch source active
+superfloppy 298 [('', 0, 0), ('GB', 0, 0), ('GB/NESTED', 0, 0), ('GBC', 0, 0), ('GBC', 1, 0), ('GBC', 2, 5)]
+scratch source active
+mbr 34 [('', 0, 0)]
+scratch source active
+dynamic_names 112 [('GBC', 0, 0), ('GBC', 1, 0)]
+scratch source active
+cmd_tx_timeout 64 [('', 0, 0), ('GBC', 0, 3), ('', 0, 3)]
+scratch source active
+cmd_rx_timeout 64 [('', 0, 0), ('GBC', 0, 3), ('', 0, 3)]
+scratch source active
+token_timeout 64 [('', 0, 0), ('GBC', 0, 3), ('', 0, 3)]
+scratch source active
+corrupt_payload 64 [('', 0, 0), ('GBC', 0, 3), ('', 0, 3)]
+scratch source active
+new_session 56 [('GBC', 0, 0)]
