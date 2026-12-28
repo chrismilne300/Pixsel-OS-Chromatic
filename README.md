@@ -4,7 +4,11 @@
 
 A proposed lightweight native system service layer for retro connectivity, taking advantage of the Chromatic's ESP32, FPGA, USB-C, GBC infrared and link interfaces. Focus on original, safe, local-first tools and preserve standard gameplay and cartridge compatibility.
 
-## Research checkpoint: CHR-R17 (27 December 2026)
+## Research checkpoint: CHR-R18 (28 December 2026)
+
+- [Owner physical R17P receipt](docs/CHR-R18_R17P_PHYSICAL_RECEIPT.md): R17P boots on Kaico/Chromatic. First 16 WRAM bytes CRC32 `3DE6E51B` matches archive's terminal loader prefix; full CRC32 `597D9828` differs from `EE9F73DB`. Corroborative partial fingerprint only, not revision identity or live SD access. No new firmware or device commands.
+
+## Earlier checkpoint: CHR-R17 (27 December 2026)
 
 - [Kaico launch residue preflight](docs/CHR-R17P_KAICO_BOOT_PREFLIGHT.md): original Pocket Milo-derived 32 KiB ROM PXR17P.gb, SHA-256 dd12819789e52cca93a28b84809e64c35c6e4c1c05daef3f9d0f0230c2580674. Six SameBoy tests passed, zero CPU cartridge/serial/snapshot-region writes. Hardware observation requested; this is **not live SD access**. [Rebuild](research/chr-r17/preflight/README.md).
 - [Native catalogue fixture](research/chr-r17/native/README.md): GBDK 4.4.0, reused exact Petit FatFs and R16 metadata fixtures, compact one-directory paged FAT32 GB/GBC aliases. Host sanitizer tests and native SameBoy DMG/CGB tests, 56 assertions each. Zero cartridge/serial CPU writes in exercised native fixture tests; no hardware provider implemented. [Receipt](research/chr-r17/native/sameboy-receipt.json).
