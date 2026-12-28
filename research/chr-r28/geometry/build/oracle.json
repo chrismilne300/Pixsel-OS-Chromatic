@@ -1,0 +1,100 @@
+[
+  {
+    "case": 0,
+    "accepted": true,
+    "entries": 23,
+    "read_pairs": 16,
+    "lbas": [
+      0,
+      32,
+      632,
+      1232,
+      1233,
+      1234,
+      1235,
+      1237
+    ]
+  },
+  {
+    "case": 1,
+    "accepted": true,
+    "entries": 23,
+    "read_pairs": 17,
+    "lbas": [
+      0,
+      2048,
+      2080,
+      2680,
+      3280,
+      3281,
+      3282,
+      3283,
+      3285
+    ]
+  },
+  {
+    "case": 2,
+    "accepted": false,
+    "reason": "chain conflict"
+  },
+  {
+    "case": 3,
+    "accepted": true,
+    "entries": 23,
+    "read_pairs": 16,
+    "lbas": [
+      0,
+      32,
+      632,
+      1232,
+      1233,
+      1234,
+      1235,
+      1237
+    ]
+  },
+  {
+    "case": 4,
+    "accepted": false,
+    "reason": "unsupported FAT32 geometry or single-active FAT"
+  },
+  {
+    "case": 5,
+    "accepted": false,
+    "reason": "mirror disagreement"
+  },
+  {
+    "case": 6,
+    "accepted": false,
+    "reason": "chain conflict"
+  },
+  {
+    "case": 7,
+    "accepted": true,
+    "entries": 23,
+    "read_pairs": 17,
+    "lbas": [
+      0,
+      2048,
+      2080,
+      2081,
+      2680,
+      2681,
+      3280,
+      3281,
+      3283,
+      3285,
+      3406
+    ]
+  },
+  {
+    "case": 8,
+    "accepted": false,
+    "reason": "mirror disagreement"
+  },
+  {
+    "case": 9,
+    "accepted": false,
+    "reason": "invalid/free/reserved/bad cluster"
+  }
+]
