@@ -1,0 +1,12 @@
+# CHR-R22 — stock placement and cache-consumer gate
+Status: exact archive static analysis only, no physical write or deployable patched image.
+
+Run audit.py alongside exact project R08 CFG helper (Git blob 292aad53a7954515574c2e275bad255635232e5c), R07 dependency (34561e56565d34c5cb30721948e26c228b38bdbe), and gbdev/gb-opcodes Opcodes.json (6d5e4f309252ce6fa6b0716738ffdd5a1501747d). Supply local Kaico firmware zip as argument. Hash gates and prior synthetic tests run before analysis; output in placement-receipt.txt. Archive and member SHA gates reuse R07. No binary export.
+
+R19/R20: loader writes $0216–$7FFF and starts $08E5, with self-overwriting activation at $029A–$02C9. Preserve entry and activation unchanged. Logical bank separation is not proof of physical non-aliasing or volatile storage, and marker-clear routine is not a qualified fallback. Installed OS match is unverified.
+
+Replayed R08 walker yields 19,057 starts from $0100, 19,056 from $08E5, no conflicts. In overlay only two uniform 00/FF runs >=12 bytes: $7CA1–$7CFF (95 FF) and $0270–$027F (16 FF); neither marked by graph or directly addressed by aligned immediate operands. Prefix pads not staged. Both remain candidates, not proven code caves (computed addresses, data copies and mapping unproven). Nearby $7D00 is loaded by stock display path and $7F00 used by stock transfer. Combined size of provisional timeout helpers ~99 bytes, CRC checker 48 bytes; ~147 > 111 total padding by ~36, before additional guards/trampolines. No qualified storage location.
+
+Cache tag consumers outside wrappers: $110D/$111B initialize C012..C019 to FFFFFFFF; $2738/$274D consume C016..C019 as 32-bit base, added to C00A..C00D; $27DE/$27E5 load C012..C015 as 32-bit argument to $1055; $2E72 invalidates C012..C015. Blindly bypassing both hit and tag publication breaks the stock dependency. Improved comparison-only bypass preserves requested tag publication, but tags remain non-invalidated on failure, requiring caller error gating. A stock-integrated repair needs tag publication on success and failure invalidation, propagation and consumer regression tests.
+
+Physical gate remains closed until installed revision, physical loader behavior and independent recovery have been qualified, in addition to read-path status/timeout/CRC/cleanup. Native menu listing exists but host direct listing remains unproven. No device operations attempted.
