@@ -1,0 +1,5 @@
+# Stock file menu — CHR-R31
+
+Owner confirms two available choices: Load And Start and Load Only (no third option). No loading action reported.
+
+Static analysis of owner capture SHA256 2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd (Playback integrity warning still applies): menu dispatch at 50AD–50E9 calls the same loader at 5111 in both choices. Successful first choice continues to launch path 54F9; second choice returns after shared loader. Thus Load Only is consistent with staging a game without starting it, not a separate development/SD access mode. Common loader may modify cartridge state or synchronize saves; volatile-only behavior unproven. No physical actions or new software deployed. Next: isolate test card and document exact shared loader memory side effects before considering active SD commands. No raw firmware distributed.
