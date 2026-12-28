@@ -1,0 +1,58 @@
+{
+  "archive_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "rom_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "sameboy_sha256": "0f27d42e5294022736b95fd3818f70bbac314245fe008e5fa879f866739785b6",
+  "hardware_access": false,
+  "effective_cart_writes": 0,
+  "trials": [
+    {
+      "token_arrival": 1,
+      "token_reads": 1,
+      "steps": 7,
+      "return_address": "C100",
+      "final_sp": "D000",
+      "bc": "1234",
+      "e": 120,
+      "cleanup_entries": 0,
+      "blocked_cart_writes": 0,
+      "blocked_other_writes": 0
+    },
+    {
+      "token_arrival": 17,
+      "token_reads": 17,
+      "steps": 87,
+      "return_address": "C100",
+      "final_sp": "D000",
+      "bc": "1234",
+      "e": 120,
+      "cleanup_entries": 0,
+      "blocked_cart_writes": 0,
+      "blocked_other_writes": 0
+    },
+    {
+      "token_arrival": 65536,
+      "token_reads": 65536,
+      "steps": 328192,
+      "return_address": "C100",
+      "final_sp": "D000",
+      "bc": "1234",
+      "e": 120,
+      "cleanup_entries": 0,
+      "blocked_cart_writes": 0,
+      "blocked_other_writes": 0
+    },
+    {
+      "token_arrival": null,
+      "token_reads": 65536,
+      "steps": 328204,
+      "return_address": "C200",
+      "final_sp": "D002",
+      "bc": "C100",
+      "e": 211,
+      "cleanup_entries": 1,
+      "blocked_cart_writes": 2,
+      "blocked_other_writes": 0
+    }
+  ]
+}
+Program is running, use 'interrupt' to stop execution.
