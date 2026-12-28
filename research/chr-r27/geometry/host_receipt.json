@@ -1,0 +1,8 @@
+{
+  "comparison": "R06 geometry oracle; caller verified synthetic fixture only",
+  "vectors": 301,
+  "valid": 11,
+  "failed": 0,
+  "physical_access": false,
+  "vector_sha256": "d2ae4e0df76c535fc5872db2896bd0342e3d8da20e19870af55c14d5cb48cd3b"
+}
