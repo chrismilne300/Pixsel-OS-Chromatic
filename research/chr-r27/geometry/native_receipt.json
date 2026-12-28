@@ -1,0 +1,31 @@
+{
+  "rom_sha256": "863c8c35bcce7c7b2b305738c5841214aa66a6caa03759bdbf0b982940e6503e",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "fixture_only": true,
+  "results": [
+    {
+      "model": 2,
+      "cpu_steps": 413879,
+      "memory_receipt": "50584737003320",
+      "failed_index_1based": 0,
+      "vectors": 51,
+      "geometry_bytes": 32,
+      "min_sp": "DF7A",
+      "blocked_cart_or_serial_writes": 0,
+      "unexpected_external_reads": 0,
+      "physical_io": false
+    },
+    {
+      "model": 517,
+      "cpu_steps": 413879,
+      "memory_receipt": "50584737003320",
+      "failed_index_1based": 0,
+      "vectors": 51,
+      "geometry_bytes": 32,
+      "min_sp": "DF7A",
+      "blocked_cart_or_serial_writes": 0,
+      "unexpected_external_reads": 0,
+      "physical_io": false
+    }
+  ]
+}
