@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "scope": "offline allocation pattern and calculation only",
+  "results": [
+    {
+      "name": "owner",
+      "sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+      "startup": "4B7C",
+      "allocator": "4CC4",
+      "mount": "1505",
+      "heap_base": "C179",
+      "heap_counter_addr": "D979",
+      "pointer_variables": [
+        "C15A",
+        "C15C",
+        "C15E"
+      ],
+      "derived_pointer_values": [
+        "D6A2",
+        "D4A2",
+        "C4A2"
+      ]
+    },
+    {
+      "name": "vendor",
+      "sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+      "startup": "490E",
+      "allocator": "4A78",
+      "mount": "10E1",
+      "heap_base": "C056",
+      "heap_counter_addr": "D856",
+      "pointer_variables": [
+        "C036",
+        "C038",
+        "C03A"
+      ],
+      "derived_pointer_values": [
+        "D57F",
+        "D37F",
+        "C37F"
+      ]
+    }
+  ]
+}
