@@ -1,0 +1,979 @@
+{
+  "scope": "Native owner-cache routine synthetic lower-read failure, no physical transport recovery",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "314df98c0998d49aed444e0f23157c42b26314e2603ad193459c23d7b0008e7c",
+  "results": [
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 128
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 128
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 210,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 210,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 128
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 128
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 210,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 128
+        }
+      ],
+      "stock_instruction_steps": 1237,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "dir",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1297,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 1296,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1296,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 211,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 128
+        },
+        {
+          "lba": 1297,
+          "dest": 54946,
+          "status": 0,
+          "tag_before_transfer": 1297,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1256,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 210,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD2",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 210,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 210,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 0,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 0
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": false,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": 0,
+      "raw_false_success": true,
+      "guarded_retry_blocked": false,
+      "explicitly_clean_modeled_retry_status": null,
+      "final_payload_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 128
+        }
+      ],
+      "stock_instruction_steps": 1343,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "cache": "fat",
+      "guarded": true,
+      "lower_error": "0xD3",
+      "copied_before_fault": 128,
+      "cache_tag_at_fault": 1,
+      "first_status": 211,
+      "old_payload_sha": "4a5d80276e82f2aa8934e3e4af5eb73b200fbd80f83c128a0282a2719799ca20",
+      "expected_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "stale_after_fault_sha": "18f46187f8046ec4fe7009c0644897cef9b5ca5fd49d31465f78f4c24c86619e",
+      "raw_retry_status": null,
+      "raw_false_success": false,
+      "guarded_retry_blocked": true,
+      "explicitly_clean_modeled_retry_status": 0,
+      "final_payload_sha": "714d94b95d2cffa26a5115e874b083fe44f0ddca11486549d7c23b5956751ea6",
+      "sector_requests": [
+        {
+          "lba": 96,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 0,
+          "copied_bytes": 512
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 211,
+          "tag_before_transfer": 1,
+          "copied_bytes": 128
+        },
+        {
+          "lba": 97,
+          "dest": 54434,
+          "status": 0,
+          "tag_before_transfer": 1,
+          "copied_bytes": 512
+        }
+      ],
+      "stock_instruction_steps": 1409,
+      "blocked_cart_operations": [],
+      "effective_cart_writes": 0,
+      "physical_access": false
+    }
+  ]
+}
