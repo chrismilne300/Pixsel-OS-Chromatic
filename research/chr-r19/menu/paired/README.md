@@ -1,0 +1,5 @@
+# CHR-R19 paired-provider native integration
+
+PXR19P links exact R19 paired-sector provider with R19_OFFLINE_TEST into corrected R19 catalogue UI, unchanged R17 parser, synthetic R17 FAT32 MBR fixture. R19 provider requests two complete 512-byte copies per partial read, compares and checks session/offset/budget. This is native emulator integration, not real SD reads/electrical independence/Kaico mode. No production hardware attach route.
+
+Reproduce: bash build_paired.sh /path/to/gbdk /path/to/libsameboy.so after baseline fixture build. Provider in research/chr-r19/paired. Build checks exact provider C/H hashes. SameBoy DMG 56 assertions/811 frames, CGB 56 assertions/806 frames, PASS, zero cart and serial CPU writes. All 14 paired screenshots and WRAM states byte-identical to baseline captures. No write/payload API symbols linked. Static WRAM 1679+2 initialized B, not full stack proof. 32KiB mapper 0 no SRAM. ROM SHA256 3c9860246a275fbb04d40c7386d82c014692af11a57949b2ae5b0005089db7a5; map SHA256 e7169de6acebd98f30c71140f0b991ab66a201c89735e7e9e7f026a4da1ad008. Test receipt SHA256 964d078b1faa75bf0e729b17d760d7f6c84d6a2d06a2e2abc4156daea85f1fb3.
