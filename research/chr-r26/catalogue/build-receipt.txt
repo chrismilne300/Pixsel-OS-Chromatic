@@ -1,0 +1,35 @@
+PIN src/pff.c c581a5bdeee88d790c5b26ec79ac6b88b3dc39f5
+PIN include/pff.h 78e9e50cc34730cf13a52c9f6503fae042fb7709
+PIN include/pffconf.h 2146c201173afe7cba8cb82a4ac3193419e6daca
+PIN include/diskio.h a1430d17b7ce0d158a9b8b205c633b4d823e4825
+PIN LICENSE 0570f8ba54384ba8ac0bd798c4f65a9c5c50f238
+PFF_FIXTURE_CONFIG_SHA256 45b7c1e28e22afd35d92f759b21cc6615c565f0aac4b3b2b0c10d61ce1c7fce6
+CASE 0 CAPACITY 67232 PAIRED_METADATA_SECTORS 8 SHA256 01a1e6d3508ba3d6a0dbd0d147720dbad3b040c7febac0551f9045b1c388232f
+CASE 1 CAPACITY 69280 PAIRED_METADATA_SECTORS 9 SHA256 023071d1b5b595095a7bf9166bf6628b90fa559ed27a95368625272268e77f28
+CASE 2 CAPACITY 69280 PAIRED_METADATA_SECTORS 9 SHA256 ea85d806c667d270e1086c35ec4c883e8889127f941fb6c020e4ffeb905c0d16
+/tmp/r26-cat/chr-r17/native/build/txt/src/pff.c: In function ‘pf_readdir’:
+/tmp/r26-cat/chr-r17/native/build/txt/src/pff.c:1159:16: warning: storing the address of local variable ‘sp’ in ‘*dj.fn’ [-Wdangling-pointer=]
+ 1159 |         dj->fn = sp;
+      |         ~~~~~~~^~~~
+/tmp/r26-cat/chr-r17/native/build/txt/src/pff.c:1152:13: note: ‘sp’ declared here
+ 1152 |     uint8_t sp[12], dir[32];
+      |             ^~
+/tmp/r26-cat/chr-r17/native/build/txt/src/pff.c:1147:10: note: ‘dj’ declared here
+ 1147 |     DIR *dj,            /* Pointer to the open directory object */
+      |     ~~~~~^~
+HOST assertions=56 failure_line=0 max_provider_calls=512 cycle_reads=512 page_bytes=132 fatfs_bytes=44 dir_bytes=32 filinfo_bytes=24
+0000000000002175 T disk_initialize
+00000000000021a9 T disk_readp
+0000000000001ce1 T pf_mount
+0000000000001eb8 T pf_open
+0000000000001f3c T pf_opendir
+0000000000001f97 T pf_readdir
+000000000000129d T r17_catalogue_page
+000000000000212e T r17_provider_begin
+0000000000002162 T r17_provider_clean
+000000000000216d T r17_provider_epoch
+000000000000235b T r26_entry_size
+00000000000022ee T r26_page
+0000000000002355 T r26_page_size
+0000000000002345 T r26_read_count
+000000000000234d T r26_sticky
