@@ -1,0 +1,1 @@
+derived exact R06 curated vectors=51 failure_index_1based=0 size=32
