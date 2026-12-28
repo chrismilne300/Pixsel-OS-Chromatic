@@ -1,0 +1,21 @@
+{
+  "scope": "local metadata and capacity arithmetic; no write/device access",
+  "vendor_zip_sha256": "c220c25a96197b3cc84db7f6209f2c7d239abb12513b2f4af63121debc594455",
+  "vendor_gbos_sha256": "a4f92e994d86add9cc075aec73055aaa5419bea1233f6026dee299b305e466ae",
+  "vendor_gbos_size": 32768,
+  "vendor_save_count": 12,
+  "vendor_save_sizes": [
+    32768
+  ],
+  "vendor_setup_text_size": 148,
+  "owner_capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "owner_capture_size": 32768,
+  "capacity_bytes": {
+    "EPM240_UFM": 1024,
+    "M29W640FT_NOR": 8388608,
+    "W24L01_family_SRAM": 131072,
+    "one_hypothetical_8x4k_window": 32768,
+    "two_hypothetical_windows": 65536
+  },
+  "physical_mapping_verified": false
+}
