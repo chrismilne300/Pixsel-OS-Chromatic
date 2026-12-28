@@ -1,0 +1,721 @@
+{
+  "direct_models": [
+    2,
+    517
+  ],
+  "assertions_each": 26,
+  "records_each": 24,
+  "records": [
+    {
+      "i": 0,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 50,
+      "pairs": 25,
+      "valid": true,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "size": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "size": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "size": 0
+        }
+      ],
+      "total": 4,
+      "zeroed": false
+    },
+    {
+      "i": 1,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 114,
+      "pairs": 57,
+      "valid": true,
+      "entries": [
+        {
+          "name": "NESTED",
+          "kind": 1,
+          "size": 0
+        },
+        {
+          "name": "DEMO.GB",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "LONGNA~1.GBC",
+          "kind": 2,
+          "size": 65536
+        }
+      ],
+      "total": 3,
+      "zeroed": false
+    },
+    {
+      "i": 2,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 152,
+      "pairs": 76,
+      "valid": true,
+      "entries": [
+        {
+          "name": "TEST2.GB",
+          "kind": 2,
+          "size": 32768
+        }
+      ],
+      "total": 1,
+      "zeroed": false
+    },
+    {
+      "i": 3,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 208,
+      "pairs": 104,
+      "valid": true,
+      "entries": [
+        {
+          "name": "COLOUR.GBC",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "ITEM0001.GB",
+          "kind": 2,
+          "size": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "size": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "size": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "size": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "size": 32773
+        }
+      ],
+      "total": 12,
+      "zeroed": false
+    },
+    {
+      "i": 4,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 1,
+      "sticky": false,
+      "raw": 264,
+      "pairs": 132,
+      "valid": true,
+      "entries": [
+        {
+          "name": "ITEM0006.GB",
+          "kind": 2,
+          "size": 32774
+        },
+        {
+          "name": "ITEM0007.GB",
+          "kind": 2,
+          "size": 32775
+        },
+        {
+          "name": "ITEM0008.GB",
+          "kind": 2,
+          "size": 32776
+        },
+        {
+          "name": "ITEM0009.GB",
+          "kind": 2,
+          "size": 32777
+        },
+        {
+          "name": "ITEM0010.GB",
+          "kind": 2,
+          "size": 32778
+        },
+        {
+          "name": "ITEM0011.GB",
+          "kind": 2,
+          "size": 32779
+        }
+      ],
+      "total": 12,
+      "zeroed": false
+    },
+    {
+      "i": 5,
+      "case": 1,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 58,
+      "pairs": 29,
+      "valid": true,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "size": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "size": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "size": 0
+        }
+      ],
+      "total": 4,
+      "zeroed": false
+    },
+    {
+      "i": 6,
+      "case": 3,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 78,
+      "pairs": 39,
+      "valid": true,
+      "entries": [
+        {
+          "name": "MILO.GBC",
+          "kind": 2,
+          "size": 262144
+        },
+        {
+          "name": "POCKET.GB",
+          "kind": 2,
+          "size": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "size": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "size": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "size": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "size": 32773
+        }
+      ],
+      "total": 12,
+      "zeroed": false
+    },
+    {
+      "i": 7,
+      "case": 7,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 86,
+      "pairs": 43,
+      "valid": true,
+      "entries": [
+        {
+          "name": "COLOUR.GBC",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "ITEM0001.GB",
+          "kind": 2,
+          "size": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "size": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "size": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "size": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "size": 32773
+        }
+      ],
+      "total": 12,
+      "zeroed": false
+    },
+    {
+      "i": 8,
+      "case": 2,
+      "status": 1,
+      "gate": 4,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 12,
+      "pairs": 6,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 9,
+      "case": 2,
+      "status": 1,
+      "gate": 4,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 12,
+      "pairs": 6,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 10,
+      "case": 4,
+      "status": 1,
+      "gate": 2,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 4,
+      "pairs": 2,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 11,
+      "case": 4,
+      "status": 1,
+      "gate": 2,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 4,
+      "pairs": 2,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 12,
+      "case": 5,
+      "status": 1,
+      "gate": 3,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 8,
+      "pairs": 4,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 13,
+      "case": 5,
+      "status": 1,
+      "gate": 3,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 8,
+      "pairs": 4,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 14,
+      "case": 6,
+      "status": 1,
+      "gate": 4,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 15,
+      "case": 6,
+      "status": 1,
+      "gate": 4,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 16,
+      "case": 8,
+      "status": 1,
+      "gate": 3,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 17,
+      "case": 8,
+      "status": 1,
+      "gate": 3,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 18,
+      "case": 9,
+      "status": 1,
+      "gate": 5,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 19,
+      "case": 9,
+      "status": 1,
+      "gate": 5,
+      "mode": 0,
+      "page": 0,
+      "sticky": true,
+      "raw": 20,
+      "pairs": 10,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 20,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 50,
+      "pairs": 25,
+      "valid": true,
+      "entries": [
+        {
+          "name": "PXR15A.GB",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "OTHER.GBC",
+          "kind": 2,
+          "size": 65536
+        },
+        {
+          "name": "GB",
+          "kind": 1,
+          "size": 0
+        },
+        {
+          "name": "GBC",
+          "kind": 1,
+          "size": 0
+        }
+      ],
+      "total": 4,
+      "zeroed": false
+    },
+    {
+      "i": 21,
+      "case": 0,
+      "status": 3,
+      "gate": 1,
+      "mode": 4,
+      "page": 0,
+      "sticky": true,
+      "raw": 86,
+      "pairs": 42,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 22,
+      "case": 0,
+      "status": 1,
+      "gate": 1,
+      "mode": 4,
+      "page": 0,
+      "sticky": true,
+      "raw": 86,
+      "pairs": 42,
+      "valid": false,
+      "entries": [],
+      "total": 0,
+      "zeroed": true
+    },
+    {
+      "i": 23,
+      "case": 0,
+      "status": 0,
+      "gate": 1,
+      "mode": 0,
+      "page": 0,
+      "sticky": false,
+      "raw": 78,
+      "pairs": 39,
+      "valid": true,
+      "entries": [
+        {
+          "name": "COLOUR.GBC",
+          "kind": 2,
+          "size": 32768
+        },
+        {
+          "name": "ITEM0001.GB",
+          "kind": 2,
+          "size": 32769
+        },
+        {
+          "name": "ITEM0002.GB",
+          "kind": 2,
+          "size": 32770
+        },
+        {
+          "name": "ITEM0003.GB",
+          "kind": 2,
+          "size": 32771
+        },
+        {
+          "name": "ITEM0004.GB",
+          "kind": 2,
+          "size": 32772
+        },
+        {
+          "name": "ITEM0005.GB",
+          "kind": 2,
+          "size": 32773
+        }
+      ],
+      "total": 12,
+      "zeroed": false
+    }
+  ],
+  "independent_host_oracle": [
+    {
+      "case": 0,
+      "accepted": true,
+      "entries": 23,
+      "read_pairs": 16,
+      "lbas": [
+        0,
+        32,
+        632,
+        1232,
+        1233,
+        1234,
+        1235,
+        1237
+      ]
+    },
+    {
+      "case": 1,
+      "accepted": true,
+      "entries": 23,
+      "read_pairs": 17,
+      "lbas": [
+        0,
+        2048,
+        2080,
+        2680,
+        3280,
+        3281,
+        3282,
+        3283,
+        3285
+      ]
+    },
+    {
+      "case": 2,
+      "accepted": false,
+      "reason": "chain conflict"
+    },
+    {
+      "case": 3,
+      "accepted": true,
+      "entries": 23,
+      "read_pairs": 16,
+      "lbas": [
+        0,
+        32,
+        632,
+        1232,
+        1233,
+        1234,
+        1235,
+        1237
+      ]
+    },
+    {
+      "case": 4,
+      "accepted": false,
+      "reason": "unsupported FAT32 geometry or single-active FAT"
+    },
+    {
+      "case": 5,
+      "accepted": false,
+      "reason": "mirror disagreement"
+    },
+    {
+      "case": 6,
+      "accepted": false,
+      "reason": "chain conflict"
+    },
+    {
+      "case": 7,
+      "accepted": true,
+      "entries": 23,
+      "read_pairs": 17,
+      "lbas": [
+        0,
+        2048,
+        2080,
+        2081,
+        2680,
+        2681,
+        3280,
+        3281,
+        3283,
+        3285,
+        3406
+      ]
+    },
+    {
+      "case": 8,
+      "accepted": false,
+      "reason": "mirror disagreement"
+    },
+    {
+      "case": 9,
+      "accepted": false,
+      "reason": "invalid/free/reserved/bad cluster"
+    }
+  ],
+  "direct_image_sha256": "823e17f9d5220298809e4a197408a3595180fa9d7c026d899224762e78a96a2b",
+  "zero_effective_device_writes": true,
+  "overlay": {
+    "model": 517,
+    "steps": 15403776,
+    "driver_calls": 734,
+    "effective_cart_writes": 0,
+    "image_sha256": "3e7f88d27ac3195c0b7e22beeed75f8077b25f8c2071c7449eddd2f16b363eac",
+    "min_sp": "DEE7",
+    "blocked_driver_attempts": 16148
+  }
+}
