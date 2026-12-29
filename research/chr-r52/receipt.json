@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "top": "3092211dcf0b5b713b261d0a7634f26cf8c0918b",
+    "cartio": "dd7e725d21d7ad893959ae72f9c148c6f47e82c5",
+    "interface": "76d7d562608eb333ed4e0892582e80fe594835fd"
+  },
+  "patch_anchors": 16,
+  "modified_pin_rejected": true,
+  "boolean_model_cases": 2560,
+  "address_checks": 65536,
+  "upstream_shutdown_counterexample_model": [
+    {
+      "hclk_sample": 0,
+      "sync": [
+        1,
+        1
+      ],
+      "state": "RUNNING",
+      "power": true,
+      "upstream_nwr": 0,
+      "guarded_nwr": 1
+    },
+    {
+      "hclk_sample": 1,
+      "sync": [
+        0,
+        1
+      ],
+      "state": "RUNNING",
+      "power": true,
+      "upstream_nwr": 0,
+      "guarded_nwr": 1
+    },
+    {
+      "hclk_sample": 2,
+      "sync": [
+        0,
+        0
+      ],
+      "state": "RUNNING",
+      "power": true,
+      "upstream_nwr": 0,
+      "guarded_nwr": 1
+    },
+    {
+      "hclk_sample": 3,
+      "sync": [
+        0,
+        0
+      ],
+      "state": "POWER_DOWN",
+      "power": false,
+      "upstream_nwr": 1,
+      "guarded_nwr": 1
+    }
+  ],
+  "rtl_simulation": false,
+  "synthesis": false,
+  "bitstream": false,
+  "physical_access": false
+}
