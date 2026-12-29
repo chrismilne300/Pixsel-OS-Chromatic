@@ -1,0 +1,54 @@
+{
+  "cases": 5,
+  "records": [
+    {
+      "case": "root_and_GB_folder",
+      "rows": [
+        [
+          "ALPHA.GB",
+          false,
+          32768
+        ],
+        [
+          "Pixsel Lab Demo.gbc",
+          false,
+          32768
+        ],
+        [
+          "GB",
+          true,
+          0
+        ]
+      ],
+      "folder": [
+        [
+          "MILO.GBC",
+          false,
+          32769
+        ]
+      ]
+    },
+    {
+      "case": "full_readback",
+      "name": "Pixsel Lab Demo.gbc",
+      "size": 32768,
+      "sha256": "95de212925ef025270b4f16877f1c29428a7b8436d359f18b11d5f2735b4c806"
+    },
+    {
+      "case": "full_readback",
+      "name": "GB/MILO.GBC",
+      "size": 32769,
+      "sha256": "ac7a212af6731f89cdf43a757ac8572bf3515edef38d945a13c4f3c7d9fa20a1"
+    },
+    {
+      "case": "absent_fixture_refused"
+    },
+    {
+      "case": "epoch_change_during_read_refused"
+    }
+  ],
+  "calls": 29,
+  "sector_reads": 668,
+  "real_network": false,
+  "physical_io": false
+}
