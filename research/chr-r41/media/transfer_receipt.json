@@ -1,0 +1,145 @@
+{
+  "upstream_blob": "4fc52915ef4a624667d9b08b0eb717f54f165163",
+  "cases": 8,
+  "checks": [
+    "custom title transferred",
+    "associated art path transferred",
+    "game CRC verified after simulated upload",
+    "art CRC verified after simulated upload",
+    "cached duplicate blocked",
+    "case-insensitive duplicate blocked",
+    "simulated server 409 mapped to FileExistsError",
+    "CRC mismatch refused"
+  ],
+  "requests": [
+    [
+      "POST",
+      "/api/session",
+      ""
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/"
+    ],
+    [
+      "POST",
+      "/api/folder",
+      "/CHROMAGIC"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC"
+    ],
+    [
+      "POST",
+      "/api/folder",
+      "/CHROMAGIC/BACKUPS"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC/BACKUPS"
+    ],
+    [
+      "POST",
+      "/api/folder",
+      "/CHROMAGIC/BACKUPS/GB"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC/BACKUPS/GB"
+    ],
+    [
+      "PUT",
+      "/api/file",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC"
+    ],
+    [
+      "POST",
+      "/api/folder",
+      "/CHROMAGIC/ART"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC/ART"
+    ],
+    [
+      "POST",
+      "/api/folder",
+      "/CHROMAGIC/ART/GB"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC/ART/GB"
+    ],
+    [
+      "PUT",
+      "/api/file",
+      "/CHROMAGIC/ART/GB/Pixsel Demo (Custom).gb.cma"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/CHROMAGIC/ART/GB/Pixsel Demo (Custom).gb.cma"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/CHROMAGIC/ART/GB/Pixsel Demo (Custom).gb.cma"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/CHROMAGIC/BACKUPS"
+    ],
+    [
+      "PUT",
+      "/api/file",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/CHROMAGIC/BACKUPS/GB/Pixsel Demo (Custom).gb"
+    ]
+  ],
+  "mock_file_count": 2,
+  "mock_payload_bytes": 56336,
+  "real_network_calls": 0,
+  "physical_io": false
+}
