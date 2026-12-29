@@ -1,0 +1,78 @@
+{
+  "qualification": "synthetic_paired_SPI_capture_only",
+  "physical_io": false,
+  "cases": 17,
+  "results": [
+    {
+      "case": "block captured-sector-only catalogue and file",
+      "sectors": 77,
+      "file_sha256": "fcf5c4ef3de6dd98be71e0e41cc319ae36ffc781ae96bbb966f38f62b9fb2014",
+      "bytes": 32768
+    },
+    {
+      "case": "byte captured-sector-only catalogue and file",
+      "sectors": 77,
+      "file_sha256": "fcf5c4ef3de6dd98be71e0e41cc319ae36ffc781ae96bbb966f38f62b9fb2014",
+      "bytes": 32768
+    },
+    {
+      "case": "CMD18 two blocks including CRC and CMD12",
+      "bytes": 1024
+    },
+    {
+      "case": "wrong addressing mode",
+      "refusal": "unaligned byte address"
+    },
+    {
+      "case": "no MBR",
+      "refusal": "missing MBR"
+    },
+    {
+      "case": "no partition VBR",
+      "refusal": "missing partition boot sector"
+    },
+    {
+      "case": "truncated response",
+      "refusal": "unpaired byte capture"
+    },
+    {
+      "case": "payload bit corruption",
+      "refusal": "wire CRC mismatch"
+    },
+    {
+      "case": "command change to write",
+      "refusal": "command frame"
+    },
+    {
+      "case": "extra unknown trailing byte",
+      "refusal": "unexpected tail after CMD17"
+    },
+    {
+      "case": "missing stop",
+      "refusal": "missing data token"
+    },
+    {
+      "case": "coherently wrong data with valid CRC",
+      "refusal": "no matching independent reference for LBA"
+    },
+    {
+      "case": "duplicate conflicting reference",
+      "refusal": "ambiguous reference"
+    },
+    {
+      "case": "missing directory/FAT sectors fail catalogue",
+      "refusal": "mount refused"
+    },
+    {
+      "case": "terminal after missing sector",
+      "refusal": "terminal capture session"
+    },
+    {
+      "case": "nonzero R1",
+      "refusal": "missing or nonzero R1"
+    },
+    {
+      "case": "temporary fixture unchanged after creation"
+    }
+  ]
+}
