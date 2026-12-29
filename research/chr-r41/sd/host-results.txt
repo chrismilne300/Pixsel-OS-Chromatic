@@ -1,0 +1,357 @@
+Source: agentichunter-blip/magic-trick v1.0.0-beta.40 / 9dc18ecb9a589351354b14075f31cc36bcf046de
+cc (Debian 14.2.0-19) 14.2.0
++ cc -std=c11 -Wall -Wextra -Werror -I mcu/main -I mcu/tests/host/stubs mcu/main/cart_banks.c mcu/tests/host/cart_banks_test.c -o cart_banks_test
++ ./cart_banks_test
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD banks: bank0=mbc5 capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD banks: bank0=mbc5 capacity=0x200000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD banks: bank 0 maps as bank 1 (MBC1/MBC3-like controller)
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD banks: bank 0 maps as bank 1 (MBC1/MBC3-like controller)
+CARTADD bank_sample bank=0xffff at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xffff at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0xa3 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x23 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0xa3 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x45 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0xc5 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x45 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0xc5 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x67 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0xe7 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x67 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD bank_sample bank=0xe7 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD banks: banks repeat every 2 MB (MBC1/MBC3-like controller)
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x101 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x23 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x123 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x23 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x123 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x45 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x145 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x45 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x145 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x67 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x167 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x67 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD bank_sample bank=0x167 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD banks: banks repeat every 4 MB: capacity 0x800000 -> 0x400000
+CARTADD banks: bank0=mbc5 capacity=0x400000
+CARTADD bank_sample bank=0xffff at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xffff at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD banks: bank0=unknown capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xffff at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD banks: bank0=unknown capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xffff at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x0 hash=209e940b head=5b21b014e46b2176
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD banks: bank0=unknown capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=bdd4f92d head=9e5bc3f917087b8a
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x400 at=0x0 hash=cb2e73bb head=efc9c60a660b32fe
+CARTADD banks: bank0=mbc5 capacity=0x2000000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x400 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD banks: bank0=mbc5 capacity=0x2000000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x400 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD banks: bank0=mbc5 capacity=0x2000000
+CARTADD bank_sample bank=0xffff at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xffff at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x81 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xa3 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xc5 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0xe7 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x101 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x123 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x145 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x167 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x200 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x0 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x200 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x201 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x1 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x201 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x223 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x23 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x223 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x245 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x45 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x245 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x267 at=0x0 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x67 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD bank_sample bank=0x267 at=0x2000 hash=422f51c5 head=ffffffffffffffff
+CARTADD banks: can't tell (blank) at 8 MB: capacity 0x2000000 -> 0x800000
+CARTADD banks: bank0=unknown capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x2000 hash=b216def9 head=699117cd4aa3de62
+CARTADD bank_sample bank=0x200 at=0x2000 hash=b216def9 head=699117cd4aa3de62
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x201 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x201 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x23 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x223 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x23 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x223 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x45 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x245 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x45 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x245 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x67 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x267 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x67 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD bank_sample bank=0x267 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD banks: banks repeat at 8 MB: capacity 0x2000000 -> 0x800000
+CARTADD banks: bank0=mbc5 capacity=0x800000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=bdd4f92d head=9e5bc3f917087b8a
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x400 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x2000 hash=b216def9 head=699117cd4aa3de62
+CARTADD bank_sample bank=0x400 at=0x2000 hash=b216def9 head=699117cd4aa3de62
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x401 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x401 at=0x2000 hash=349dd410 head=c2d671b9e04f30d5
+CARTADD bank_sample bank=0x23 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x423 at=0x0 hash=77b26d5c head=fde57d53fda07606
+CARTADD bank_sample bank=0x23 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x423 at=0x2000 hash=c53ae592 head=724f4555250ab6ca
+CARTADD bank_sample bank=0x45 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x445 at=0x0 hash=62163410 head=b8d47c9f89d4981d
+CARTADD bank_sample bank=0x45 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x445 at=0x2000 hash=1496dc6b head=7a044edfd0d95f3e
+CARTADD bank_sample bank=0x67 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x467 at=0x0 hash=53747987 head=1029ad1fa03a4612
+CARTADD bank_sample bank=0x67 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD bank_sample bank=0x467 at=0x2000 hash=f33c633b head=21368a5f9141d200
+CARTADD banks: banks repeat at 16 MB: capacity 0x2000000 -> 0x1000000
+CARTADD banks: bank0=mbc5 capacity=0x1000000
+CARTADD bank_sample bank=0xffff at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x1 at=0x0 hash=6ab23499 head=391c51f442c0bfe0
+CARTADD bank_sample bank=0x101 at=0x0 hash=f1c6de69 head=9fb7a9e4ac53c9a9
+CARTADD bank_sample bank=0x0 at=0x0 hash=84310945 head=a5a3c498884d1d29
+CARTADD bank_sample bank=0x200 at=0x0 hash=bdd4f92d head=9e5bc3f917087b8a
+CARTADD banks: bank0=mbc5 capacity=0x1000000
+cart_banks_test: OK
++ cc -std=c11 -Wall -Wextra -Werror -I mcu/main -I mcu/tests/host/stubs mcu/main/cart_mapper.c mcu/tests/cart_mapper_test.c -o cart_mapper_test
++ ./cart_mapper_test
+cart_mapper_test: PASS
++ cc -std=gnu11 -I mcu/main -I mcu/tests/host/stubs mcu/tests/host/sd_mount_test.c -o sd_mount_test
++ ./sd_mount_test
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=1 command=8 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=8 command_error=ESP_FAIL
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=8 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=1 command=8 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_STORE mount=ESP_FAIL formatting
+SDCARD_STORE format=0
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_STORE mount=ESP_FAIL formatting
+SDCARD_STORE format=0
+SDCARD_STORE mount=ESP_FAIL
+SDCARD_MOUNT error=ESP_FAIL responded=1 command=8 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_STORE mount=ESP_FAIL formatting
+SDCARD_STORE format=0
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_MOUNT error=ESP_FAIL responded=0 command=-1 command_error=ESP_OK
+SDCARD_STORE mount=ESP_FAIL formatting
+SDCARD_STORE format=0
++ echo 'sd_mount_test: PASS (exit 0)'
+sd_mount_test: PASS (exit 0)
++ set +x
