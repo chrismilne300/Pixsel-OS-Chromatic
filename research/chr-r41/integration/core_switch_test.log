@@ -1,0 +1,11 @@
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH failed=ESP_FAIL pending_clear=ESP_OK
+CORE_SWITCH target=GG next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=GG hop=1 pending=committed
+CORE_SWITCH target=LYNX next=NES hop=2 pending=committed
+CORE_SWITCH target=GG next=GB_GBC hop=1 pending=committed
+PASS: durable handoff, reset consumption, no retry loops, NVS and UART failures
