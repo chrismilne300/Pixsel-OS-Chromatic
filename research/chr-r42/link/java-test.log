@@ -1,0 +1,19 @@
+PASS Kaico fixture list
+PASS CRC checked ROM bytes
+PASS fresh no-cache empty listing
+PASS absent != empty
+PASS checksum mismatch
+PASS missing binding
+PASS traversal
+PASS save route excluded
+PASS case collision
+PASS mid-read media swap
+PASS changed epoch
+PASS internal is not Kaico
+PASS upstream remains internal label
+PASS write capability denied
+PASS physical not qualified
+PASS missing media
+PASS bounded size
+PASS no file read on oversized row
+PASS 18 checks; fixture only, no network/device
