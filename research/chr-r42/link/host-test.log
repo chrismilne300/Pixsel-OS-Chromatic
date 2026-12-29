@@ -1,0 +1,32 @@
+test_bad_version (__main__.Tests.test_bad_version) ... ok
+test_binding_mismatch_refused (__main__.Tests.test_binding_mismatch_refused) ... ok
+test_checksum_malformed_rejected (__main__.Tests.test_checksum_malformed_rejected) ... ok
+test_checksum_mismatch_rejected (__main__.Tests.test_checksum_mismatch_rejected) ... ok
+test_claimed_hardware_not_qualified (__main__.Tests.test_claimed_hardware_not_qualified) ... ok
+test_duplicate_casefold_refused (__main__.Tests.test_duplicate_casefold_refused) ... ok
+test_identity_epoch_swap_refused_before_list (__main__.Tests.test_identity_epoch_swap_refused_before_list) ... ok
+test_identity_missing_after_list_rejected (__main__.Tests.test_identity_missing_after_list_rejected) ... ok
+test_internal_beta40_cannot_be_kaico (__main__.Tests.test_internal_beta40_cannot_be_kaico) ... ok
+test_internal_beta40_remains_internal (__main__.Tests.test_internal_beta40_remains_internal) ... ok
+test_invalid_ndjson (__main__.Tests.test_invalid_ndjson) ... ok
+test_invalid_types_refused (__main__.Tests.test_invalid_types_refused) ... ok
+test_kaico_fixture_list_and_crc_verified_rom (__main__.Tests.test_kaico_fixture_list_and_crc_verified_rom) ... ok
+test_malformed_media_id (__main__.Tests.test_malformed_media_id) ... ok
+test_media_absent_rejected (__main__.Tests.test_media_absent_rejected) ... ok
+test_mid_read_swap (__main__.Tests.test_mid_read_swap) ... ok
+test_missing_binding_refused (__main__.Tests.test_missing_binding_refused) ... ok
+test_mutation_methods_refused_at_transport_edge (__main__.Tests.test_mutation_methods_refused_at_transport_edge) ... ok
+test_no_cache_relist (__main__.Tests.test_no_cache_relist) ... ok
+test_nonstring_media_id (__main__.Tests.test_nonstring_media_id) ... ok
+test_oversize_before_file (__main__.Tests.test_oversize_before_file) ... ok
+test_rom_size_mismatch (__main__.Tests.test_rom_size_mismatch) ... ok
+test_traversal_and_save_rejected (__main__.Tests.test_traversal_and_save_rejected) ... ok
+test_unavailable_is_not_empty (__main__.Tests.test_unavailable_is_not_empty) ... ok
+test_unknown_backend_no_requests (__main__.Tests.test_unknown_backend_no_requests) ... ok
+test_writable_capability_refused (__main__.Tests.test_writable_capability_refused) ... ok
+test_wrong_backend_name_rejected (__main__.Tests.test_wrong_backend_name_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.878s
+
+OK
