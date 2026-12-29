@@ -1,0 +1,15 @@
+VERIFIED mcu/main/cart_link.h 296a517b7bf7a970ba351f097389f1ced70da3e9
+VERIFIED mcu/main/cart_link.c 01a6bce6563aced5302b4876fee2f5fa5377dcb3
+VERIFIED mcu/main/cart_bulk.h 2feef686aec26ea6f39d25ba880142be9de36eec
+VERIFIED mcu/main/cart_bulk.c 750de0021ed06955f024bdeb113867832241decf
+VERIFIED fpga/esp32t/src/rtl/BSP/cart_maintenance_engine.sv e141df2106b7e4b4f1b2cc832ada313f7e1ee351
+test_32bit_lba_exact (__main__.Tests.test_32bit_lba_exact) ... ok
+test_invalid_fixture (__main__.Tests.test_invalid_fixture) ... ok
+test_no_hardware (__main__.Tests.test_no_hardware) ... ok
+test_normal_reads_are_not_sector (__main__.Tests.test_normal_reads_are_not_sector) ... ok
+test_source_ops (__main__.Tests.test_source_ops) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
