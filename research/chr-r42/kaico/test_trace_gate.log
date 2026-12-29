@@ -1,0 +1,23 @@
+test_all_hardware_labels_denied (__main__.GateTest.test_all_hardware_labels_denied) ... ok
+test_capture_mismatch (__main__.GateTest.test_capture_mismatch) ... ok
+test_cart_write_claim (__main__.GateTest.test_cart_write_claim) ... ok
+test_close_reorder (__main__.GateTest.test_close_reorder) ... ok
+test_exact_receipts (__main__.GateTest.test_exact_receipts) ... ok
+test_false_physical (__main__.GateTest.test_false_physical) ... ok
+test_game_mode_as_sd_mode (__main__.GateTest.test_game_mode_as_sd_mode) ... ok
+test_mismatched_sector (__main__.GateTest.test_mismatched_sector) ... ok
+test_missing_entry (__main__.GateTest.test_missing_entry) ... ok
+test_modified_pinned_file (__main__.GateTest.test_modified_pinned_file) ... ok
+test_new_cfg_entry (__main__.GateTest.test_new_cfg_entry) ... ok
+test_overlay_byte_count (__main__.GateTest.test_overlay_byte_count) ... ok
+test_relocation_not_bus_write_free (__main__.GateTest.test_relocation_not_bus_write_free) ... ok
+test_sticky_reset_without_restart (__main__.GateTest.test_sticky_reset_without_restart) ... ok
+test_timeout_payload_blocked (__main__.GateTest.test_timeout_payload_blocked) ... ok
+test_truncated_sector (__main__.GateTest.test_truncated_sector) ... ok
+test_unexpected_bus_command (__main__.GateTest.test_unexpected_bus_command) ... ok
+test_warm_not_hardware_proof (__main__.GateTest.test_warm_not_hardware_proof) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.143s
+
+OK
