@@ -1,0 +1,37 @@
+{
+  "test_type": "synthetic offline packet validation",
+  "passed": 16,
+  "cases": [
+    "two complete maps, exact reference",
+    "bank mismatch classified",
+    "short request",
+    "truncated response",
+    "excess packet",
+    "write command",
+    "flash command",
+    "nonzero reserved byte",
+    "request outside ROM",
+    "reply high-bit alias",
+    "reply low-bit mismatch",
+    "reply id mismatch",
+    "swapped response packets",
+    "second map changed",
+    "bad reference length",
+    "constant bus data"
+  ],
+  "positive": {
+    "capture_bytes": 32768,
+    "capture_sha256": "0b240dc358802e7fa7300633d8c2d1d2d1e3d6a1b3e086a89959be25c9a85695",
+    "reference_sha256": "0b240dc358802e7fa7300633d8c2d1d2d1e3d6a1b3e086a89959be25c9a85695",
+    "reference_is_pinned_owner_capture": false,
+    "matches_reference": true,
+    "different_byte_count": 0,
+    "first_different_offset": null,
+    "lower_bank_matches": true,
+    "upper_bank_matches": true,
+    "actual_hardware_attested": false,
+    "recovery_image_qualified": false,
+    "sd_controller_qualified": false
+  },
+  "physical_device_access": false
+}
