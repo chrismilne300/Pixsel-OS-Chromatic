@@ -1,0 +1,18 @@
+test_backups (test_safety.Layouts.test_backups) ... ok
+test_bundled_tables (test_safety.Layouts.test_bundled_tables) ... ok
+test_rejected_backups (test_safety.Layouts.test_rejected_backups) ... ok
+test_running_versions (test_safety.Layouts.test_running_versions) ... ok
+test_detection (test_safety.Programmer.test_detection) ... ok
+test_gives_up_after_attempts (test_safety.Programmer.test_gives_up_after_attempts) ... ok
+test_ordinary_failures_still_retry (test_safety.Programmer.test_ordinary_failures_still_retry) ... ok
+test_rejects_unaligned_slot (test_safety.Programmer.test_rejects_unaligned_slot) ... ok
+test_retries_until_success (test_safety.Programmer.test_retries_until_success) ... ok
+test_stuck_programmer_stops_early (test_safety.Programmer.test_stuck_programmer_stops_early) ... ok
+test_anything_unexpected_reads_as_empty (test_safety.CoreRecord.test_anything_unexpected_reads_as_empty) ... ok
+test_round_trip (test_safety.CoreRecord.test_round_trip) ... ok
+test_sector_is_outside_every_partition (test_safety.CoreRecord.test_sector_is_outside_every_partition) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.236s
+
+OK
