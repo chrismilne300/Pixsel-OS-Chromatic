@@ -1,0 +1,86 @@
+{
+  "scope": "new exact owner capture static CFG plus old native receipt audit; no hardware",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "instruction_starts": 18665,
+  "inbound_direct_edges": {
+    "0100": [],
+    "0280": [
+      "0000",
+      "0100",
+      "039D"
+    ],
+    "029A": [
+      "0267"
+    ],
+    "0307": [
+      "0252"
+    ],
+    "039D": [
+      "032F"
+    ],
+    "0216": [
+      "4B79"
+    ],
+    "03A0": [
+      "0216"
+    ],
+    "1017": [
+      "4BAD"
+    ],
+    "1505": [
+      "4BC6"
+    ],
+    "14BA": [
+      "1043",
+      "5504"
+    ],
+    "54F9": [
+      "0D57",
+      "4B40",
+      "50C6"
+    ],
+    "0240": [
+      "557E"
+    ],
+    "05A7": [
+      "0240"
+    ],
+    "4B34": [
+      "0297",
+      "02C7"
+    ],
+    "4B78": [
+      "4B35"
+    ]
+  },
+  "external_direct_transfers": [
+    [
+      "0x5ce",
+      "0xc000",
+      "0xc3"
+    ]
+  ],
+  "indirect_jp": [],
+  "launch_continuation_after_reset_return": [
+    [
+      "0x5507",
+      "inc sp"
+    ],
+    [
+      "0x5508",
+      "ld hl,d97c"
+    ],
+    [
+      "0x550b",
+      "ld a,(hl+)"
+    ],
+    [
+      "0x550c",
+      "ld e,(hl)"
+    ]
+  ],
+  "old_native_entry_cases": 8,
+  "old_native_choice_cases": 22,
+  "old_cpu_steps": 646800,
+  "physical_access": false
+}

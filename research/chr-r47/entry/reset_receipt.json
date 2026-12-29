@@ -1,0 +1,298 @@
+{
+  "scope": "native exact reset-helper and launch prefix, command callee mocked; no device access",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "b4230b22d5e35db7640678cb3af239cf65e84b74a84e1258e8de49e598878245",
+  "cases": 18,
+  "results": [
+    {
+      "model": 2,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 0,
+      "mocked_command_response": [],
+      "sameboy_steps": 13,
+      "mocked_commands": 0,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        1
+      ],
+      "sameboy_steps": 47,
+      "mocked_commands": 1,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        1
+      ],
+      "sameboy_steps": 69,
+      "mocked_commands": 2,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 75,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "C050",
+      "final_e": 192,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "14BA",
+      "arg": 1,
+      "mode_flag": 0,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 71,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "C050",
+      "final_e": 192,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 0,
+      "mocked_command_response": [],
+      "sameboy_steps": 25,
+      "mocked_commands": 0,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        1
+      ],
+      "sameboy_steps": 59,
+      "mocked_commands": 1,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        1
+      ],
+      "sameboy_steps": 81,
+      "mocked_commands": 2,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 87,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 0,
+      "mocked_command_response": [],
+      "sameboy_steps": 13,
+      "mocked_commands": 0,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        1
+      ],
+      "sameboy_steps": 47,
+      "mocked_commands": 1,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        1
+      ],
+      "sameboy_steps": 69,
+      "mocked_commands": 2,
+      "reset_status": 0,
+      "stop_pc": "C050",
+      "final_e": 0,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "14BA",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 75,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "C050",
+      "final_e": 192,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "14BA",
+      "arg": 1,
+      "mode_flag": 0,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 71,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "C050",
+      "final_e": 192,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 0,
+      "mocked_command_response": [],
+      "sameboy_steps": 25,
+      "mocked_commands": 0,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        1
+      ],
+      "sameboy_steps": 59,
+      "mocked_commands": 1,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        1
+      ],
+      "sameboy_steps": 81,
+      "mocked_commands": 2,
+      "reset_status": 0,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "54F9",
+      "arg": 0,
+      "mode_flag": 1,
+      "mocked_command_response": [
+        0,
+        0
+      ],
+      "sameboy_steps": 87,
+      "mocked_commands": 2,
+      "reset_status": 192,
+      "stop_pc": "550D",
+      "final_e": 18,
+      "blocked_aperture_accesses": 0,
+      "physical_access": false
+    }
+  ]
+}

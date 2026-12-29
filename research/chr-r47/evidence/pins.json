@@ -1,0 +1,62 @@
+[
+  {
+    "name": "txt_readme",
+    "repo": "RodrigoCard/TXTReaderGB",
+    "sha": "9012e5f7aed4a0e8fce6b40afbe803ca70cc94db"
+  },
+  {
+    "name": "txt_regs",
+    "repo": "RodrigoCard/TXTReaderGB",
+    "sha": "9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0"
+  },
+  {
+    "name": "txt_spi",
+    "repo": "RodrigoCard/TXTReaderGB",
+    "sha": "f9ac5dda32e99d7fee1a72701ab81ee94199e30b"
+  },
+  {
+    "name": "vgm_regs",
+    "repo": "untoxa/VGM_player",
+    "sha": "f61b23a7b3b569237e3ef3588d74bbd32ceb32f4"
+  },
+  {
+    "name": "vgm_diskio",
+    "repo": "untoxa/VGM_player",
+    "sha": "9bebdc173c953fc6964418a775b402cb0c93ed52"
+  },
+  {
+    "name": "r34_board",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "4423fd5dd3c5a02ca747fde4079dbdcebab9c9fa"
+  },
+  {
+    "name": "r34_u3",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "41eabf8570a32a332520fdebef67c710fe8ba2f8"
+  },
+  {
+    "name": "r35_mapper",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "b5eee37eab6d46e5c5508779099963a0db9381bf"
+  },
+  {
+    "name": "r35_recovery",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "467ee37ed0491540517bbde4168fa39d53fe4416"
+  },
+  {
+    "name": "r43_entry",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "5ace3e21d27607f8563f5632d6555842a59aec7c"
+  },
+  {
+    "name": "r44_kaico",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "e80591c77767d41df4215aaa5e3f8f74b46d93ad"
+  },
+  {
+    "name": "r45_receipt",
+    "repo": "chrismilne300/Pixsel-OS-Chromatic",
+    "sha": "0037ebda59fee9784f14bba86f2640e777b6e309"
+  }
+]

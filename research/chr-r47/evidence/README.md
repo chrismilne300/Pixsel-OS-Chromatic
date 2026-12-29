@@ -1,0 +1,32 @@
+# CHR-R47 — comparative controller evidence and physical qualification gate
+
+29 December 2026. Target: owner Kaico-labelled GAME BOY PRO MAX 2023, CPLD1/BIOS1/OS1, GBC, reported build 2016-12-16 02:14:28. This is comparative evidence and a proposed observation gate; no physical device access, command execution, or hardware writes.
+
+| Evidence | Established | Remaining gap |
+|---|---|---|
+| R34 photos and U3 study | Owner EPM240T100C5N CPLD, M29W640FT NOR, LVCH162245A transceivers; high-confidence U3 Winbond W24L01Q-70LE 128KiB SRAM. | Chip identities do not establish CPLD design, SRAM save mapping or chip-select decode. |
+| [ConsoleArtisan comparative teardown](https://consoleartisan.com/reference/cartridge-level-shifting/), GB Pro+ Rev.H 2024 | Sibling photo records same CPLD and NOR but ST M68AW127 SRAM and resistor-based bus interfacing. | Visibly different from owner board; matching major chips do not establish mapper compatibility or recovery. |
+| [TXTReaderGB](https://github.com/RodrigoCard/TXTReaderGB/tree/b473b93aa8e83988a23dc35e83aa2093d51cf00b), MIT | Author reports X7 success credited to another tester, and two older clones failed. Its X-series SPI uses BD00/BD01/BD0A. | Existing solution is not owner Kaico qualified. Reuse UI and FAT once transport works; do not transplant unlock routine. |
+| [VGM_player](https://github.com/untoxa/VGM_player/tree/d2c30b2cce92fdbeaf2dba5d71d92f8633c505ff), upstream basis of TXTReaderGB | Same X-series register map; partial sector reader uses CMD17 and skips trailing bytes and block CRC. | Not an independent Kaico CRC or controller-enable solution. |
+| R35 menu and recovery | Stock native SD helper/config differs from normal handoff. Official FPGA allows cartridge reset to reset core; K1 wiring unproven. Generic Kaico vendor archive differs materially from owner capture. | No independent original exact OS1 recovery or established safe cooperative entry. GB Operator capture incurred integrity warning; not authenticated complete NOR/BIOS. |
+| R43 capture | Load Only and Load And Start share captured 5111 file load and reach erase entry 5281 in fixture. | Neither is a read-only diagnostic. |
+| R44 overlay | 63,596 blocked external store attempts; 64/64 deliberately wrong CRCs accepted in modeled software. | Overlay not safe/atomic; actual physical CRC validation unknown. |
+| R45 receipt | Six successful and 12 negative fixture cases, 512 copied payload bytes in each successful case; 515 stream reads. Logical stores at 0213, BE00, BF00 and BF80. | Native owner logical map differs from X-series. Physical state, decode, actual wire transport and integrity unqualified. |
+| R46 | Host catalogue logic and parser remain available for reuse. | Host fixture data is not live files. |
+
+## SD wire versus controller framing
+
+The [SD Association simplified physical specification v5.10, sections 7.2.2 and 7.2.3](https://www.sdcard.org/cms/wp-content/themes/sdcard-org/dl.php?f=Part1_Physical_Layer_Simplified_Specification_Ver5.10.pdf#page=198) and [multiple block framing](https://www.sdcard.org/cms/wp-content/themes/sdcard-org/dl.php?f=Part1_Physical_Layer_Simplified_Specification_Ver5.10.pdf#page=199), together with [Analog Devices EE-335 page 6](https://www.analog.com/media/en/technical-documentation/application-notes/EE335_rev1.pdf#page=6), identify SDHC SPI start token FE, 512 payload bytes and two CRC bytes. But a CPU aperture is not the physical wire. R45 shows 512 copy reads, one separate terminal read site 044A and additional token-loop reads. Do not assign both physical CRC bytes from this CPU count or assume any were verified. The CPLD might consume or filter bytes or expose them in a different state. Actual behavior is not established. Upstream CMD17 cannot prove owner CMD18 behavior.
+
+## Next physical evidence gate (future only; not a test request now)
+
+1. Ask Kaico for the exact 2023 PCB/OS1 recovery and mapper entry/exit, documented SD direction, NOR and SRAM decode. Never deploy other-brand or unverified overlays.
+2. Preserve known-working 8GB and all original saves. Future approved reference media must be sacrificial, independently imaged/hashed and protected. Failed 4GB card is not a control.
+3. Separate electrical review and approval required: consider only voltage/speed-compatible high-impedance input-only passive interposers. No soldering, injection or uncertain direct probes. If unavailable, stop at vendor documentation. Stock boot may save prior session or initialize data; passive observation alone cannot guarantee no writes. Do not begin without a safe known no-write baseline and protected media/saves.
+4. Observe ordinary stock browsing, not a game load. Synchronized SD capture must identify command, argument/addressing mode, response, token, payload and both wire CRC bytes. Parallel passive cart address/data/strobes can correlate stock controller entry and aperture reads. Require physical NOR/SRAM chip-select/write-enable evidence before a claim about mapper physical safety. Record any attempted writes; if the baseline is not safe, stop. SPI capture alone does not prove custom ROM can enable controller without modifying memory.
+5. Compare captured 512 bytes and CRC16 to independently acquired PC reference sector. Repeat for known different sectors/cards and cold runs only after approval. Preserve original capture, setup, timestamps and hashes. A screenshot of known names cannot demonstrate sector reading.
+6. HARD STOP before any custom cart control stores, new ROM hardware run, GBOS install, filesystem write, wireless transfer or live save access. A future new code test needs independent recovery, exact decode and separately authorized physical work.
+
+## Audit
+
+At project base 7564294b44b74b950ea6af5bc7cb1ed51452a553, 12 evidence blobs are pinned in pins.json. Exact owner capture hash in previous R45 receipt: 2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd. Run python3 audit.py /directory/with/exact-blobs; retrieve each listed Git blob via https://api.github.com/repos/{repo}/git/blobs/{sha}, decode base64 if using raw REST, save as {name}.txt without line ending normalization. Connector supplied exact UTF-8 text bytes. All 12 object hashes independently matched and consistency assertions passed. Source files are not redistributed. receipt.json contains hashes and results; fixture counts are prior test records, not new hardware tests.

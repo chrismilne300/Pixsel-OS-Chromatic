@@ -1,0 +1,3245 @@
+{
+  "mode": "exact capture CPU; modeled SPI init and intercepted cartridge stores; no physical access",
+  "physical_access": false,
+  "rom_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "emulator_sha256": "b4230b22d5e35db7640678cb3af239cf65e84b74a84e1258e8de49e598878245",
+  "results": [
+    {
+      "model": 2,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8634,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8629,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 2,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "legacy",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 9924,
+      "sd_flags": 0,
+      "shadow": 3,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4541,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4578,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 15,
+        "0xbf80": 15,
+        "0x213": 15,
+        "0x203": 1,
+        "0xbe00": 91
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 91,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "legacy_mmc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8450,
+      "sd_flags": 0,
+      "shadow": 3,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 65,
+          "arg": 0,
+          "ret": 4617,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff4100000000f9ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 13,
+        "0xbf80": 13,
+        "0x213": 13,
+        "0x203": 1,
+        "0xbe00": 82
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 82,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "reset_reject",
+      "status": 192,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 3859,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 6,
+        "0xbf80": 6,
+        "0x213": 6,
+        "0x203": 1,
+        "0xbe00": 50
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 32,
+      "ready_polls": 50,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "cmd8_timeout",
+      "status": 193,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 73670,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 2058,
+          "status": 255,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 2058
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 6,
+        "0xbf80": 6,
+        "0x213": 6,
+        "0x203": 1,
+        "0xbe00": 2104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 2104,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "ocr_invalid_reply",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8634,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "stale",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 68551,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 2050,
+          "status": 255,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 2058
+        },
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 17,
+        "0xbf80": 17,
+        "0x213": 17,
+        "0x203": 3,
+        "0xbe00": 2144
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "stuck_ready",
+      "status": null,
+      "stop_at_model_ready_cap": true,
+      "terminal_pc": "0x3f8",
+      "steps": 1586,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 2,
+        "0xbf80": 2,
+        "0x213": 2,
+        "0x203": 1,
+        "0xbe00": 1
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 1,
+      "ready_polls": 512,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 2,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11279,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 3,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11367,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 2,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "legacy",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 12662,
+      "sd_flags": 0,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4541,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4578,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 23,
+        "0xbf80": 23,
+        "0x213": 21,
+        "0x203": 1,
+        "0xbe00": 109
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 91,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "legacy_mmc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11188,
+      "sd_flags": 0,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 65,
+          "arg": 0,
+          "ret": 4617,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff4100000000f9ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 21,
+        "0xbf80": 21,
+        "0x213": 19,
+        "0x203": 1,
+        "0xbe00": 100
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 82,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11279,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 8,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 7,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000007ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 3,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 7,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11367,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 8,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 3584,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000e00ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 2,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 7,
+      "initialization_state": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 2,
+      "fixture": "sdhc",
+      "status": 211,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 336959,
+      "sd_flags": 3,
+      "shadow": 3,
+      "cursor": 2,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 17,
+        "0xbf80": 17,
+        "0x213": 15,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 1,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 0,
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8634,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8629,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 2,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "legacy",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 9924,
+      "sd_flags": 0,
+      "shadow": 3,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4541,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4578,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 15,
+        "0xbf80": 15,
+        "0x213": 15,
+        "0x203": 1,
+        "0xbe00": 91
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 91,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "legacy_mmc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8450,
+      "sd_flags": 0,
+      "shadow": 3,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 65,
+          "arg": 0,
+          "ret": 4617,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff4100000000f9ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 13,
+        "0xbf80": 13,
+        "0x213": 13,
+        "0x203": 1,
+        "0xbe00": 82
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 82,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "reset_reject",
+      "status": 192,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 3859,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 6,
+        "0xbf80": 6,
+        "0x213": 6,
+        "0x203": 1,
+        "0xbe00": 50
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 32,
+      "ready_polls": 50,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "cmd8_timeout",
+      "status": 193,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 73670,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 2058,
+          "status": 255,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 2058
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 6,
+        "0xbf80": 6,
+        "0x213": 6,
+        "0x203": 1,
+        "0xbe00": 2104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 2104,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "ocr_invalid_reply",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 8634,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 14,
+        "0xbf80": 14,
+        "0x213": 14,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "stale",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 68551,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 2050,
+          "status": 255,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 2058
+        },
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 17,
+        "0xbf80": 17,
+        "0x213": 17,
+        "0x203": 3,
+        "0xbe00": 2144
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "stuck_ready",
+      "status": null,
+      "stop_at_model_ready_cap": true,
+      "terminal_pc": "0x3f8",
+      "steps": 1586,
+      "sd_flags": 0,
+      "shadow": 2,
+      "cursor": 4294967295,
+      "mode": 0,
+      "commands": [],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 2,
+        "0xbf80": 2,
+        "0x213": 2,
+        "0x203": 1,
+        "0xbe00": 1
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 1,
+      "ready_polls": 512,
+      "first_lba": null,
+      "initialization_state": null,
+      "copy_writes": 0,
+      "payload_sha256": null,
+      "wire_tail_remaining": 0
+    },
+    {
+      "model": 517,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11279,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 3,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11367,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 2,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "legacy",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 12662,
+      "sd_flags": 0,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4541,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4578,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 23,
+        "0xbf80": 23,
+        "0x213": 21,
+        "0x203": 1,
+        "0xbe00": 109
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 91,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "legacy_mmc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11188,
+      "sd_flags": 0,
+      "shadow": 1,
+      "cursor": 1,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 5,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 0,
+          "ret": 4464,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000000065ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 0,
+          "ret": 4493,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff6900000000e5ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 65,
+          "arg": 0,
+          "ret": 4617,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff4100000000f9ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000000ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 21,
+        "0xbf80": 21,
+        "0x213": 19,
+        "0x203": 1,
+        "0xbe00": 100
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 37,
+      "ready_polls": 82,
+      "first_lba": 0,
+      "initialization_state": [
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "sdhc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11279,
+      "sd_flags": 3,
+      "shadow": 1,
+      "cursor": 8,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 7,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000007ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 3,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 7,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "sdsc",
+      "status": 0,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 11367,
+      "sd_flags": 2,
+      "shadow": 1,
+      "cursor": 8,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        },
+        {
+          "command": 76,
+          "arg": 0,
+          "ret": 5163,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff4c00000000ffffff",
+          "tx_count": 9
+        },
+        {
+          "command": 82,
+          "arg": 3584,
+          "ret": 4724,
+          "entry": 3924,
+          "reads": 1,
+          "status": 0,
+          "tx_first_9": "ff5200000e00ffffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 22,
+        "0xbf80": 22,
+        "0x213": 20,
+        "0x203": 2,
+        "0xbe00": 104
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 7,
+      "initialization_state": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 512,
+      "payload_sha256": "e4546bbb050e861f8e5a54dff16ebccdcdc809c88220d2b3af6e0b6da3d2a5ff",
+      "wire_tail_remaining": 1
+    },
+    {
+      "model": 517,
+      "fixture": "sdhc",
+      "status": 211,
+      "stop_at_model_ready_cap": false,
+      "terminal_pc": "0xc200",
+      "steps": 336959,
+      "sd_flags": 3,
+      "shadow": 3,
+      "cursor": 2,
+      "mode": 1,
+      "commands": [
+        {
+          "command": 64,
+          "arg": 0,
+          "ret": 5365,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff400000000095ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 72,
+          "arg": 426,
+          "ret": 4193,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff48000001aa87ffff",
+          "tx_count": 9
+        },
+        {
+          "command": 119,
+          "arg": 65535,
+          "ret": 4280,
+          "entry": 3515,
+          "reads": 9,
+          "status": 1,
+          "tx_first_9": "ff770000ffffafffff",
+          "tx_count": 9
+        },
+        {
+          "command": 105,
+          "arg": 1076887552,
+          "ret": 4317,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff6940300000abffff",
+          "tx_count": 9
+        },
+        {
+          "command": 122,
+          "arg": 0,
+          "ret": 4382,
+          "entry": 3515,
+          "reads": 9,
+          "status": 0,
+          "tx_first_9": "ff7a00000000fdffff",
+          "tx_count": 9
+        }
+      ],
+      "controller_enable_store_trace": [
+        [
+          "0xbf00",
+          "0x2",
+          "0x3a5"
+        ],
+        [
+          "0xbf80",
+          "0x2",
+          "0x3aa"
+        ],
+        [
+          "0x213",
+          "0x2",
+          "0x3ad"
+        ]
+      ],
+      "blocked_by_address": {
+        "0xbf00": 17,
+        "0xbf80": 17,
+        "0x213": 15,
+        "0x203": 3,
+        "0xbe00": 86
+      },
+      "effective_cart_writes": 0,
+      "outside_command_dummy_tx_count": 41,
+      "ready_polls": 86,
+      "first_lba": 1,
+      "initialization_state": [
+        0,
+        3,
+        1,
+        1,
+        1
+      ],
+      "copy_writes": 0,
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "wire_tail_remaining": 0
+    }
+  ],
+  "cases": 32,
+  "instruction_steps": 1196076,
+  "identical_model_outcomes": true
+}

@@ -1,0 +1,107 @@
+{
+  "method": "pinned Git blob verification and prior evidence consistency checks",
+  "physical_access": false,
+  "new_hardware_results": 0,
+  "verified_blobs": {
+    "txt_readme": {
+      "repo": "RodrigoCard/TXTReaderGB",
+      "git_blob": "9012e5f7aed4a0e8fce6b40afbe803ca70cc94db",
+      "sha256": "e6dea0a64d703d11a208dea2fefeff3820e28626a36e4203276a158bb7ae2a51",
+      "size": 2807
+    },
+    "txt_regs": {
+      "repo": "RodrigoCard/TXTReaderGB",
+      "git_blob": "9dbf2e5e04a358b5eb39a85fdd223a4603b1f5e0",
+      "sha256": "f3e30cd83fba3265d47a6eb14b42b89f0d2d7bf2e7c41d15ab9aa813e422ed1e",
+      "size": 629
+    },
+    "txt_spi": {
+      "repo": "RodrigoCard/TXTReaderGB",
+      "git_blob": "f9ac5dda32e99d7fee1a72701ab81ee94199e30b",
+      "sha256": "f5605d64d7f8a7a947dc8b728940e51b1664c45892b8ffd574c430442f60e6bf",
+      "size": 979
+    },
+    "vgm_regs": {
+      "repo": "untoxa/VGM_player",
+      "git_blob": "f61b23a7b3b569237e3ef3588d74bbd32ceb32f4",
+      "sha256": "097fb925fd7dc92cdf2ac879bb773f8ac84c4d87d65118124442ca9f28ffc372",
+      "size": 606
+    },
+    "vgm_diskio": {
+      "repo": "untoxa/VGM_player",
+      "git_blob": "9bebdc173c953fc6964418a775b402cb0c93ed52",
+      "sha256": "d13695ff34bd1a8d4055d6a071951137f55e22d71466bf972928ca2f7a854d0c",
+      "size": 8670
+    },
+    "r34_board": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "4423fd5dd3c5a02ca747fde4079dbdcebab9c9fa",
+      "sha256": "597f6a442f97a83d18ae87528cf218096bd8608da9e25d915feb7548983b8a07",
+      "size": 3304
+    },
+    "r34_u3": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "41eabf8570a32a332520fdebef67c710fe8ba2f8",
+      "sha256": "fc3ca84c261450a755073e27d0812d3e49b8c0ff782e3738d7cc1e1fb05955c6",
+      "size": 2338
+    },
+    "r35_mapper": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "b5eee37eab6d46e5c5508779099963a0db9381bf",
+      "sha256": "870b047e498ffb25f4a0034ceddc4d9226741996694b8e8c1c6313ae19866f81",
+      "size": 4152
+    },
+    "r35_recovery": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "467ee37ed0491540517bbde4168fa39d53fe4416",
+      "sha256": "dba899e2d9733faa198daf4d3679cbcb9520df31b5603280900222405b44d3d3",
+      "size": 4006
+    },
+    "r43_entry": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "5ace3e21d27607f8563f5632d6555842a59aec7c",
+      "sha256": "87b0025f339531006f3675f36a5048e7ebc119263b6a08668f12138e79c0930b",
+      "size": 6583
+    },
+    "r44_kaico": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "e80591c77767d41df4215aaa5e3f8f74b46d93ad",
+      "sha256": "cf1ecb6827ad741564f5380833836941472637a83a221a3cafb7e87ab1841c4c",
+      "size": 6021
+    },
+    "r45_receipt": {
+      "repo": "chrismilne300/Pixsel-OS-Chromatic",
+      "git_blob": "0037ebda59fee9784f14bba86f2640e777b6e309",
+      "sha256": "7f2a36e19f09a5d408877bdc7a390d7fa90e9594c5ed4aa242d5c64e8a9dd1de",
+      "size": 44313
+    }
+  },
+  "upstream_report": {
+    "X7_success_reported": true,
+    "older_clones_failed_reported": 2,
+    "TXTReaderGB_license": "MIT",
+    "registers": [
+      "BD00",
+      "BD01",
+      "BD0A"
+    ],
+    "VGM_player_reads_CMD17_and_skips_block_CRC": true
+  },
+  "R45_prior_fixture": {
+    "owner_capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+    "cases": 18,
+    "successes": 6,
+    "faults": 12,
+    "blocked_stores_per_success": {
+      "0213": 3,
+      "bf00": 5,
+      "bf80": 5,
+      "be00": 9
+    },
+    "stream_reads_per_success": 515,
+    "payload_copy_count": 512,
+    "site_044a_reads": 1,
+    "any_effective_cart_writes": false
+  },
+  "conclusion": "X-series register addresses are distinct from captured classic Kaico controller addresses. Upstream X7 driver is not board-qualified on this Kaico. No physical decoder or CRC proof."
+}

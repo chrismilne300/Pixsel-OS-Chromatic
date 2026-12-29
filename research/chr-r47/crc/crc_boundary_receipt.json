@@ -1,0 +1,1286 @@
+{
+  "mode": "exact captured CPU; synthetic sequential byte stream; no physical controller timing or CRC claims",
+  "physical_access": false,
+  "rom_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "emulator_sha256": "b4230b22d5e35db7640678cb3af239cf65e84b74a84e1258e8de49e598878245",
+  "results": [
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": null,
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "e3e05a6a35bae97b89a1a517dafc80cea9e59a9e27aac32df6ca3ace435e3ca1",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        true,
+        true
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8e"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8efe",
+        "004b"
+      ],
+      "second_payload_matches_expected": true,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": "first_crc_bad",
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "e3e05a6a35bae97b89a1a517dafc80cea9e59a9e27aac32df6ca3ace435e3ca1",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        false,
+        true
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8f"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8ffe",
+        "004b"
+      ],
+      "second_payload_matches_expected": true,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": "second_data_bad",
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "dcc9f5eac6b5833290af24eb8b91a6c05ec181f9b204d77326604a2fcc1f1b1d",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        true,
+        false
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8e"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8efe",
+        "004b"
+      ],
+      "second_payload_matches_expected": false,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": null,
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "e3e05a6a35bae97b89a1a517dafc80cea9e59a9e27aac32df6ca3ace435e3ca1",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        true,
+        true
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8e"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8efe",
+        "004b"
+      ],
+      "second_payload_matches_expected": true,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": "first_crc_bad",
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "e3e05a6a35bae97b89a1a517dafc80cea9e59a9e27aac32df6ca3ace435e3ca1",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        false,
+        true
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8f"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8ffe",
+        "004b"
+      ],
+      "second_payload_matches_expected": true,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": "second_data_bad",
+      "status": 0,
+      "cursor": 12347,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "dcc9f5eac6b5833290af24eb8b91a6c05ec181f9b204d77326604a2fcc1f1b1d",
+      "copy_writes": 1024,
+      "stream_reads": 1031,
+      "steps": 3734,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 332,
+      "crc_valid": [
+        true,
+        false
+      ],
+      "trace_boundaries": [
+        {
+          "offset_1": 1,
+          "reported_pc": "043f",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 2,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 514,
+          "reported_pc": "0445",
+          "byte": "6e"
+        },
+        {
+          "offset_1": 515,
+          "reported_pc": "044a",
+          "byte": "8e"
+        },
+        {
+          "offset_1": 516,
+          "reported_pc": "043f",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 517,
+          "reported_pc": "041e",
+          "byte": "ff"
+        },
+        {
+          "offset_1": 518,
+          "reported_pc": "041e",
+          "byte": "fe"
+        },
+        {
+          "offset_1": 1030,
+          "reported_pc": "0445",
+          "byte": "33"
+        },
+        {
+          "offset_1": 1031,
+          "reported_pc": "044a",
+          "byte": "00"
+        }
+      ],
+      "actual_wire_crc": [
+        "8efe",
+        "004b"
+      ],
+      "second_payload_matches_expected": false,
+      "copy_pc": {
+        "0444": 512,
+        "0446": 512
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 2,
+        "be00@041e": 3,
+        "be00@0443": 512,
+        "be00@0445": 512,
+        "be00@044a": 2
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    }
+  ]
+}
