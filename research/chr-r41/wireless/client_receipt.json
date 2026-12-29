@@ -1,0 +1,47 @@
+{
+  "tests": 4,
+  "passed": 4,
+  "calls": [
+    [
+      "POST",
+      "/api/session",
+      ""
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/GB"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/"
+    ]
+  ],
+  "expected_refusals": [
+    "bad CRC refused",
+    "no physical SD refused"
+  ],
+  "real_network_calls": 0,
+  "storage_mutations": 0
+}
