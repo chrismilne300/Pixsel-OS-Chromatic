@@ -1,0 +1,64 @@
++ gcc --version
++ head -1
+gcc (Debian 14.2.0-19) 14.2.0
++ gcc -D_GNU_SOURCE -Wall -Wextra -Werror -O2 wifi_file_store.c wifi_file_store_test.c -o wifi_store_test
++ ./wifi_store_test
+PASS: paths, traversal, bounded decoding, upload, no overwrite, partial/cancel cleanup, empty files
++ gcc -D_GNU_SOURCE -Wall -Wextra -Werror -g -fsanitize=address,undefined wifi_file_store.c wifi_file_store_test.c -o wifi_store_sanitize
++ ASAN_OPTIONS=detect_leaks=0
++ ./wifi_store_sanitize
+PASS: paths, traversal, bounded decoding, upload, no overwrite, partial/cancel cleanup, empty files
++ gcc -D_GNU_SOURCE -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Imcu/tests/host/stubs -Imcu/tests/host/stubs/wifi -Imcu/components/common -Imcu/main mcu/tests/host/wifi_network_test.c -o wifi_network_test
++ ./wifi_network_test
+PASS: station-only setup, router join, scan, disconnect/retry, saved network, forget, startup cleanup
++ gcc -D_GNU_SOURCE -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Imcu/tests/host/stubs -Imcu/tests/host/stubs/wifi -Imcu/components/common -Imcu/main mcu/tests/host/wifi_credentials_test.c -o wifi_credentials_test
++ ./wifi_credentials_test
+PASS: network credential validation, atomic record, corruption/version rejection, storage errors, forget
++ python3 read_only_client_fixture.py installer/library.py
+{
+  "tests": 4,
+  "passed": 4,
+  "calls": [
+    [
+      "POST",
+      "/api/session",
+      ""
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/GB"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/file",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/checksum",
+      "/GB/Test & demo.gb"
+    ],
+    [
+      "GET",
+      "/api/list",
+      "/"
+    ]
+  ],
+  "expected_refusals": [
+    "bad CRC refused",
+    "no physical SD refused"
+  ],
+  "real_network_calls": 0,
+  "storage_mutations": 0
+}
