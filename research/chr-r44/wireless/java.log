@@ -1,0 +1,12 @@
+PASS original ROM transfer/readback
+PASS no retry
+PASS rejected GB/KEEP.GB
+PASS rejected GB/../bad.gb
+PASS rejected GB/other.sav
+PASS abort
+PASS after
+PASS ack
+PASS corrupt
+PASS stale media
+PASS physical qualification refused
+TOTAL 11
