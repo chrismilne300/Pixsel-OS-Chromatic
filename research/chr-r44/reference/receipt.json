@@ -1,0 +1,467 @@
+{
+  "cases": 15,
+  "results": [
+    {
+      "case": "8gb reference from real regular image fixture",
+      "bytes": 8053063680,
+      "trace_sectors": 91,
+      "rom": {
+        "name": "Pixsel OS R37C original research cartridge diagnostic.gb",
+        "bytes": 32768,
+        "sha256": "a9f121c8b4d59adff8fd3659468a0fc0da2cf1e7d51669d3b3aeceeeed22acf7",
+        "crc32": "0844194f"
+      }
+    },
+    {
+      "case": "single separate sector observation matches offline reference",
+      "lba": 0,
+      "bytes": 512,
+      "sha256": "88884939e1d1ad2acfa28b45450a39b5fe3cd2f2ee2d9618297280d2f8221db3",
+      "match": true,
+      "physical_origin_attested": false
+    },
+    {
+      "case": "wrong sector and wrong observation length refused"
+    },
+    {
+      "case": "45 filenames from file-backed snapshot",
+      "rows": 45,
+      "sectors": 18
+    },
+    {
+      "case": "independent repeat exact ordered digest match",
+      "matched_sectors": 91,
+      "same_order_and_hash": true,
+      "physical_origin_attested": false
+    },
+    {
+      "case": "trace digest rejected"
+    },
+    {
+      "case": "trace order rejected"
+    },
+    {
+      "case": "trace short rejected"
+    },
+    {
+      "case": "trace invalid rejected"
+    },
+    {
+      "case": "4gb reported geometry fixture read accepted",
+      "bytes": 4008706048,
+      "partition_start_lba": 8192,
+      "rom": {
+        "name": "Pixsel OS R37C original research cartridge diagnostic.gb",
+        "bytes": 32768,
+        "sha256": "a9f121c8b4d59adff8fd3659468a0fc0da2cf1e7d51669d3b3aeceeeed22acf7",
+        "crc32": "0844194f"
+      },
+      "trace_sectors": 91
+    },
+    {
+      "case": "device symlink FIFO missing refused"
+    },
+    {
+      "case": "bounded JSON parsing and duplicate key rejection"
+    },
+    {
+      "case": "CLI capture reproduces direct API receipt"
+    },
+    {
+      "case": "temporary fixture mutation closes session"
+    },
+    {
+      "case": "path traversal and save selection refused"
+    }
+  ],
+  "physical_io": false,
+  "device_writes": false,
+  "source_roms": "original Pixsel bytes in synthetic sparse image",
+  "example_reference": {
+    "schema": "px44-pc-reference-v1",
+    "qualification": "offline_snapshot",
+    "physical_kaico": false,
+    "disk_bytes": 8053063680,
+    "directory": "ROM Hacks/Research Builds",
+    "rows": [
+      {
+        "name": "Pixsel OS R37C original research cartridge diagnostic.gb",
+        "directory": false,
+        "size": 32768
+      }
+    ],
+    "selected": {
+      "name": "Pixsel OS R37C original research cartridge diagnostic.gb",
+      "bytes": 32768,
+      "sha256": "a9f121c8b4d59adff8fd3659468a0fc0da2cf1e7d51669d3b3aeceeeed22acf7",
+      "crc32": "0844194f"
+    },
+    "trace": [
+      {
+        "lba": 0,
+        "sha256": "88884939e1d1ad2acfa28b45450a39b5fe3cd2f2ee2d9618297280d2f8221db3"
+      },
+      {
+        "lba": 64,
+        "sha256": "0e331cafeb814e9503f7d5dd18a25a7e190a96d30a54bf5754c2baf33578e6c7"
+      },
+      {
+        "lba": 96,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 15456,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 30816,
+        "sha256": "17b019e071a90dcd5ac8cdcadc57ddea4169bd2d264dc6efff1bd93fb499415a"
+      },
+      {
+        "lba": 96,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 15456,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 30832,
+        "sha256": "8a0f396ae2e50cc9511c46473bcd83a589df290940795129b15e1356221d9efa"
+      },
+      {
+        "lba": 96,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 15456,
+        "sha256": "e0e9f813bc0f339bdad2570c3272dc6512f819aba926d40b2b405d90abf5e2ec"
+      },
+      {
+        "lba": 30840,
+        "sha256": "dfe1cedfb74919f62860175db3fd6c8353197d3263f707fbfdd058605acb88b7"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 102,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 15462,
+        "sha256": "8ba6123410da38b723129236e2a65f0f37c9f9b680a2d1ab2ddd90cb03a6a0a3"
+      },
+      {
+        "lba": 37488,
+        "sha256": "f23ba1d2081d1bd15dd5f0e137baa475100ae65a6c5373c3424988789059e2df"
+      },
+      {
+        "lba": 37489,
+        "sha256": "2a277b3479b1b40261fe75df53ac186d82d93848931ca71abd6f8be4ca72063c"
+      },
+      {
+        "lba": 37490,
+        "sha256": "84f1f27d1f8656963fd34e53aac1cb56e05e2e8d8477cb4422b347ee99287138"
+      },
+      {
+        "lba": 37491,
+        "sha256": "b432604a6d9dce8e585ab267e7d99a470c272a571274048a3718a6fd0752b972"
+      },
+      {
+        "lba": 37492,
+        "sha256": "6e2f25824f7e98f392ae003c4fe35f889810639c4c2a0ceb25ce5d88ac858890"
+      },
+      {
+        "lba": 37493,
+        "sha256": "3390f5f8e1c4837f2b4cdc4d956da2c25c9d9d1656046fc7eaa17a89914cd63f"
+      },
+      {
+        "lba": 37494,
+        "sha256": "8a109bf972e11196654fc6321f3d540d4941e69eeeb2b2c3a44c6fabf4b12ef5"
+      },
+      {
+        "lba": 37495,
+        "sha256": "204f428cbf4238df5da34638570fc283cf14e0e70fe0fe55177b7e27b0a1ea09"
+      },
+      {
+        "lba": 37504,
+        "sha256": "e3e3bf2c08937575366745a19e8ada5d9e00f3434e6240ffe12f179fb8709ab2"
+      },
+      {
+        "lba": 37505,
+        "sha256": "6a16de96fc0bf579578d411a0a6148e4e524ef79b10b0376a6abdd62242509f1"
+      },
+      {
+        "lba": 37506,
+        "sha256": "2151c01b7ecd7751573bcbf33f99a55c15e98ccad611292c6be8bad5dfa0f390"
+      },
+      {
+        "lba": 37507,
+        "sha256": "46a4ad179a7e414626fde480f0791de50f57156ce5e243871d0eb75e9d2b7d21"
+      },
+      {
+        "lba": 37508,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37509,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37510,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37511,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37520,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37521,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37522,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37523,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37524,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37525,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37526,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37527,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37536,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37537,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37538,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37539,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37540,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37541,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37542,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37543,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37552,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37553,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37554,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37555,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37556,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37557,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37558,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37559,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37568,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37569,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37570,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37571,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37572,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37573,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37574,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37575,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37584,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37585,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37586,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37587,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37588,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37589,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37590,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37591,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37600,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37601,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37602,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37603,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37604,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37605,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37606,
+        "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+      },
+      {
+        "lba": 37607,
+        "sha256": "4e6353d7864a61c7d618317da3ab973f77e647e8086e5b47546fe25a63b11a47"
+      }
+    ],
+    "sector_count": 91
+  }
+}
