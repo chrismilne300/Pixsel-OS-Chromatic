@@ -1,0 +1,82 @@
+{
+  "all_match": true,
+  "files": [
+    {
+      "path": "mcu/README.md",
+      "expected_git_blob": "a785e58f710e48fa6153fbbea43695fc15d26bbf",
+      "actual_git_blob": "a785e58f710e48fa6153fbbea43695fc15d26bbf",
+      "sha256": "07288e889d46d9eb4317eb59e81463b8e0a8b4273d360fbef88cff7a82bbecb9",
+      "match": true
+    },
+    {
+      "path": "mcu/main/board.h",
+      "expected_git_blob": "7eaf69da5c4d5f8eb1e7de840709db0e226d5475",
+      "actual_git_blob": "7eaf69da5c4d5f8eb1e7de840709db0e226d5475",
+      "sha256": "f9d6d4f05f8f55cfc2a20623d16f80519ae87d60536b82ae3c765e1420498a4a",
+      "match": true
+    },
+    {
+      "path": "mcu/main/fpga_rx.c",
+      "expected_git_blob": "429026fc2dd709b00ade2a3d61128fe4709b753a",
+      "actual_git_blob": "429026fc2dd709b00ade2a3d61128fe4709b753a",
+      "sha256": "e73b9ad92f7d78cb98a9048640ffa631074d5dc0d69a1ac6f04f05c6bbac6108",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/top.v",
+      "expected_git_blob": "fa60189ec47c85caad67815f07bdb326cfab59cf",
+      "actual_git_blob": "fa60189ec47c85caad67815f07bdb326cfab59cf",
+      "sha256": "659a7fb66e45ffb055dcc2ca3c3f1cf6978db14898e1709b2b1386fc15cbd5a8",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/EMU/cartridge_interface.v",
+      "expected_git_blob": "3c57ff59b16706f2a5bf4474582ebc7b3d554170",
+      "actual_git_blob": "3c57ff59b16706f2a5bf4474582ebc7b3d554170",
+      "sha256": "c803f9a78885584e8d2bfbdf80961c2fe775f933f5c8a8409d9397947df4ddbd",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/BSP/mem_system_top.sv",
+      "expected_git_blob": "5e07538f491c549638dd1438741bc88dc330cd16",
+      "actual_git_blob": "5e07538f491c549638dd1438741bc88dc330cd16",
+      "sha256": "71ab33e1cab2cbd9a8da772f9b376e70b1ae73faa7ae1dcef89aefb497889b7d",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v",
+      "expected_git_blob": "d94986bfa5066e2c1e911c054fa3065012f430d3",
+      "actual_git_blob": "d94986bfa5066e2c1e911c054fa3065012f430d3",
+      "sha256": "03e949bc0d46d5a4b85757fa34926f8a47d37e641ebbacd5134e424af584e73c",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/USB/USBUVCUART/usb_video/usb_descriptor_video.v",
+      "expected_git_blob": "3f6f2a0193107c2b238cb8b8438f8ae1764218e5",
+      "actual_git_blob": "3f6f2a0193107c2b238cb8b8438f8ae1764218e5",
+      "sha256": "e73283fc9a9a618e946232da0e643d47e9a2d916ac1f0226d246b99aa985db30",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/USB/USBUVCUART/uvc_control.v",
+      "expected_git_blob": "59fb7ceb8154962923ec9962089ce017d76c31c3",
+      "actual_git_blob": "59fb7ceb8154962923ec9962089ce017d76c31c3",
+      "sha256": "723e1cd632fd4d44be971129e38fc57641fa012c8961a89d4931c5892869c00d",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/USB/USBUVCUART/uvc_capture.v",
+      "expected_git_blob": "aa746b08a459b455326bf07b4f5bc4cdfaa86392",
+      "actual_git_blob": "aa746b08a459b455326bf07b4f5bc4cdfaa86392",
+      "sha256": "ce4dd9c1e2fe98d11784e481a7d106baecc7fac7824a5ac4b0b917c6d52cb8dd",
+      "match": true
+    },
+    {
+      "path": "fpga/esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+      "expected_git_blob": "a7873cda612cf8adaf297bca17f6b96366e85f1b",
+      "actual_git_blob": "a7873cda612cf8adaf297bca17f6b96366e85f1b",
+      "sha256": "1b82de2ab315e06ab4d2d328edded137781fc4f008674b7aaafcb70ac5149d4d",
+      "match": true
+    }
+  ]
+}
