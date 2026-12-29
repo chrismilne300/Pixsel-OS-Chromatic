@@ -1,0 +1,997 @@
+{
+  "scope": "Actual stock overlay controller, modeled file-open state and SD wire, every cart effect intercepted; no hardware I/O",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "55bec4ef41abd1f8bc6785516a1781811fe7598a1d1843b459a4aaa5f613e19d",
+  "cases": 16,
+  "fixture_wrong_crc16_sectors": 64,
+  "results": [
+    {
+      "model": 2,
+      "case": "success",
+      "file_sector_count": 64,
+      "stop_pc": "0x4b34",
+      "status": 0,
+      "executed_steps": 226698,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 56
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 48
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 40
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 32
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 24
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 16
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 8
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 32768,
+      "restore_bytes": 30721,
+      "staging_sha256": "25ef7c845a9d24a0f5bdcd43ab532aa2750b04bc03fa9b7595261d87c1bcf123",
+      "restore_sha256": "5233189c7228b4c6db5529fae972a84c2c8eb7ff33f7b5caef8deccdc5828809",
+      "final_file_remaining": 0,
+      "final_cursor": 70240,
+      "blocked_cart_selector_writes": 95,
+      "blocked_window_writes": 32768,
+      "blocked_distinct_logical_addresses": 30722,
+      "blocked_all_external_store_attempts": 63596,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 30721,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "missing",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 0,
+      "executed_steps": 21,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 0,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 0,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 0,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "open_fault",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 211,
+      "executed_steps": 25,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 0,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 0,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 0,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "short",
+      "file_sector_count": 63,
+      "stop_pc": "0xc200",
+      "status": 243,
+      "executed_steps": 90499,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 63
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 55
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 47
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 39
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 31
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 23
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 15
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 7
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 28672,
+      "restore_bytes": 0,
+      "staging_sha256": "48725e1005ff7def72defce98d0802fa1e108f90f5179818799eb650f66d490e",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 7,
+      "final_cursor": 70232,
+      "blocked_cart_selector_writes": 82,
+      "blocked_window_writes": 28672,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 28766,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "short",
+      "file_sector_count": 7,
+      "stop_pc": "0xc200",
+      "status": 243,
+      "executed_steps": 95,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 7
+        }
+      ],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 7,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 6,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 6,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "bad_command",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 210,
+      "executed_steps": 727,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 1
+        }
+      ],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 56,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 10,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 21,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 2,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "excess",
+      "file_sector_count": 65,
+      "stop_pc": "0x4b34",
+      "status": 0,
+      "executed_steps": 226698,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 65
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 57
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 49
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 41
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 33
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 25
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 17
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 9
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 32768,
+      "restore_bytes": 30721,
+      "staging_sha256": "25ef7c845a9d24a0f5bdcd43ab532aa2750b04bc03fa9b7595261d87c1bcf123",
+      "restore_sha256": "5233189c7228b4c6db5529fae972a84c2c8eb7ff33f7b5caef8deccdc5828809",
+      "final_file_remaining": 1,
+      "final_cursor": 70240,
+      "blocked_cart_selector_writes": 95,
+      "blocked_window_writes": 32768,
+      "blocked_distinct_logical_addresses": 30722,
+      "blocked_all_external_store_attempts": 63596,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 30721,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "case": "token_timeout",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 211,
+      "executed_steps": 360946,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 56
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 48
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 10240,
+      "restore_bytes": 0,
+      "staging_sha256": "a400e1d95341c53ca44918da5e4277ab226af76125175e9171de7725c5115aff",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 40,
+      "final_cursor": 70200,
+      "blocked_cart_selector_writes": 38,
+      "blocked_window_writes": 10240,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 10291,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 4,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "success",
+      "file_sector_count": 64,
+      "stop_pc": "0x4b34",
+      "status": 0,
+      "executed_steps": 226698,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 56
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 48
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 40
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 32
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 24
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 16
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 8
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 32768,
+      "restore_bytes": 30721,
+      "staging_sha256": "25ef7c845a9d24a0f5bdcd43ab532aa2750b04bc03fa9b7595261d87c1bcf123",
+      "restore_sha256": "5233189c7228b4c6db5529fae972a84c2c8eb7ff33f7b5caef8deccdc5828809",
+      "final_file_remaining": 0,
+      "final_cursor": 70240,
+      "blocked_cart_selector_writes": 95,
+      "blocked_window_writes": 32768,
+      "blocked_distinct_logical_addresses": 30722,
+      "blocked_all_external_store_attempts": 63596,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 30721,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "missing",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 0,
+      "executed_steps": 21,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 0,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 0,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 0,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "open_fault",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 211,
+      "executed_steps": 25,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 0,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 0,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 0,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "short",
+      "file_sector_count": 63,
+      "stop_pc": "0xc200",
+      "status": 243,
+      "executed_steps": 90499,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 63
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 55
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 47
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 39
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 31
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 23
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 15
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 7
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 28672,
+      "restore_bytes": 0,
+      "staging_sha256": "48725e1005ff7def72defce98d0802fa1e108f90f5179818799eb650f66d490e",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 7,
+      "final_cursor": 70232,
+      "blocked_cart_selector_writes": 82,
+      "blocked_window_writes": 28672,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 28766,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "short",
+      "file_sector_count": 7,
+      "stop_pc": "0xc200",
+      "status": 243,
+      "executed_steps": 95,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 7
+        }
+      ],
+      "sd_commands": [],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 7,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 6,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 0,
+      "blocked_all_external_store_attempts": 6,
+      "blocked_command_data_stores": 0,
+      "blocked_shadow_stores": 0,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "bad_command",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 210,
+      "executed_steps": 727,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 1
+        }
+      ],
+      "staging_bytes": 0,
+      "restore_bytes": 0,
+      "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 56,
+      "final_cursor": 4294967295,
+      "blocked_cart_selector_writes": 10,
+      "blocked_window_writes": 0,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 21,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 2,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "excess",
+      "file_sector_count": 65,
+      "stop_pc": "0x4b34",
+      "status": 0,
+      "executed_steps": 226698,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 65
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 57
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 49
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 11,
+          "file_remaining": 41
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 12,
+          "file_remaining": 33
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 13,
+          "file_remaining": 25
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 14,
+          "file_remaining": 17
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 15,
+          "file_remaining": 9
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 32768,
+      "restore_bytes": 30721,
+      "staging_sha256": "25ef7c845a9d24a0f5bdcd43ab532aa2750b04bc03fa9b7595261d87c1bcf123",
+      "restore_sha256": "5233189c7228b4c6db5529fae972a84c2c8eb7ff33f7b5caef8deccdc5828809",
+      "final_file_remaining": 1,
+      "final_cursor": 70240,
+      "blocked_cart_selector_writes": 95,
+      "blocked_window_writes": 32768,
+      "blocked_distinct_logical_addresses": 30722,
+      "blocked_all_external_store_attempts": 63596,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 3,
+      "blocked_restore_stores": 30721,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "case": "token_timeout",
+      "file_sector_count": 64,
+      "stop_pc": "0xc200",
+      "status": 211,
+      "executed_steps": 360946,
+      "open": [
+        {
+          "mode": 0,
+          "path": "/EDGB/GBOS    GB"
+        }
+      ],
+      "read_chunks": [
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 8,
+          "file_remaining": 64
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 9,
+          "file_remaining": 56
+        },
+        {
+          "dest": 40960,
+          "count": 8,
+          "mode": 1,
+          "bank": 10,
+          "file_remaining": 48
+        }
+      ],
+      "sd_commands": [
+        {
+          "cmd": 82,
+          "arg": 70176,
+          "ret": 4724,
+          "tx": "ff5200011220ffffff",
+          "rx": 1,
+          "result": 0
+        }
+      ],
+      "staging_bytes": 10240,
+      "restore_bytes": 0,
+      "staging_sha256": "a400e1d95341c53ca44918da5e4277ab226af76125175e9171de7725c5115aff",
+      "restore_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_file_remaining": 40,
+      "final_cursor": 70200,
+      "blocked_cart_selector_writes": 38,
+      "blocked_window_writes": 10240,
+      "blocked_distinct_logical_addresses": 1,
+      "blocked_all_external_store_attempts": 10291,
+      "blocked_command_data_stores": 9,
+      "blocked_shadow_stores": 4,
+      "blocked_restore_stores": 0,
+      "physical_access": false
+    }
+  ]
+}
