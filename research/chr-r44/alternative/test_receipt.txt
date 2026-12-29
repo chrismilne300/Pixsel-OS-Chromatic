@@ -1,0 +1,17 @@
+test_bounds_and_count (test_visual_catalogue.TestVisual.test_bounds_and_count) ... ok
+test_duplicate_rejected (test_visual_catalogue.TestVisual.test_duplicate_rejected) ... ok
+test_extension_requires_complete_and_safe (test_visual_catalogue.TestVisual.test_extension_requires_complete_and_safe) ... ok
+test_low_and_nonfinite_confidence (test_visual_catalogue.TestVisual.test_low_and_nonfinite_confidence) ... ok
+test_mismatched_frame_labels (test_visual_catalogue.TestVisual.test_mismatched_frame_labels) ... ok
+test_partial_and_unsupported_frame (test_visual_catalogue.TestVisual.test_partial_and_unsupported_frame) ... ok
+test_real_ocr_double_saved_frame (test_visual_catalogue.TestVisual.test_real_ocr_double_saved_frame) ... ok
+test_real_ocr_native_saved_frame (test_visual_catalogue.TestVisual.test_real_ocr_native_saved_frame) ... ok
+test_regular_frame_symlink_and_fifo (test_visual_catalogue.TestVisual.test_regular_frame_symlink_and_fifo) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.002s
+
+OK
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16
+Pillow 13.0.0
+tesseract 5.5.0
