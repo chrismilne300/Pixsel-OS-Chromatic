@@ -1,0 +1,63 @@
+{
+  "cases": 13,
+  "results": [
+    {
+      "case": "45 real-ROM payload filenames",
+      "count": 45
+    },
+    {
+      "case": "nested full LFN",
+      "name": "Pixsel OS R37C original research cartridge diagnostic.gb"
+    },
+    {
+      "case": "original ROM readback",
+      "path": "PXR36C.GB",
+      "sha256": "b1524504907ebf8539d3a8fa268a40212b8e1257d3f2e1bac683d5a190706c59",
+      "bytes": 32768
+    },
+    {
+      "case": "original ROM readback",
+      "path": "GB/Pixsel test copy 044.gb",
+      "sha256": "b1524504907ebf8539d3a8fa268a40212b8e1257d3f2e1bac683d5a190706c59",
+      "bytes": 32768
+    },
+    {
+      "case": "original ROM readback",
+      "path": "ROM Hacks/Research Builds/Pixsel OS R37C original research cartridge diagnostic.gb",
+      "sha256": "a9f121c8b4d59adff8fd3659468a0fc0da2cf1e7d51669d3b3aeceeeed22acf7",
+      "bytes": 32768
+    },
+    {
+      "case": "all populated fixture sectors unchanged",
+      "sha256": "6755525dd989dcac961aedfc1ff8af490d8fd2008409fc2f959c6c67ee59bd0f"
+    },
+    {
+      "case": "wire CRC failure terminal"
+    },
+    {
+      "case": "absent media refused"
+    },
+    {
+      "case": "mid-read epoch swap refused"
+    },
+    {
+      "case": "duplicate"
+    },
+    {
+      "case": "ancestor"
+    },
+    {
+      "case": "mirror"
+    },
+    {
+      "case": "rename"
+    }
+  ],
+  "fixture_disk_bytes": 8053063680,
+  "partition_start": 64,
+  "cluster_bytes": 4096,
+  "http_calls": 39,
+  "sector_exchanges": 706,
+  "physical_io": false,
+  "real_network": false
+}
