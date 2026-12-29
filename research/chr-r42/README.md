@@ -16,8 +16,11 @@ The R42 C adapter consumes sector callbacks, mounts FAT32, lists root ROM entrie
 The integration test supplies an in-process mock HTTP endpoint backed by this C reader and synthetic actual FAT sectors. Exact upstream WifiTarget via new read-only Pixsel Link guard pairs, selects fixture media, queries listing of root and GB, reads selected file, verifies CRC+size and compares SHA256 to original bytes. Proposed media ID/epoch guards are new Pixsel extension, not implemented in Magic Trick beta40 stock server. No sockets, no physical media. Fixture ROM-named payload bytes are synthetic, not runnable games or user's ROMs.
 
 ## Executed checks
+
+83 host checks across six suites, not 83 hardware tests.
 | Suite | Result | Evidence |
 |---|---|---|
+| Magic Trick cart transport source/contract | 5/5 | transport/test_contract.log |
 | Kaico pinned receipt/mutation gate | 18/18 | kaico/test_trace_gate.log |
 | FAT32 C reader + file image | 10/10 | image/receipt.json |
 | Pixsel Link exact upstream client fixture | 27/27 | link/host-test.log |
@@ -36,6 +39,6 @@ python link_image_test.py ../link /path/to/pinned/magic-trick/installer/library.
 See kaico/README.md and link/REPORT.md for other reproducible checks.
 
 ## Physical gate and proposed first real diagnostic
-Stock Kaico menu already lists files in user photos; Pixsel R36C displays cache only. R17P ordinary entry remains inconclusive; D3 on 4 GB card not diagnosed. Existing 8 GB card works in stock. R37/R34 prior modeled traces show selector 7 normal game versus 2 SD mode; even stock read attempts use cartridge-window stores. The FPGA's generic Magic Trick cartridge read is not Kaico SD sector read. It uses incrementing cart addresses and overloaded commands; do not send arbitrary command values, mapper writes or cart exit operations as a read-only diagnostic. Both MCU direct SD and cartridge interfaces must remain distinct. No automatic mode switch or manual register probe authorized.
+Stock Kaico menu already lists files in user photos; Pixsel R36C displays cache only. R17P ordinary entry remains inconclusive; D3 on 4 GB card not diagnosed. Existing 8 GB card works in stock. R37/R34 prior modeled traces show selector 7 normal game versus 2 SD mode; even stock read attempts use cartridge-window stores. The FPGA's generic Magic Trick cartridge read is not Kaico SD sector read. See transport/README.md for five verified source blobs, exact line references and restricted host contract. It uses incrementing cart addresses and overloaded commands; do not send arbitrary command values, mapper writes or cart exit operations as a read-only diagnostic. Both MCU direct SD and cartridge interfaces must remain distinct. No automatic mode switch or manual register probe authorized.
 
 Next: recover/authenticate matching original Kaico OS entry and decode, qualify recovery-safe sector-read transaction and exact media identity. Only then on a backed-up sacrificial card, compare one independently captured known sector to its PC image; read a fresh small directory containing uniquely named original homebrew, independently compare size/hash, repeat following a PC-side name change and cold start, with absent-card negative case. No user action requested now. Wireless bridge, live Android Wi-Fi client, box art/name metadata and physical upload remain future; don't advertise a cache or internal SD listing as actual Kaico access. No write capability is exposed.
