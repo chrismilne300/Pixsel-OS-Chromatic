@@ -1,0 +1,158 @@
+{
+  "cases": 26,
+  "results": [
+    {
+      "case": "PXR36C original upload",
+      "receipt": {
+        "bytes": 32768,
+        "crc32": "ccd2cd34",
+        "sha256": "b1524504907ebf8539d3a8fa268a40212b8e1257d3f2e1bac683d5a190706c59",
+        "media_id": "r44-cd70172d50e943d9b1354459fa59ff42",
+        "epoch": 1,
+        "verified": true
+      },
+      "requests": 15,
+      "chunks": 16,
+      "commits": 1
+    },
+    {
+      "case": "PXR37C original long filename",
+      "receipt": {
+        "bytes": 32768,
+        "crc32": "0844194f",
+        "sha256": "a9f121c8b4d59adff8fd3659468a0fc0da2cf1e7d51669d3b3aeceeeed22acf7",
+        "media_id": "r44-ee99c2e0b8a54771a0723ddd7fd7982d",
+        "epoch": 1,
+        "verified": true
+      },
+      "requests": 15,
+      "chunks": 16,
+      "commits": 1
+    },
+    {
+      "case": "existing exact",
+      "writes": 0
+    },
+    {
+      "case": "existing casefold",
+      "writes": 0
+    },
+    {
+      "case": "traversal",
+      "writes": 0
+    },
+    {
+      "case": "unexpected directory",
+      "writes": 0
+    },
+    {
+      "case": "save extension",
+      "writes": 0
+    },
+    {
+      "case": "empty ROM",
+      "writes": 0
+    },
+    {
+      "case": "hidden staging target",
+      "writes": 0
+    },
+    {
+      "case": "cancel",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "timeout",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "write_error",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "short",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "epoch",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "absent",
+      "chunks": 1,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "collision_at_commit",
+      "chunks": 16,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "case_collision_at_commit",
+      "chunks": 16,
+      "commits": 0,
+      "staging_files": 0
+    },
+    {
+      "case": "lost_ack",
+      "chunks": 16,
+      "commits": 1,
+      "staging_files": 0
+    },
+    {
+      "case": "bad_ack",
+      "chunks": 16,
+      "commits": 1,
+      "staging_files": 0
+    },
+    {
+      "case": "bad_readback",
+      "chunks": 16,
+      "commits": 1,
+      "staging_files": 0
+    },
+    {
+      "case": "epoch_after_commit",
+      "chunks": 16,
+      "commits": 1,
+      "staging_files": 0
+    },
+    {
+      "case": "id_after_commit",
+      "chunks": 16,
+      "commits": 1,
+      "staging_files": 0
+    },
+    {
+      "case": "stale before upload",
+      "writes": 0
+    },
+    {
+      "case": "changed media ID before upload",
+      "writes": 0
+    },
+    {
+      "case": "unapproved direct PUT blocked",
+      "writes": 0
+    },
+    {
+      "case": "arbitrary backend refused",
+      "writes": 0
+    }
+  ],
+  "physical_io": false,
+  "real_network": false,
+  "original_rom_inputs": 2
+}
