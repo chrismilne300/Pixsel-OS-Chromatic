@@ -1,0 +1,21 @@
+{
+  "scope": "retrospective validation of pinned modeled receipts, no rerun of native CPU",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "entry_cases": 8,
+  "entry_path_physical_qualified": false,
+  "normal_mode_sd_allowed": false,
+  "modeled_single_reads": 30,
+  "modeled_successful_single_reads": 6,
+  "modeled_lifecycle": {
+    "calls": 58,
+    "command_attempts": 38,
+    "successful_reads": 18,
+    "terminal_failures": 18,
+    "sticky_refusals": 18,
+    "blocked_attempts": 734
+  },
+  "physical_access": false,
+  "physical_read_allowed": false,
+  "physical_write_allowed": false,
+  "rom_emitted": false
+}
