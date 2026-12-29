@@ -1,0 +1,20 @@
+verified cart_bulk.c 750de0021ed06955f024bdeb113867832241decf
+verified cart_bulk.h 2feef686aec26ea6f39d25ba880142be9de36eec
+compiled exact pinned C validation functions with isolated host shim
+test_coherent_old_frame_remains_valid_no_media_identity (__main__.Cases.test_coherent_old_frame_remains_valid_no_media_identity) ... ok
+test_corrupt_crc_field (__main__.Cases.test_corrupt_crc_field) ... ok
+test_corrupt_payload_first_and_last (__main__.Cases.test_corrupt_payload_first_and_last) ... ok
+test_expected_crc (__main__.Cases.test_expected_crc) ... ok
+test_truncated_or_padded (__main__.Cases.test_truncated_or_padded) ... ok
+test_valid (__main__.Cases.test_valid) ... ok
+test_virtual_metadata_only (__main__.Cases.test_virtual_metadata_only) ... ok
+test_wrong_expected_crc (__main__.Cases.test_wrong_expected_crc) ... ok
+test_wrong_length_field (__main__.Cases.test_wrong_length_field) ... ok
+test_wrong_magic_version_status (__main__.Cases.test_wrong_magic_version_status) ... ok
+test_wrong_seq_high (__main__.Cases.test_wrong_seq_high) ... ok
+test_wrong_sequence (__main__.Cases.test_wrong_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
