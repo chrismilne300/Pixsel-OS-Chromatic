@@ -1,0 +1,87 @@
+{
+  "cases": 10,
+  "results": [
+    {
+      "case": "root_fragmented_and_nested",
+      "rows": [
+        [
+          "ALPHA.GB",
+          32768,
+          10
+        ],
+        [
+          "Pixsel Lab Demo.gbc",
+          32768,
+          30
+        ]
+      ],
+      "nested": [
+        [
+          "MILO.GBC",
+          32769,
+          60
+        ]
+      ],
+      "files": {
+        "ALPHA.GB": {
+          "bytes": 32768,
+          "crc32": "2d7cc081",
+          "sha256": "fcf5c4ef3de6dd98be71e0e41cc319ae36ffc781ae96bbb966f38f62b9fb2014"
+        },
+        "Pixsel Lab Demo.gbc": {
+          "bytes": 32768,
+          "crc32": "b5dfa11b",
+          "sha256": "95de212925ef025270b4f16877f1c29428a7b8436d359f18b11d5f2735b4c806"
+        },
+        "GB/MILO.GBC": {
+          "bytes": 32769,
+          "crc32": "41de54b0",
+          "sha256": "ac7a212af6731f89cdf43a757ac8572bf3515edef38d945a13c4f3c7d9fa20a1"
+        }
+      },
+      "reads": 274
+    },
+    {
+      "case": "image_unchanged",
+      "sha256": "05ef90e99f9da7823fee40c4cbe69ba58f1daad0e4ebd8835eaccc91866a0dea"
+    },
+    {
+      "case": "bad_bpb",
+      "reads": 2,
+      "mount": false
+    },
+    {
+      "case": "early_eoc",
+      "reads": 17,
+      "mount": true
+    },
+    {
+      "case": "mirror",
+      "reads": 17,
+      "mount": true
+    },
+    {
+      "case": "crosslink",
+      "reads": 19,
+      "mount": true
+    },
+    {
+      "case": "new_name",
+      "reads": 95,
+      "mount": true
+    },
+    {
+      "case": "mid_file_fault_latches",
+      "reads": 35
+    },
+    {
+      "case": "invalid_and_missing_folder_refused"
+    },
+    {
+      "case": "absent_media_refused"
+    }
+  ],
+  "physical_io": false,
+  "write_backend": false,
+  "snapshot_only": true
+}
