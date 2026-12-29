@@ -1,0 +1,27 @@
+PASS PXR36C original upload
+PASS PXR37C original long filename
+PASS existing exact
+PASS existing casefold
+PASS traversal
+PASS unexpected directory
+PASS save extension
+PASS empty ROM
+PASS hidden staging target
+PASS cancel
+PASS timeout
+PASS write_error
+PASS short
+PASS epoch
+PASS absent
+PASS collision_at_commit
+PASS case_collision_at_commit
+PASS lost_ack
+PASS bad_ack
+PASS bad_readback
+PASS epoch_after_commit
+PASS id_after_commit
+PASS stale before upload
+PASS changed media ID before upload
+PASS unapproved direct PUT blocked
+PASS arbitrary backend refused
+TOTAL 26
