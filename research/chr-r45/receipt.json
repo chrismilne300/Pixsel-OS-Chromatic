@@ -1,0 +1,2630 @@
+{
+  "mode": "exact captured ROM native CPU emulation; synthetic status and data",
+  "physical_access": false,
+  "rom_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "emulator_sha256": "55bec4ef41abd1f8bc6785516a1781811fe7598a1d1843b459a4aaa5f613e19d",
+  "results": [
+    {
+      "model": 2,
+      "lba": 0,
+      "fault": null,
+      "status": 0,
+      "cursor": 1,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 0,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 0,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 1,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": null,
+      "status": 0,
+      "cursor": 12346,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "fddd68d93d2dd76d07d7dd1d5291e708e0f44a3fcae1a83b51c84967357761d4",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 12345,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 12346,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 305419896,
+      "fault": null,
+      "status": 0,
+      "cursor": 305419897,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "4575639f05ff88746552d8b22a511b10d8041b34dff8006c5655e05da5424c7e",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 305419896,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 2,
+      "lba": 305419896,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 305419897,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 0,
+      "fault": null,
+      "status": 0,
+      "cursor": 1,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "bd7f86fe64d3e62c5a4f664267563d57995661dc2029bd67eff9ee7c6272f869",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 0,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 0,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 1,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 0,
+          "ret": 4724,
+          "tx": "ff5200000000ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": null,
+      "status": 0,
+      "cursor": 12346,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "fddd68d93d2dd76d07d7dd1d5291e708e0f44a3fcae1a83b51c84967357761d4",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 12345,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 12346,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 12345,
+          "ret": 4724,
+          "tx": "ff5200003039ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "00",
+          "03cd"
+        ],
+        [
+          "be00",
+          "30",
+          "03cd"
+        ],
+        [
+          "be00",
+          "39",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 305419896,
+      "fault": null,
+      "status": 0,
+      "cursor": 305419897,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "4575639f05ff88746552d8b22a511b10d8041b34dff8006c5655e05da5424c7e",
+      "copy_writes": 512,
+      "stream_reads": 515,
+      "steps": 2181,
+      "blocked_by_address": {
+        "0213": 3,
+        "bf00": 5,
+        "bf80": 5,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 330,
+      "copy_pc": {
+        "0444": 256,
+        "0446": 256
+      },
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 1,
+        "be00@0443": 256,
+        "be00@0445": 256,
+        "be00@044a": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 305419896,
+      "fault": "bad_status",
+      "status": 210,
+      "cursor": 4294967295,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 1
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 0,
+      "steps": 520,
+      "blocked_by_address": {
+        "0213": 2,
+        "bf00": 2,
+        "bf80": 2,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 209,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    },
+    {
+      "model": 517,
+      "lba": 305419896,
+      "fault": "token_timeout",
+      "status": 211,
+      "cursor": 305419897,
+      "commands": [
+        {
+          "command": 82,
+          "arg": 305419896,
+          "ret": 4724,
+          "tx": "ff5212345678ffffff",
+          "rx": 1,
+          "ready": 0,
+          "last_ready": 0,
+          "status": 0
+        }
+      ],
+      "payload_sha256": "a863e21577e54cd763729803a621804da4b5030afa35bcf879ea3b3413488a66",
+      "copy_writes": 0,
+      "stream_reads": 65537,
+      "steps": 328844,
+      "blocked_by_address": {
+        "0213": 4,
+        "bf00": 6,
+        "bf80": 6,
+        "be00": 9
+      },
+      "effective_cart_writes": 0,
+      "stack_balanced": true,
+      "guards": true,
+      "distinct_pc": 328,
+      "copy_pc": {},
+      "bus_read_sites": {
+        "be00@03c5": 1,
+        "be00@043f": 1,
+        "be00@041e": 65536
+      },
+      "external_store_trace": [
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "52",
+          "03cd"
+        ],
+        [
+          "be00",
+          "12",
+          "03cd"
+        ],
+        [
+          "be00",
+          "34",
+          "03cd"
+        ],
+        [
+          "be00",
+          "56",
+          "03cd"
+        ],
+        [
+          "be00",
+          "78",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03cd"
+        ],
+        [
+          "be00",
+          "ff",
+          "03c2"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ],
+        [
+          "0213",
+          "00",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "00",
+          "03f4"
+        ],
+        [
+          "bf00",
+          "02",
+          "0402"
+        ],
+        [
+          "bf80",
+          "04",
+          "040a"
+        ],
+        [
+          "bf00",
+          "02",
+          "0410"
+        ],
+        [
+          "bf80",
+          "00",
+          "0416"
+        ],
+        [
+          "0213",
+          "02",
+          "03e9"
+        ],
+        [
+          "bf00",
+          "02",
+          "03ee"
+        ],
+        [
+          "bf80",
+          "02",
+          "03f4"
+        ]
+      ]
+    }
+  ]
+}
