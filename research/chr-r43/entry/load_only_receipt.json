@@ -1,0 +1,492 @@
+{
+  "scope": "Exact CPU dispatch and load prefix, modeled subroutine calls, stop before erase or handoff; never physical I/O",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "55bec4ef41abd1f8bc6785516a1781811fe7598a1d1843b459a4aaa5f613e19d",
+  "cases": 22,
+  "results": [
+    {
+      "model": 2,
+      "choice": 0,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "handoff",
+      "stop_pc": "54f9",
+      "steps": 72,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "start_handoff"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 0,
+      "phase": "dispatch",
+      "injected_error": 211,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 75,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 1,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 76,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 1,
+      "phase": "dispatch",
+      "injected_error": 211,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 76,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 255,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 66,
+      "calls": [
+        "menu_choice"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 0,
+      "phase": "erase",
+      "injected_error": 0,
+      "stop": "erase",
+      "stop_pc": "022e",
+      "steps": 300,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df",
+        "intercept_6bb4",
+        "intercept_084c",
+        "erase_entry"
+      ],
+      "erase_arguments": [
+        0,
+        0,
+        1
+      ],
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 0,
+      "phase": "read_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 242,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 0,
+      "phase": "open_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 256,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 1,
+      "phase": "erase",
+      "injected_error": 0,
+      "stop": "erase",
+      "stop_pc": "022e",
+      "steps": 304,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df",
+        "intercept_6bb4",
+        "intercept_084c",
+        "erase_entry"
+      ],
+      "erase_arguments": [
+        0,
+        0,
+        1
+      ],
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 1,
+      "phase": "read_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 243,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "choice": 1,
+      "phase": "open_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 257,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 0,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "handoff",
+      "stop_pc": "54f9",
+      "steps": 72,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "start_handoff"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 0,
+      "phase": "dispatch",
+      "injected_error": 211,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 75,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 1,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 76,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 1,
+      "phase": "dispatch",
+      "injected_error": 211,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 76,
+      "calls": [
+        "menu_choice",
+        "load_entry"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 255,
+      "phase": "dispatch",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 66,
+      "calls": [
+        "menu_choice"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 0,
+      "phase": "erase",
+      "injected_error": 0,
+      "stop": "erase",
+      "stop_pc": "022e",
+      "steps": 300,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df",
+        "intercept_6bb4",
+        "intercept_084c",
+        "erase_entry"
+      ],
+      "erase_arguments": [
+        0,
+        0,
+        1
+      ],
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 0,
+      "phase": "read_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 242,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 0,
+      "phase": "open_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 256,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 1,
+      "phase": "erase",
+      "injected_error": 0,
+      "stop": "erase",
+      "stop_pc": "022e",
+      "steps": 304,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df",
+        "intercept_6bb4",
+        "intercept_084c",
+        "erase_entry"
+      ],
+      "erase_arguments": [
+        0,
+        0,
+        1
+      ],
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 1,
+      "phase": "read_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 243,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "choice": 1,
+      "phase": "open_error",
+      "injected_error": 0,
+      "stop": "return",
+      "stop_pc": "c050",
+      "steps": 257,
+      "calls": [
+        "menu_choice",
+        "load_entry",
+        "intercept_73f8",
+        "intercept_72b8",
+        "intercept_6bb4",
+        "intercept_6bb4",
+        "intercept_084c",
+        "intercept_4cc4",
+        "intercept_5f88",
+        "intercept_4d02",
+        "intercept_20df"
+      ],
+      "erase_arguments": null,
+      "attempted_external_stores": 0,
+      "physical_access": false
+    }
+  ]
+}
