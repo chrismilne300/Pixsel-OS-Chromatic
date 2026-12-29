@@ -1,0 +1,133 @@
+{
+  "source_blobs_verified": {
+    "esp32t/src/rtl/EMU/CORE/gb.v": "61144f4c58fa9d0fb19768df2c07521cad2612c6",
+    "esp32t/src/rtl/EMU/cart.v": "9bfa448fa3349483c3221de879b302542c9b9638",
+    "esp32t/src/rtl/EMU/cartridge_interface.v": "3c57ff59b16706f2a5bf4474582ebc7b3d554170",
+    "esp32t/src/rtl/EMU/emu_system_top.v": "b3fee7b3846925cdda9ce206aa99cbfdd52f45f2",
+    "esp32t/src/top.v": "fa60189ec47c85caad67815f07bdb326cfab59cf"
+  },
+  "cpu_addresses_tested": 65536,
+  "category_counts": {
+    "nCS=1,cart_sel=True": 32768,
+    "nCS=1,cart_sel=False": 8704,
+    "nCS=0,cart_sel=True": 8192,
+    "nCS=0,cart_sel=False": 15872
+  },
+  "representative_cases": {
+    "0213": {
+      "A": 531,
+      "nCS": 1,
+      "cart_sel": true,
+      "rom": true,
+      "cram": false,
+      "wram": false
+    },
+    "1283": {
+      "A": 4739,
+      "nCS": 1,
+      "cart_sel": true,
+      "rom": true,
+      "cram": false,
+      "wram": false
+    },
+    "4B79": {
+      "A": 19321,
+      "nCS": 1,
+      "cart_sel": true,
+      "rom": true,
+      "cram": false,
+      "wram": false
+    },
+    "8000": {
+      "A": 32768,
+      "nCS": 1,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": false
+    },
+    "9FFF": {
+      "A": 40959,
+      "nCS": 1,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": false
+    },
+    "A000": {
+      "A": 40960,
+      "nCS": 0,
+      "cart_sel": true,
+      "rom": false,
+      "cram": true,
+      "wram": false
+    },
+    "BE00": {
+      "A": 48640,
+      "nCS": 0,
+      "cart_sel": true,
+      "rom": false,
+      "cram": true,
+      "wram": false
+    },
+    "BF00": {
+      "A": 48896,
+      "nCS": 0,
+      "cart_sel": true,
+      "rom": false,
+      "cram": true,
+      "wram": false
+    },
+    "BF80": {
+      "A": 49024,
+      "nCS": 0,
+      "cart_sel": true,
+      "rom": false,
+      "cram": true,
+      "wram": false
+    },
+    "BFFF": {
+      "A": 49151,
+      "nCS": 0,
+      "cart_sel": true,
+      "rom": false,
+      "cram": true,
+      "wram": false
+    },
+    "C000": {
+      "A": 49152,
+      "nCS": 0,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": true
+    },
+    "FDFF": {
+      "A": 65023,
+      "nCS": 0,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": true
+    },
+    "FE00": {
+      "A": 65024,
+      "nCS": 1,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": false
+    },
+    "FF01": {
+      "A": 65281,
+      "nCS": 1,
+      "cart_sel": false,
+      "rom": false,
+      "cram": false,
+      "wram": false
+    }
+  },
+  "reset_release_xclk_cycles": 18,
+  "model_only": true,
+  "physical_io": false
+}

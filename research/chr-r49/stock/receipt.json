@@ -1,0 +1,369 @@
+{
+  "scope": "exact stock CPU callback replay; settings source synthetic; dispatcher init and cache transport mocked; no cart effects forwarded",
+  "capture_sha256": "2c320166c84b4ae43b263da26b30e1429f817152ce5b9b4a1c77ce8f27e295cd",
+  "sameboy_sha256": "b4230b22d5e35db7640678cb3af239cf65e84b74a84e1258e8de49e598878245",
+  "cases": 24,
+  "native_steps": 105718,
+  "results": [
+    {
+      "model": 2,
+      "entry": "5DA5",
+      "synthetic_signature": "55aa",
+      "native_steps": 5682,
+      "stop_pc": "C050",
+      "settings_reads": 215,
+      "blocked_settings_writes": 0,
+      "blocked_selector_writes": 6,
+      "default_payload_sha256": null,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "5DA5",
+      "synthetic_signature": "5500",
+      "native_steps": 15502,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "5DA5",
+      "synthetic_signature": "00aa",
+      "native_steps": 15499,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "5DA5",
+      "synthetic_signature": "ffff",
+      "native_steps": 15499,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "5DA5",
+      "synthetic_signature": "55aa",
+      "native_steps": 5682,
+      "stop_pc": "C050",
+      "settings_reads": 215,
+      "blocked_settings_writes": 0,
+      "blocked_selector_writes": 6,
+      "default_payload_sha256": null,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "5DA5",
+      "synthetic_signature": "5500",
+      "native_steps": 15502,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "5DA5",
+      "synthetic_signature": "00aa",
+      "native_steps": 15499,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "5DA5",
+      "synthetic_signature": "ffff",
+      "native_steps": 15499,
+      "stop_pc": "5E22",
+      "settings_reads": 215,
+      "blocked_settings_writes": 215,
+      "blocked_selector_writes": 12,
+      "default_payload_sha256": "f012350b0ca5733b1b92295ad93c076116a12113fe24f13e422ca736965fbbc6",
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "4B34",
+      "mocked_menu_init_status": "00",
+      "stop_before": "08CD",
+      "native_steps": 12,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "4B34",
+      "mocked_menu_init_status": "C0",
+      "stop_before": "54F9",
+      "native_steps": 9,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "4B34",
+      "mocked_menu_init_status": "C1",
+      "stop_before": "6C50",
+      "native_steps": 14,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "4B34",
+      "mocked_menu_init_status": "D3",
+      "stop_before": "6C50",
+      "native_steps": 14,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "4B34",
+      "mocked_menu_init_status": "00",
+      "stop_before": "08CD",
+      "native_steps": 12,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "4B34",
+      "mocked_menu_init_status": "C0",
+      "stop_before": "54F9",
+      "native_steps": 9,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "4B34",
+      "mocked_menu_init_status": "C1",
+      "stop_before": "6C50",
+      "native_steps": 14,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "4B34",
+      "mocked_menu_init_status": "D3",
+      "stop_before": "6C50",
+      "native_steps": 14,
+      "intercepted_startup_calls": 1,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "1741",
+      "mocked_read_status": "00",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 0,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 104,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "1741",
+      "mocked_read_status": "D3",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 211,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 211,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 104,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "1797",
+      "mocked_read_status": "00",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 0,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 210,
+      "physical_access": false
+    },
+    {
+      "model": 2,
+      "entry": "1797",
+      "mocked_read_status": "D3",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 211,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 211,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 210,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "1741",
+      "mocked_read_status": "00",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 0,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 104,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "1741",
+      "mocked_read_status": "D3",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 211,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 211,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 104,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "1797",
+      "mocked_read_status": "00",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 0,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 210,
+      "physical_access": false
+    },
+    {
+      "model": 517,
+      "entry": "1797",
+      "mocked_read_status": "D3",
+      "requests": [
+        {
+          "lba": 64,
+          "result": 211,
+          "intercepted_reads": 1
+        },
+        {
+          "lba": 64,
+          "result": 0,
+          "intercepted_reads": 0
+        },
+        {
+          "lba": 65,
+          "result": 211,
+          "intercepted_reads": 1
+        }
+      ],
+      "native_steps": 210,
+      "physical_access": false
+    }
+  ]
+}
