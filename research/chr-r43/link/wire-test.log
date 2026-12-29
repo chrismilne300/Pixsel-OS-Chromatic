@@ -1,0 +1,67 @@
+PASS root and Unicode NDJSON
+PASS nested directory over quoted path
+PASS fragmented 32769-byte response, CRC and size
+PASS pinned Magic Trick query encoding
+PASS authentic empty
+PASS fresh no-cache listing
+PASS successful response streams closed
+PASS explicit close
+PASS closed wire sends no requests
+PASS explicit internal profile, no Kaico discovery
+PASS internal cannot masquerade as Kaico
+PASS physical capability rejected
+PASS absent media
+PASS media swap after binary read
+PASS CRC mismatch blocked by R42 gateway
+PASS oversized directory row before file request
+PASS zero file requests above declared size limit
+PASS direct wire call blocks save
+PASS save request never dispatched
+PASS direct traversal blocked
+PASS traversal never dispatched
+PASS unpaired surrogate path blocked
+PASS fabricated expected epoch denied
+PASS non-numeric pairing blocked
+PASS invalid pairing never dispatched
+PASS duplicate session token
+PASS unsupported session version
+PASS strict session fields
+PASS duplicate row key
+PASS boolean type confusion
+PASS floating integer refused
+PASS leading zero refused
+PASS negative size refused
+PASS size overflow refused
+PASS size above FAT32 limit
+PASS nonzero directory size
+PASS JSON trailing data
+PASS trailing comma
+PASS case-collision
+PASS invalid JSON surrogate
+PASS encoded control in file name
+PASS traversal in row name
+PASS noncanonical UTF-8 refused
+PASS duplicate media headers
+PASS duplicate media headers latches session
+PASS missing media header
+PASS missing media header latches session
+PASS mismatched media epoch
+PASS mismatched media epoch latches session
+PASS unexpected content encoding
+PASS unexpected content encoding latches session
+PASS duplicate length
+PASS duplicate length latches session
+PASS truncated body
+PASS truncated body latches session
+PASS extra bytes beyond length
+PASS extra bytes beyond length latches session
+PASS announced body exceeds limit
+PASS announced body exceeds limit latches session
+PASS stream exceeds limit with no header
+PASS stream exceeds limit with no header latches session
+PASS 404 not empty directory
+PASS 404 not empty directory latches session
+PASS redirect refused
+PASS redirect refused latches session
+PASS bounded chunked/no-length reply accepted
+PASS 66 checks; injected fixture streams only, no sockets/device/writes
