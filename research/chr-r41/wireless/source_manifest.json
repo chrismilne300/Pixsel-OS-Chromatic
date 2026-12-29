@@ -1,0 +1,189 @@
+{
+  "tag": "v1.0.0-beta.40",
+  "commit": "9dc18ecb9a589351354b14075f31cc36bcf046de",
+  "repository": "https://github.com/agentichunter-blip/magic-trick",
+  "license": "GPL-3.0, verify individual notices",
+  "hardware_tested": false,
+  "files": [
+    {
+      "path": "mcu/main/wifi_files.c",
+      "blob_sha": "40daa237af5d96ceffca80ee980c6154dd7ad004",
+      "bytes": 41633
+    },
+    {
+      "path": "mcu/main/wifi_file_store.c",
+      "blob_sha": "ee10c01f3be705e5a434d24104c688d2496a81a1",
+      "bytes": 3705
+    },
+    {
+      "path": "mcu/main/wifi_file_store.h",
+      "blob_sha": "01aa305de052172e0d7151688953c447542e9336",
+      "bytes": 874
+    },
+    {
+      "path": "mcu/main/wifi_network.c",
+      "blob_sha": "2312e24553df59f85c2e71ec2025807b082542bb",
+      "bytes": 10075
+    },
+    {
+      "path": "mcu/main/wifi_network.h",
+      "blob_sha": "a648dc108e9b80f59f77968e5a2fe037b582bbe5",
+      "bytes": 568
+    },
+    {
+      "path": "mcu/main/wifi_credentials.c",
+      "blob_sha": "a4305f5ec5048d19a9edfcf29b38ee02e6b83ec7",
+      "bytes": 2146
+    },
+    {
+      "path": "mcu/main/wifi_credentials.h",
+      "blob_sha": "78c828c3c025540c8753aa6554970f29292ac22f",
+      "bytes": 354
+    },
+    {
+      "path": "mcu/main/wifi_files.html",
+      "blob_sha": "3e21dffab2874177d5c892c21e16d9fb3840a761",
+      "bytes": 35797
+    },
+    {
+      "path": "mcu/main/sd_card.c",
+      "blob_sha": "745eb5d86560947f00c19486e0a0a70636701894",
+      "bytes": 17497
+    },
+    {
+      "path": "mcu/main/sd_card.h",
+      "blob_sha": "fc108b0579a47534c613aea56602ddad9ed87649",
+      "bytes": 1449
+    },
+    {
+      "path": "mcu/main/sd_list.c",
+      "blob_sha": "8496da0facf4832dca6bde83af021b88249a48fc",
+      "bytes": 2771
+    },
+    {
+      "path": "mcu/main/CMakeLists.txt",
+      "blob_sha": "ba1cf4f8b05c913164401832d4d2bc49472a7214",
+      "bytes": 1526
+    },
+    {
+      "path": "mcu/sdkconfig.wifi.defaults",
+      "blob_sha": "a357b1c1ce7d17b29f0a1e0cc9fef09f5aea092f",
+      "bytes": 1546
+    },
+    {
+      "path": "mcu/sdkconfig.defaults",
+      "blob_sha": "2fd669be8ce493d64f121855e018f95f7052a5c5",
+      "bytes": 1070
+    },
+    {
+      "path": "mcu/partitions.wifi.csv",
+      "blob_sha": "44f56a7a5341afff3ee362e78b86acbebe6ce25e",
+      "bytes": 158
+    },
+    {
+      "path": "mcu/tools/build_wifi.sh",
+      "blob_sha": "64a82bd59486f3bf388b4a741f36b5daa467ff8c",
+      "bytes": 1091
+    },
+    {
+      "path": "mcu/tests/host/CMakeLists.txt",
+      "blob_sha": "517423bfe9a231aadf7c0795d9e959c635cb5d7f",
+      "bytes": 18186
+    },
+    {
+      "path": "mcu/tests/host/wifi_file_store_test.c",
+      "blob_sha": "65eb637c3b4b9c3de8ad5b5faecaf24bafd506c0",
+      "bytes": 3058
+    },
+    {
+      "path": "mcu/tests/host/wifi_network_test.c",
+      "blob_sha": "9aa180e33c39c4d4c9226b786a7f28ef18ae71f4",
+      "bytes": 5631
+    },
+    {
+      "path": "mcu/tests/host/wifi_credentials_test.c",
+      "blob_sha": "0d278d5fb4b9b46552cce1c90ccb824c07f000f9",
+      "bytes": 1849
+    },
+    {
+      "path": "mcu/tests/host/wifi_http_test.c",
+      "blob_sha": "34c4fdfb31916317159a59abafbce874d9f21686",
+      "bytes": 11286
+    },
+    {
+      "path": "mcu/components/common/wifi_network_types.h",
+      "blob_sha": "5d2762d088664abb5dbb24526b78645232cfc0ac",
+      "bytes": 421
+    },
+    {
+      "path": "mcu/tests/host/stubs/esp_err.h",
+      "blob_sha": "01309adc3dd2f52f586cf3ae0448a084306bd8c0",
+      "bytes": 432
+    },
+    {
+      "path": "mcu/tests/host/stubs/esp_timer.h",
+      "blob_sha": "0416e2b5019c8580363736698d04bac9a9e51093",
+      "bytes": 67
+    },
+    {
+      "path": "mcu/tests/host/stubs/esp_random.h",
+      "blob_sha": "947267b9d9befb38b8efa34ab972679dbb4c7e7a",
+      "bytes": 60
+    },
+    {
+      "path": "mcu/tests/host/stubs/nvs.h",
+      "blob_sha": "d4464ee282156b9347fee6e2c5b92c10de7f5426",
+      "bytes": 837
+    },
+    {
+      "path": "mcu/tests/host/stubs/freertos/FreeRTOS.h",
+      "blob_sha": "10e7f5ced0088f0e88c4f34d5c0e25e2c6f69317",
+      "bytes": 691
+    },
+    {
+      "path": "mcu/tests/host/stubs/wifi/esp_event.h",
+      "blob_sha": "1c6ad1fd339c6e0408aaf472afcec116d6e45155",
+      "bytes": 686
+    },
+    {
+      "path": "mcu/tests/host/stubs/wifi/esp_netif.h",
+      "blob_sha": "1be03253ee4550963c2fcaa88c10b5dba3ddedaf",
+      "bytes": 594
+    },
+    {
+      "path": "mcu/tests/host/stubs/wifi/esp_wifi.h",
+      "blob_sha": "df37a398db62ec691b8aa5d85107d06fb47301bb",
+      "bytes": 1654
+    },
+    {
+      "path": "installer/library.py",
+      "blob_sha": "4fc52915ef4a624667d9b08b0eb717f54f165163",
+      "bytes": 52431
+    },
+    {
+      "path": "installer/README.md",
+      "blob_sha": "534d02acf3f62d16b06c3cedafbd99bef9dc38a7",
+      "bytes": 52194
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "bytes": 35149
+    },
+    {
+      "path": "SOURCE_SNAPSHOT.json",
+      "blob_sha": "a6ce27196b7e9aef22a1a27c4884e4008e9b430a",
+      "bytes": 625
+    },
+    {
+      "path": "docs/validation.md",
+      "blob_sha": "d2e4ef36e2b98e15c3cffcf7f7d3cd6763701d46",
+      "bytes": 2430
+    },
+    {
+      "path": "docs/building.md",
+      "blob_sha": "c43c35c01774e31272f16770b13964f97bfa73e3",
+      "bytes": 2883
+    }
+  ]
+}
