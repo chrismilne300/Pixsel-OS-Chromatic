@@ -1,0 +1,88 @@
+{
+  "source_commit": "01b403062f46e5758b095e417c506de19cb8c491",
+  "verified_blobs": [
+    {
+      "path": "research/chr-r40/source-and-evidence.tar.gz.b64",
+      "local": "source-and-evidence.tar.gz.b64",
+      "expected_sha": "dcd8df77113924fb0bb4b03a49ba904974660052",
+      "size": 52189,
+      "actual_git_blob_sha1": "dcd8df77113924fb0bb4b03a49ba904974660052",
+      "sha256": "dd1193b684e92698bf0f0b529164511679aa8ec53d08b60a8310458755960432"
+    },
+    {
+      "path": "research/chr-r43/transport/sector_bridge.py",
+      "local": "sector_bridge.py",
+      "expected_sha": "6da6a716dc4879a7c5a40c61a1504d946463b9e7",
+      "size": 6230,
+      "actual_git_blob_sha1": "6da6a716dc4879a7c5a40c61a1504d946463b9e7",
+      "sha256": "71f5f22edeba98cfeef71265b0f8311635241422c0ec37b4f6feacee336f8634"
+    },
+    {
+      "path": "research/chr-r43/integration/catalogue43.c",
+      "local": "catalogue43.c",
+      "expected_sha": "3fb066da3cacebc38fe7b55eeb53709fc2e3c9d7",
+      "size": 5290,
+      "actual_git_blob_sha1": "3fb066da3cacebc38fe7b55eeb53709fc2e3c9d7",
+      "sha256": "11af6bb1a7279b9985a9849fe6b3a9d64f4269bfc03b746cb4a89a57699772f6"
+    },
+    {
+      "path": "research/chr-r44/reference/snapshot_reader.py",
+      "local": "snapshot_reader.py",
+      "expected_sha": "770bb88cf5d742ecbff6ff300652eb83b8eb5051",
+      "size": 8558,
+      "actual_git_blob_sha1": "770bb88cf5d742ecbff6ff300652eb83b8eb5051",
+      "sha256": "5d03bb2c2c54846479172c26dc1d4748f725fb6d278b58870b09bc8de3edaf0f"
+    },
+    {
+      "path": "research/chr-r42/image/fixture_test.py",
+      "local": "fixture_test.py",
+      "expected_sha": "a605df62a063a1545d40b7899b216a5d175f8b15",
+      "size": 9012,
+      "actual_git_blob_sha1": "a605df62a063a1545d40b7899b216a5d175f8b15",
+      "sha256": "458fda694ffcf05849d30779220a73a81ca3442e5f79313c9c671415a458a6b8"
+    },
+    {
+      "path": "research/chr-r45/receipt.json",
+      "local": "receipt.json",
+      "expected_sha": "0037ebda59fee9784f14bba86f2640e777b6e309",
+      "size": 44313,
+      "actual_git_blob_sha1": "0037ebda59fee9784f14bba86f2640e777b6e309",
+      "sha256": "7f2a36e19f09a5d408877bdc7a390d7fa90e9594c5ed4aa242d5c64e8a9dd1de"
+    },
+    {
+      "path": "research/chr-r46/sector_gate.py",
+      "local": "sector_gate.py",
+      "expected_sha": "0a413d029c0fa2043d06e7de54d1d6dd37e0622c",
+      "size": 3090,
+      "actual_git_blob_sha1": "0a413d029c0fa2043d06e7de54d1d6dd37e0622c",
+      "sha256": "5cfcc38ef267166ccadee4f697ea46be013f89edc1e1c81b4712f3a31243a45e"
+    },
+    {
+      "path": "research/chr-r46/test_gate.py",
+      "local": "test_gate.py",
+      "expected_sha": "5556759f7b88b95cc6187419bfdc682efa2c7e73",
+      "size": 7032,
+      "actual_git_blob_sha1": "5556759f7b88b95cc6187419bfdc682efa2c7e73",
+      "sha256": "291afe1dbdc2d5c29a888b8d50434b4bd780dc0edfd09c1cf660ff4e978f4e80"
+    },
+    {
+      "path": "research/chr-r48/passive_spi.py",
+      "local": "passive_spi.py",
+      "expected_sha": "38345b17b499e64733916e8e4cb2918f3b6cb3d1",
+      "size": 7257,
+      "actual_git_blob_sha1": "38345b17b499e64733916e8e4cb2918f3b6cb3d1",
+      "sha256": "2f9b3fb2f503f3ec48dd154d1463ea332c641fd12e102ac1da3bdfa30ee3869b"
+    },
+    {
+      "path": "research/chr-r48/test_passive_spi.py",
+      "local": "test_passive_spi.py",
+      "expected_sha": "cbd20e6827a448345b5b6acef3b431b9d79bfa76",
+      "size": 4940,
+      "actual_git_blob_sha1": "cbd20e6827a448345b5b6acef3b431b9d79bfa76",
+      "sha256": "eb04b86c168035a69af8a7b0571c31d56c9b144dbc9a8ef9333a2fff65916c24"
+    }
+  ],
+  "r40_archive_sha256": "bfe9d41ead749542827f6b19b64cb4df32540e4fa0ea886f64aacab89f2479e1",
+  "catalogue_so_sha256": "0fbb1073da3511bf70d56f8521944c9ce9075eb81403681dbe00a4e19553bdfa",
+  "physical_io": false
+}
