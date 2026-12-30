@@ -1,0 +1,3 @@
+# R60 Windows qualification
+
+Source commit 701412d41de239bd296b5712293f39ae7e3e339b. GitHub Actions run 52780075883 job 163366430924, Windows Server 2025 Windows PowerShell, workflow success. Log confirms R01 SELFTEST PASS 18/18 and R02 SELFTEST PASS 16/16 (synthetic only, no device calls). Static/package checks passed locally; unchanged R01 source SHA256 ebb563bad903181ec52e8d2561779edf71002d0471ab2c34ecc97b45029fb931. R02 downloadable ZIP SHA256 8d49a4d0a11645a263759e91071f3cac7d6def686fc12508b750aa78e5618a9b, 9639 bytes; CRC/byte comparison passed. No physical R02 run, no Gowin synthesis, no new SD read. Owner R59 direct scan and normal boot are earlier manual evidence, not R02 evidence. USB03–08 still locked.
