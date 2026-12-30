@@ -1,0 +1,25 @@
+test_bad_request_crc_lengths_type (__main__.Tests.test_bad_request_crc_lengths_type) ... ok
+test_client_close_and_closed_server_reuse (__main__.Tests.test_client_close_and_closed_server_reuse) ... ok
+test_client_refuses_bad_lb_as_no_exchange (__main__.Tests.test_client_refuses_bad_lb_as_no_exchange) ... ok
+test_duplicate_request_refuses_without_second_provider_call (__main__.Tests.test_duplicate_request_refuses_without_second_provider_call) ... ok
+test_invalid_metadata (__main__.Tests.test_invalid_metadata) ... ok
+test_invalid_request_fields_with_valid_crc (__main__.Tests.test_invalid_request_fields_with_valid_crc) ... ok
+test_media_metadata_not_mutable_via_public_api (__main__.Tests.test_media_metadata_not_mutable_via_public_api) ... ok
+test_nonfixture_constructor_refusal (__main__.Tests.test_nonfixture_constructor_refusal) ... ok
+test_physicalish_provider_not_a_session (__main__.Tests.test_physicalish_provider_not_a_session) ... ok
+test_provider_error_latches (__main__.Tests.test_provider_error_latches) ... ok
+test_provider_partial_sector_never_released (__main__.Tests.test_provider_partial_sector_never_released) ... ok
+test_replayed_response_refused (__main__.Tests.test_replayed_response_refused) ... ok
+test_response_bounds_crc_and_fields (__main__.Tests.test_response_bounds_crc_and_fields) ... ok
+test_response_identity_rejects_lba_seq_media_epoch (__main__.Tests.test_response_identity_rejects_lba_seq_media_epoch) ... ok
+test_roundtrip_multiple_sectors_high_lba_and_repeat (__main__.Tests.test_roundtrip_multiple_sectors_high_lba_and_repeat) ... ok
+test_sequence_exhaustion_no_wrap (__main__.Tests.test_sequence_exhaustion_no_wrap) ... ok
+test_server_refuses_out_of_geometry (__main__.Tests.test_server_refuses_out_of_geometry) ... ok
+test_timeout_after_read_has_no_retry (__main__.Tests.test_timeout_after_read_has_no_retry) ... ok
+test_wire_endianness_and_lengths (__main__.Tests.test_wire_endianness_and_lengths) ... ok
+test_wrong_identity_sequence (__main__.Tests.test_wrong_identity_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.011s
+
+OK
