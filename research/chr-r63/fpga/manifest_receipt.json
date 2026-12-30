@@ -1,0 +1,20 @@
+{
+  "mode": "OFFLINE_MANIFEST_ONLY",
+  "files": 87,
+  "types": {
+    "verilog": 61,
+    "vhdl": 23,
+    "cst": 1,
+    "sdc": 1,
+    "other": 1
+  },
+  "options": 54,
+  "submodule_files": 8,
+  "device": "GW5A-EV25UG256CC1/I0",
+  "revision": "A",
+  "full_checkout_sources_verified": 0,
+  "full_checkout_verified": false,
+  "synthesis_performed": false,
+  "bitstream_generated": false,
+  "device_calls": false
+}
