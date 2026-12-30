@@ -1,0 +1,98 @@
+{
+  "scope": "synthetic wire CRC gate + unchanged R43 host C",
+  "physical_io": false,
+  "tests": 18,
+  "results": [
+    {
+      "case": "unchanged C catalogue + framed validated sectors; 3 exact file readbacks",
+      "reads": 261,
+      "files": {
+        "ALPHA.GB": "fcf5c4ef3de6dd98be71e0e41cc319ae36ffc781ae96bbb966f38f62b9fb2014",
+        "Pixsel Lab Demo.gbc": "95de212925ef025270b4f16877f1c29428a7b8436d359f18b11d5f2735b4c806",
+        "MILO.GBC": "ac7a212af6731f89cdf43a757ac8572bf3515edef38d945a13c4f3c7d9fa20a1"
+      }
+    },
+    {
+      "case": "D2",
+      "error": "read status",
+      "attempts": 1
+    },
+    {
+      "case": "D3 advanced cursor",
+      "error": "read status",
+      "attempts": 1
+    },
+    {
+      "case": "missing CRC",
+      "error": "missing wire CRC",
+      "attempts": 1
+    },
+    {
+      "case": "CRC byte missing",
+      "error": "missing wire CRC",
+      "attempts": 1
+    },
+    {
+      "case": "bad CRC",
+      "error": "wire CRC mismatch",
+      "attempts": 1
+    },
+    {
+      "case": "data bit flip",
+      "error": "wire CRC mismatch",
+      "attempts": 1
+    },
+    {
+      "case": "wrong LBA",
+      "error": "LBA mismatch",
+      "attempts": 1
+    },
+    {
+      "case": "wrong cursor",
+      "error": "cursor mismatch",
+      "attempts": 1
+    },
+    {
+      "case": "short payload",
+      "error": "sector length",
+      "attempts": 1
+    },
+    {
+      "case": "coherent wrong MBR",
+      "error": "independent sector mismatch",
+      "attempts": 1
+    },
+    {
+      "case": "coherent wrong BPB",
+      "error": "independent sector mismatch",
+      "attempts": 2
+    },
+    {
+      "case": "late root directory corruption",
+      "error": "wire CRC mismatch",
+      "attempts": 15
+    },
+    {
+      "case": "late file D3 clears destination",
+      "bytes_zeroed": 32768,
+      "attempts": 34
+    },
+    {
+      "case": "late file CRC clears destination",
+      "bytes_zeroed": 32768,
+      "attempts": 34
+    },
+    {
+      "case": "physical mode and premature non-MBR refused"
+    },
+    {
+      "case": "fixture unchanged"
+    },
+    {
+      "case": "R45 prior CPU receipt audit; no wire CRC proven",
+      "success_missing_crc": 6,
+      "command_error": 6,
+      "token_timeout": 6
+    }
+  ]
+}
