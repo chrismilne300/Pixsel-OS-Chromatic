@@ -1,0 +1,16 @@
+{
+  "workflow_run": 52787980210,
+  "job": 163393527306,
+  "head_sha": "6938966a3f57d8876237097a08a02c5b48fdd3e7",
+  "conclusion": "success",
+  "tests": {
+    "r03_sector": "19/19",
+    "r02": "16/16",
+    "r01": "18/18",
+    "gowin_preflight": "10/10"
+  },
+  "total_windows_synthetic_checks": 63,
+  "physical_device_calls": 0,
+  "sd_sectors_read": 0,
+  "zip_sha256": "a78e8421afc587b35f59b6186a87b94e55dc2a821ca0c00fbfef28840107bfc3"
+}
