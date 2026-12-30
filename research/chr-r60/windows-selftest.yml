@@ -1,0 +1,28 @@
+name: CHR-R60 Windows offline diagnostic self-test
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r60/**'
+      - '.github/workflows/chr-r60-windows-selftest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Parse and run offline Windows PowerShell tests
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($f in @('PixselChromaticDiagnostics.ps1','Scan-R02.ps1')) {
+            $tokens = $null
+            $errors = $null
+            $path = Join-Path 'research/chr-r60' $f
+            $null = [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $path).Path, [ref]$tokens, [ref]$errors)
+            if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+            & $path -SelfTest
+          }
