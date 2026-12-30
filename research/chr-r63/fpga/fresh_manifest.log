@@ -1,0 +1,191 @@
+ADDFILE|-type|verilog|src/Gameboy_MiSTer/rtl/hdma.v
+ADDFILE|-type|verilog|src/Gameboy_MiSTer/rtl/timer.v
+ADDFILE|-type|verilog|src/fifo1k/fifo1k.v
+ADDFILE|-type|verilog|src/gowin_adc/gowin_adc.v
+ADDFILE|-type|verilog|src/gowin_pll_preevt/gowin_pll.v
+ADDFILE|-type|verilog|src/rtl/BSP/ST7785_init.v
+ADDFILE|-type|verilog|src/rtl/BSP/ST7785_panel_master.v
+ADDFILE|-type|verilog|src/rtl/BSP/adc_wrap.v
+ADDFILE|-type|verilog|src/rtl/BSP/aud_system_top_8_16.sv
+ADDFILE|-type|verilog|src/rtl/BSP/button_debounce.v
+ADDFILE|-type|verilog|src/rtl/BSP/gb_burst_write.v
+ADDFILE|-type|verilog|src/rtl/BSP/i2c_master_8_16.sv
+ADDFILE|-type|verilog|src/rtl/BSP/mem_system_top.sv
+ADDFILE|-type|verilog|src/rtl/BSP/mm_burst_read_to_stream.v
+ADDFILE|-type|verilog|src/rtl/BSP/mm_burst_write.v
+ADDFILE|-type|verilog|src/rtl/BSP/polling_master_8_16.v
+ADDFILE|-type|verilog|src/rtl/BSP/qspi_slave.v
+ADDFILE|-type|verilog|src/rtl/BSP/system_monitor.sv
+ADDFILE|-type|verilog|src/rtl/BSP/system_monitor_arbiter.sv
+ADDFILE|-type|verilog|src/rtl/BSP/tlv320_init.v
+ADDFILE|-type|verilog|src/rtl/BSP/uart/uart.v
+ADDFILE|-type|verilog|src/rtl/BSP/uart_packet_wrapper_rx.sv
+ADDFILE|-type|verilog|src/rtl/BSP/uart_packet_wrapper_tx.sv
+ADDFILE|-type|verilog|src/rtl/BSP/vid_system_top.sv
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/cheatcodes.sv
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/dpramV.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/dpram_difV.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/gb.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/link.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/sprites.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/video.v
+ADDFILE|-type|verilog|src/rtl/EMU/CORE/videoBypass.v
+ADDFILE|-type|verilog|src/rtl/EMU/audio_biquad_dsp.v
+ADDFILE|-type|verilog|src/rtl/EMU/audio_filter.v
+ADDFILE|-type|verilog|src/rtl/EMU/audio_iir1_dsp.v
+ADDFILE|-type|verilog|src/rtl/EMU/cart.v
+ADDFILE|-type|verilog|src/rtl/EMU/cartridge_interface.v
+ADDFILE|-type|verilog|src/rtl/EMU/emu_system_top.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/Gowin_PLL_UVC/Gowin_PLL_UVC.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/sync_fifo/sync_rx_pkt_fifo.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/sync_fifo/sync_tx_pkt_fifo.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/sync_fifo/usb_fifo.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uart/uart.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb2_0_softphy/static_macro_define.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_encryption.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_name.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_top.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb_device_controller/usb_device_controller.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb_video/usb_defs.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb_video/usb_descriptor_video.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/usbuvcuart_top.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uvc_byte_fifo.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uvc_capture.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uvc_control.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uvc_packetizer.v
+ADDFILE|-type|verilog|src/rtl/USB/USBUVCUART/uvc_rgb_to_yuy2.v
+ADDFILE|-type|verilog|src/rtl/cartio/cartio_top.v
+ADDFILE|-type|verilog|src/rtl/cartio/cartio_types.sv
+ADDFILE|-type|verilog|src/rtl/cartio/cartio_usb_simplex_fifo.sv
+ADDFILE|-type|verilog|src/top.v
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/T80/T80_ALU.vhd
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/T80/T80_Pack.vhd
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/T80/T80_Reg.vhd
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/gb_savestates.vhd
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/gb_statemanager.vhd
+ADDFILE|-type|vhdl|src/Gameboy_MiSTer/rtl/reg_savestates.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/MultiPortRamCtrl.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/PSRAMBIST_Burst.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/PSRAMController.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayBatteryBack.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayBatteryFront.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayDebug.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayTimerBack.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayTimerFront.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/overlayTimerNumber.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/uart/uart_rx.vhd
+ADDFILE|-type|vhdl|src/rtl/BSP/uart/uart_tx.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/T80/GBse.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/T80/T80.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/T80/T80_MCode.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/bus_savestates.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/gbc_snd.vhd
+ADDFILE|-type|vhdl|src/rtl/EMU/CORE/speedcontrol.vhd
+ADDFILE|-type|cst|src/board/evt1_x2/evt1_x2.cst
+ADDFILE|-type|sdc|src/board/evt1_x2/evt1_x2.sdc
+ADDFILE|-type|other|src/rtl/BSP/tlv320regs.hex
+DEVICE|GW5A-EV25UG256CC1/I0|-device_version|A
+IDE option: -top_module top
+OPTION|-top_module|top
+IDE option: -output_base_name evt1_x2
+OPTION|-output_base_name|evt1_x2
+IDE option: -global_freq default
+OPTION|-global_freq|default
+IDE option: -looplimit 2000
+OPTION|-looplimit|2000
+IDE option: -rw_check_on_ram 1
+OPTION|-rw_check_on_ram|1
+IDE option: -disable_io_insertion 0
+OPTION|-disable_io_insertion|0
+IDE option: -map_option 1
+OPTION|-map_option|1
+IDE option: -timing_driven 1
+OPTION|-timing_driven|1
+IDE option: -place_option 0
+OPTION|-place_option|0
+IDE option: -route_option 1
+OPTION|-route_option|1
+IDE option: -clock_route_order 1
+OPTION|-clock_route_order|1
+IDE option: -route_maxfan 23
+OPTION|-route_maxfan|23
+IDE option: -inc_place 0
+OPTION|-inc_place|0
+IDE option: -inc_pnr 0
+OPTION|-inc_pnr|0
+IDE option: -ireg_in_iob 1
+OPTION|-ireg_in_iob|1
+IDE option: -oreg_in_iob 1
+OPTION|-oreg_in_iob|1
+IDE option: -ioreg_in_iob 1
+OPTION|-ioreg_in_iob|1
+IDE option: -replicate_resources 0
+OPTION|-replicate_resources|0
+IDE option: -correct_hold_violation 1
+OPTION|-correct_hold_violation|1
+IDE option: -convert_sdp32_36_to_sdp16_18 1
+OPTION|-convert_sdp32_36_to_sdp16_18|1
+IDE option: -co-place_io_registers 0
+OPTION|-co-place_io_registers|0
+IDE option: -cst_warn_to_error 1
+OPTION|-cst_warn_to_error|1
+IDE option: -rpt_auto_place_io_info 0
+OPTION|-rpt_auto_place_io_info|0
+IDE option: -gen_sdf 0
+OPTION|-gen_sdf|0
+IDE option: -gen_io_cst 0
+OPTION|-gen_io_cst|0
+IDE option: -gen_posp 0
+OPTION|-gen_posp|0
+IDE option: -gen_text_timing_rpt 0
+OPTION|-gen_text_timing_rpt|0
+IDE option: -gen_verilog_sim_netlist 0
+OPTION|-gen_verilog_sim_netlist|0
+IDE option: -gen_vhdl_sim_netlist 0
+OPTION|-gen_vhdl_sim_netlist|0
+IDE option: -use_jtag_as_gpio 0
+OPTION|-use_jtag_as_gpio|0
+IDE option: -use_sspi_as_gpio 1
+OPTION|-use_sspi_as_gpio|1
+IDE option: -use_mspi_as_gpio 1
+OPTION|-use_mspi_as_gpio|1
+IDE option: -use_ready_as_gpio 0
+OPTION|-use_ready_as_gpio|0
+IDE option: -use_done_as_gpio 0
+OPTION|-use_done_as_gpio|0
+IDE option: -use_mode_as_gpio 0
+OPTION|-use_mode_as_gpio|0
+IDE option: -use_i2c_as_gpio 1
+OPTION|-use_i2c_as_gpio|1
+IDE option: -use_cpu_as_gpio 1
+OPTION|-use_cpu_as_gpio|1
+IDE option: -power_on_reset_monitor 1
+OPTION|-power_on_reset_monitor|1
+IDE option: -bit_crc_check 1
+OPTION|-bit_crc_check|1
+IDE option: -bit_compress 0
+OPTION|-bit_compress|0
+IDE option: -bit_security 1
+OPTION|-bit_security|1
+IDE option: -bit_incl_bsram_init 1
+OPTION|-bit_incl_bsram_init|1
+IDE option: -hotboot 0
+OPTION|-hotboot|0
+IDE option: -user_code 1337D00D
+OPTION|-user_code|1337D00D
+IDE option: -bg_programming jtag_sspi_qsspi
+OPTION|-bg_programming|jtag_sspi_qsspi
+IDE option: -multi_boot 0
+OPTION|-multi_boot|0
+IDE option: -mspi_jump 0
+OPTION|-mspi_jump|0
+IDE option: -vcc 1.2
+OPTION|-vcc|1.2
+OPTION|-synthesis_tool|gowinsynthesis
+OPTION|-verilog_std|sysv2017
+OPTION|-vhdl_std|vhd2008
+OPTION|-bit_format|bin
+OPTION|-unused_pin|default
+OPTION|-loading_rate|210/2
+RUN|all
