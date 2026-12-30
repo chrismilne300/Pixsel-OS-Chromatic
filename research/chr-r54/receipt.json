@@ -1,0 +1,171 @@
+{
+  "checkpoint": "CHR-R54",
+  "source": "Owner-uploaded Windows R01 diagnostic reports; not independent bench access",
+  "reports": [
+    {
+      "file": "CHR-USB-R01-20261230-144514-1f3ed9fa.json",
+      "sha256": "b081ca2ef935f767f7f7ea101bcbfa84745ce0ba565a579abee769370b273e69",
+      "created_utc": "2026-12-30T14:45:14.8200853Z",
+      "windows_version": "10.0.19045.0",
+      "powershell_version": "5.1.19041.6456",
+      "synthetic_selftest": "PASS (18 checks, synthetic input)",
+      "inventory_ok": true,
+      "candidates": [
+        {
+          "kind": "Chromatic video interface (MI_00)",
+          "usb_id": "VID_374E&PID_0101&MI_00",
+          "class": "Camera",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_00",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_00"
+          ]
+        },
+        {
+          "kind": "Chromatic serial interface (MI_02)",
+          "usb_id": "VID_374E&PID_0101&MI_02",
+          "class": "Ports",
+          "status": "OK",
+          "com_port": "COM5",
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_02",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_02"
+          ]
+        },
+        {
+          "kind": "GWU2X FPGA link candidate",
+          "usb_id": "VID_33AA&PID_0120",
+          "class": "USBDevice",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_33AA&PID_0120"
+          ]
+        },
+        {
+          "kind": "Chromatic USB composite",
+          "usb_id": "VID_374E&PID_0101",
+          "class": "USB",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101",
+            "USB\\VID_374E&PID_0101&REV_0200"
+          ]
+        },
+        {
+          "kind": "Chromatic other USB interface",
+          "usb_id": "VID_374E&PID_0101&MI_04",
+          "class": "MEDIA",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_04",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_04"
+          ]
+        }
+      ],
+      "reconnect_result": "NOT_RUN",
+      "tool_preflight": {
+        "fpga_loader_found_on_path": false,
+        "file_version_metadata": null,
+        "loader_executed": false,
+        "fpga_communication_tested": false
+      },
+      "physical_io": {
+        "serial_opened": false,
+        "jtag_opened": false,
+        "fpga_loaded": false,
+        "cartridge_commands": false,
+        "sectors_read": 0,
+        "sd_write": false,
+        "save_write": false
+      }
+    },
+    {
+      "file": "CHR-USB-R01-20261230-144611-9aa7ae0f.json",
+      "sha256": "1969db010b2d4b45c9f082ca75bf9c5f81f2996aef0bcd19c1da456a2b7b5e28",
+      "created_utc": "2026-12-30T14:46:11.6253805Z",
+      "windows_version": "10.0.19045.0",
+      "powershell_version": "5.1.19041.6456",
+      "synthetic_selftest": "PASS (18 checks, synthetic input)",
+      "inventory_ok": true,
+      "candidates": [
+        {
+          "kind": "Chromatic video interface (MI_00)",
+          "usb_id": "VID_374E&PID_0101&MI_00",
+          "class": "Camera",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_00",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_00"
+          ]
+        },
+        {
+          "kind": "Chromatic serial interface (MI_02)",
+          "usb_id": "VID_374E&PID_0101&MI_02",
+          "class": "Ports",
+          "status": "OK",
+          "com_port": "COM5",
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_02",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_02"
+          ]
+        },
+        {
+          "kind": "GWU2X FPGA link candidate",
+          "usb_id": "VID_33AA&PID_0120",
+          "class": "USBDevice",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_33AA&PID_0120"
+          ]
+        },
+        {
+          "kind": "Chromatic USB composite",
+          "usb_id": "VID_374E&PID_0101",
+          "class": "USB",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101",
+            "USB\\VID_374E&PID_0101&REV_0200"
+          ]
+        },
+        {
+          "kind": "Chromatic other USB interface",
+          "usb_id": "VID_374E&PID_0101&MI_04",
+          "class": "MEDIA",
+          "status": "OK",
+          "com_port": null,
+          "hardware_ids": [
+            "USB\\VID_374E&PID_0101&MI_04",
+            "USB\\VID_374E&PID_0101&REV_0200&MI_04"
+          ]
+        }
+      ],
+      "reconnect_result": "NOT_RUN",
+      "tool_preflight": {
+        "fpga_loader_found_on_path": false,
+        "file_version_metadata": null,
+        "loader_executed": false,
+        "fpga_communication_tested": false
+      },
+      "physical_io": {
+        "serial_opened": false,
+        "jtag_opened": false,
+        "fpga_loaded": false,
+        "cartridge_commands": false,
+        "sectors_read": 0,
+        "sd_write": false,
+        "save_write": false
+      }
+    }
+  ],
+  "usb01": "PASS_ENUMERATION_ONLY",
+  "usb02": "PREFLIGHT_ONLY",
+  "usb03_through_usb08": "BLOCKED"
+}

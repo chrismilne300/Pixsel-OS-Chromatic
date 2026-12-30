@@ -1,0 +1,23 @@
+# CHR-R54 — real Windows USB enumeration and next FPGA ID gate
+
+30 December 2026. Parent ea7e9f1d10d8b2d41507e02eb29a525455d58b8a. Source is two owner-uploaded R01 JSON reports (see receipt.json), not a device attached to the research environment. Report SHA-256 values calculated locally against the uploaded bytes. Owner's R01 script SHA-256 ebb563bad903181ec52e8d2561779edf71002d0471ab2c34ecc97b45029fb931; repository script blob 311c73716ff2fa1200c7c8f2b9022e648e479c1e. No personal device instance suffixes or PC paths published.
+
+## Physical evidence
+
+Both reports (14:45:14 and 14:46:11 UTC) record Windows 10 build 19045, PowerShell 5.1.19041.6456, all five matching present devices OK: VID 374E PID 0101 composite, MI_00 Camera, MI_02 Ports COM5, MI_04 MEDIA, and VID 33AA PID 0120 GWU2X USBDevice. This is a repeatable enumeration pass, not a data transport pass. Both report 18 passing synthetic selftests, not 18 hardware tests. The explicit disconnect/reconnect comparison was NOT_RUN in both reports. Prior firmware versions (MCU 0.13.8, FPGA 18.14, FW 4.6) are user-reported, not read live. No serial/JTAG open, no FPGA load, no cartridge commands, zero sectors, no SD or save writes reported. Loader absent from PATH, not proven absent from PC. CHR-USB01 PASS (enumeration only); USB02 preflight only; USB03–08 blocked.
+
+## Reuse existing loader — not a new JTAG implementation
+
+[openFPGALoader v1.1.1](https://github.com/trabucayre/openFPGALoader/releases/tag/v1.1.1), tag commit 85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b. [source cable.hpp](https://github.com/trabucayre/openFPGALoader/blob/85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b/src/cable.hpp#L120) declares gwu2x exactly 33AA:0120. [main.cpp](https://github.com/trabucayre/openFPGALoader/blob/85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b/src/main.cpp#L379-L432) creates Jtag, enumerates chain, prints ID and returns on detect before programming dispatch. [jtag.cpp](https://github.com/trabucayre/openFPGALoader/blob/85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b/src/jtag.cpp#L229-L301) resets TAP, scans DR with all-one TDI, resets TAP at end. [gwu2x_jtag.cpp](https://github.com/trabucayre/openFPGALoader/blob/85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b/src/gwu2x_jtag.cpp#L49-L99) opens USB, claims interface 0 and sets GPIO/clock. This is active JTAG traffic and not passive inventory. No FPGA program or storage write is requested by detect; physical side effects not measured. Exit code 0 alone is not a pass: require exactly one expected Gowin device ID from output, correlate with official board target. No generic FlashGBX autodetection.
+
+GitHub release metadata provides Windows MSYS2 UCRT64 asset mingw-w64-ucrt-x86_64-openFPGALoader-ci-1-any.pkg.tar.zst, size 3638548, SHA256 768d970d64a33d56b74581f02fae3cb1817ef5b1f5afb38492e0969689ddfd40, [download](https://github.com/trabucayre/openFPGALoader/releases/download/v1.1.1/mingw-w64-ucrt-x86_64-openFPGALoader-ci-1-any.pkg.tar.zst). Release ID 295814530 / asset ID 371741076. Not downloaded, executed or independently verified in this environment. Package recipe scripts/msys2/PKGBUILD declares libftdi and zlib dependencies. It is not a standalone Windows ZIP; requires a suitable MSYS2 environment. Do not assume extracted executable can run by itself. Check existing installations and GWU2X driver service before choosing install route. Do not change USB driver binding, install automatic dependencies, launch regular FlashGBX or use FPGA update utility as a substitute.
+
+Candidate next physical command (HOLD, not executed): `openFPGALoader --detect --cable gwu2x`. Only after dependency/artifact provenance, exact board target, empty cartridge slot, stable connection and user's separate explicit permission for active TAP scan. No bitstream argument, no reset option, no flash option. No cart inserted. Record stdout/stderr, exit, tool executable hash and cable/ID, then verify stock boot. A successful ID scan is not a qualified FPGA load or SD read.
+
+## Next host-only check
+
+Check GWU2X PnP service and an existing loader/MSYS2 installation, without opening USB endpoint. R53 script retained. If the loader is missing, qualify the official package on the PC; add detection stage to the one-tool launcher after reviewing the artifact and scan preconditions. No unnecessary repeat of ROM-cache test. Do not alter Kaico or Chromatic firmware.
+
+## Kaico continuation
+
+R52 guarded FPGA design and R47 onward stock SD routine research remain intact. The actual sector read depends on a qualified cart electrical/transport path and proven SD mode entry, not COM5 or UVC presence. No new SD routines claimed, no hardware sector or ROM listing, no wireless transfers. Exact recovery and no writes remain mandated. 
