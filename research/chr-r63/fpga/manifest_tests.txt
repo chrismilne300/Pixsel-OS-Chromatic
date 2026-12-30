@@ -1,0 +1,14 @@
+test_baseline (__main__.ManifestAudit.test_baseline) ... ok
+test_extra_run (__main__.ManifestAudit.test_extra_run) ... ok
+test_missing_manifest_entry (__main__.ManifestAudit.test_missing_manifest_entry) ... ok
+test_missing_upstream_entry (__main__.ManifestAudit.test_missing_upstream_entry) ... ok
+test_tcl_pin (__main__.ManifestAudit.test_tcl_pin) ... ok
+test_trace_device (__main__.ManifestAudit.test_trace_device) ... ok
+test_trace_option (__main__.ManifestAudit.test_trace_option) ... ok
+test_truncated_tree (__main__.ManifestAudit.test_truncated_tree) ... ok
+test_wrong_tree_blob_same_paths (__main__.ManifestAudit.test_wrong_tree_blob_same_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.026s
+
+OK
