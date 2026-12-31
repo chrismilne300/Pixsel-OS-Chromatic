@@ -1,0 +1,253 @@
+{
+  "scope": "SYNTHETIC_ONLY",
+  "passed": 49,
+  "total": 49,
+  "hardware_tested": false,
+  "cases": [
+    {
+      "case": "synthetic_consistent",
+      "pass": true,
+      "expected_status": "STOCK_OWNER_OBSERVATIONS_AND_SCAN_CONSISTENT"
+    },
+    {
+      "case": "missing_report_schema",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_tool",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_created_utc",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_exe_sha256",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_archive_sha256",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_blocked_stages",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_firmware_loaded",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_cart_commands",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_sd_sectors_read",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_stock_boot",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_inventory",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_report_scan",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_receipt_created_utc",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_same_unit",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_empty_slot_throughout",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_usb_unplugged_before",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_usb_unplugged_after",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_normal_stock_boot_before",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_normal_stock_boot_after",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_ordinary_power_switch_cycle",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_one_scan_only",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_anomaly",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_power_source",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_fpga_before",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "missing_observation_fpga_after",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_firmware_loaded",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_cart_commands",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_sd_sectors_read",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_exe_sha256",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_archive_sha256",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_stock_boot",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_blocked_stages",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_attempted",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_exit_code",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_status",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_termination_confirmed",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_identity",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_scan_stdout_length",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_inventory_[]",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_inventory_[{'Status': 'OK', 'Service': 'WinUSB'}, {'Status': 'OK', 'Service': 'WinUSB'}]",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_inventory_[]",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_inventory_[{'Status': 'OK', 'Service': 'other'}]",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_observation_fpga_after",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_observation_fpga_before",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_observation_anomaly",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_observation_one_scan_only",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "bad_observation_receipt_created_utc",
+      "pass": true,
+      "expected_status": "HOLD"
+    },
+    {
+      "case": "malformed_inputs",
+      "pass": true,
+      "expected_status": "HOLD"
+    }
+  ]
+}

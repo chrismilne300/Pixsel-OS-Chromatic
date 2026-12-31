@@ -1,0 +1,13 @@
+{
+  "checkpoint": "CHR-R75A",
+  "baseline": "CHR-R74",
+  "offline_classifier_tests": {"pass": 49, "total": 49},
+  "actual_owner_receipt": null,
+  "actual_owner_observations": null,
+  "physical_stage": "PENDING_OWNER",
+  "firmware_loaded": false,
+  "device_calls": 0,
+  "reload_authorized": false,
+  "custom_candidate_authorized": false,
+  "blocked_stages": ["CHR-USB03", "CHR-USB04", "CHR-USB05", "CHR-USB06", "CHR-USB07", "CHR-USB08"]
+}
