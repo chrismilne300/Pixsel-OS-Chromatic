@@ -1,0 +1,179 @@
+[CmdletBinding()]
+param(
+    [switch]$SelfTest,
+    [string]$CompilerPath = 'C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\gw_sh.exe'
+)
+Set-StrictMode -Version 2
+$ErrorActionPreference = 'Stop'
+# No hardware discovery, programming or device calls. Stock COMPILE ONLY.
+$manifestPath = Join-Path $PSScriptRoot 'Build-Manifest-R04.json'
+$expectedManifest = '47cff51e3448d5349a10b49faf3507b0827e75411a654d8c94617b34ff1e89bd'
+function Get-BlobSha1([string]$Path) {
+    $data = [IO.File]::ReadAllBytes($Path)
+    $header = [Text.Encoding]::ASCII.GetBytes(('blob ' + $data.Length + [char]0))
+    $combined = New-Object byte[] ($header.Length + $data.Length)
+    [Array]::Copy($header, 0, $combined, 0, $header.Length)
+    [Array]::Copy($data, 0, $combined, $header.Length, $data.Length)
+    $sha = [Security.Cryptography.SHA1]::Create()
+    try { return ([BitConverter]::ToString($sha.ComputeHash($combined))).Replace('-','').ToLowerInvariant() }
+    finally { $sha.Dispose() }
+}
+function Get-ToolManifest {
+    if ((Get-FileHash -LiteralPath $manifestPath -Algorithm SHA256).Hash.ToLowerInvariant() -cne $expectedManifest) {
+        throw 'Manifest SHA256 mismatch.'
+    }
+    $m = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+    if ($m.schema -cne 'pixsel.chromatic.build-source/1' -or
+        $m.part -cne 'GW5A-EV25UG256CC1/I0' -or $m.revision -cne 'A' -or
+        $m.targets.stock.commit -cne 'a01aa375147943cbcd4a41f41585220d55e0c28a' -or
+        $m.targets.stock.enabled_count -ne 84 -or @($m.targets.stock.inputs).Count -ne 89 -or
+        $m.targets.fork_reference.enabled_count -ne 87 -or
+        $m.submodule.commit -cne '44f43d5797cf6e67480c156b47974d6f1ca9ce4a') { throw 'Unexpected manifest identity.' }
+    return $m
+}
+function Assert-PinnedFile([string]$Root, $Entry) {
+    # All paths originate from the SHA256-pinned static manifest.
+    $p = [string]$Entry.path
+    if ($p -notmatch '^[A-Za-z0-9_./+ -]+$' -or $p -match '(^|/)\.\.(/|$)' -or [IO.Path]::IsPathRooted($p)) {
+        throw 'Unsafe manifest path.'
+    }
+    $f = Get-Item -LiteralPath (Join-Path $Root $p) -ErrorAction Stop
+    if ($f.PSIsContainer -or ($f.Attributes -band [IO.FileAttributes]::ReparsePoint) -or
+        $f.Length -ne [long]$Entry.size -or (Get-BlobSha1 $f.FullName) -cne $Entry.sha1) {
+        throw ('Source pin mismatch: ' + $p)
+    }
+}
+function Run-Captured([string]$Exe, [string[]]$Arguments, [string]$WorkingDir, [string]$LogStem) {
+    # All argument tokens are static and contain no spaces or shell metacharacters.
+    foreach ($a in $Arguments) {
+        if ($a -notmatch '^[A-Za-z0-9_./:=+@-]+$') {throw 'Unexpected process argument.'}
+    }
+    $stdout = $LogStem + '.stdout.log'
+    $stderr = $LogStem + '.stderr.log'
+    $process = Start-Process -FilePath $Exe -ArgumentList $Arguments -WorkingDirectory $WorkingDir `
+        -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr -PassThru -Wait
+    return [int]$process.ExitCode
+}
+function Invoke-GitChecked([string[]]$Arguments, [string]$Directory, [string]$Label) {
+    $stem = Join-Path $runDir $Label
+    $rc = Run-Captured $git $Arguments $Directory $stem
+    if ($rc -ne 0) { throw ('Git command failed: ' + $Label + ' exit ' + $rc) }
+    return (Get-Content -LiteralPath ($stem + '.stdout.log') -Raw)
+}
+function Assert-GitCheckout([string]$Directory,[string]$Expected,[string]$Prefix) {
+    $actual = [string](Invoke-GitChecked @('rev-parse','HEAD') $Directory ($Prefix+'-head'))
+    if ($actual.Trim() -cne $Expected) {throw ('Unexpected commit: ' + $Prefix)}
+    $status = [string](Invoke-GitChecked @('status','--porcelain','--untracked-files=all','--ignore-submodules=none') $Directory ($Prefix+'-status'))
+    if (-not [string]::IsNullOrWhiteSpace($status)) {throw ('Checkout not clean: ' + $Prefix)}
+}
+$m = Get-ToolManifest
+if ($SelfTest) {
+    $tmp = Join-Path ([IO.Path]::GetTempPath()) ('pixsel-r04-test-' + [Guid]::NewGuid().ToString('N'))
+    [void][IO.Directory]::CreateDirectory($tmp)
+    try {
+        [IO.File]::WriteAllBytes((Join-Path $tmp 'sample'),[Text.Encoding]::ASCII.GetBytes("hello"))
+        $fixture = [pscustomobject]@{path='sample';size=5;sha1='b6fc4c620b67d95f953a5c1c1230aaab5db5a1b0'}
+        Assert-PinnedFile $tmp $fixture
+        $bad = [pscustomobject]@{path='sample';size=5;sha1=('0'*40)}
+        $rejected = $false
+        try { Assert-PinnedFile $tmp $bad } catch {$rejected=$true}
+        if (-not $rejected) {throw 'Changed hash accepted.'}
+        $bad.path = '../sample'
+        $rejected = $false
+        try { Assert-PinnedFile $tmp $bad } catch {$rejected=$true}
+        if (-not $rejected) {throw 'Traversal accepted.'}
+        Write-Host 'R04 manifest and source-pin self-test PASS (3 checks; no compiler or hardware).'
+    } finally { Remove-Item -LiteralPath $tmp -Recurse -Force }
+    return
+}
+Write-Host 'CHR-R64 / DIAGNOSTICS R04 - STOCK COMPILATION ONLY'
+Write-Host 'Keep the Chromatic physically disconnected. This downloads pinned public source and invokes the compiler, NOT a programmer.'
+Write-Host 'Outputs are research-only, never approved firmware. Do not load any generated file.'
+if ((Read-Host 'Type DISCONNECTED BUILD STOCK to proceed') -cne 'DISCONNECTED BUILD STOCK') { Write-Host 'Cancelled.'; return }
+$runDir = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) ('PixselStudios\ChromaticDiagnostics\R04-' + [DateTime]::UtcNow.ToString('yyyyMMdd-HHmmss') + '-' + [Guid]::NewGuid().ToString('N').Substring(0,8))
+[void][IO.Directory]::CreateDirectory($runDir)
+$report = [ordered]@{
+    schema='pixsel.chromatic.gowin-build/1';tool='CHR-R64';mode='STOCK_REFERENCE_COMPILE_ONLY';
+    created_utc=[DateTime]::UtcNow.ToString('o'); target_part=$m.part; target_revision=$m.revision;
+    source_commit=$m.targets.stock.commit; submodule_commit=$m.submodule.commit;
+    manifest_sha256=$expectedManifest; status='BLOCKED'; stage='compiler_inventory';
+    compiler_version=$null; compiler_file_version=$null; compiler_sha256=$null;
+    source_verified=$false; pinned_inputs_verified=0; compilation_attempted=$false;
+    compile_exit_code=$null; output_warning_lines=0; output_error_lines=0; artifacts=@();
+    timing_reviewed=$false; pin_map_reviewed=$false; diagnostic_candidate_qualified=$false;
+    firmware_loaded=$false; device_calls=0; cart_commands=$false; sd_sectors_read=0;
+    blocked_stages=@('CHR-USB03','CHR-USB04','CHR-USB05','CHR-USB06','CHR-USB07','CHR-USB08')
+}
+$originalPrompt=$env:GIT_TERMINAL_PROMPT
+try {
+    $f = Get-Item -LiteralPath $CompilerPath
+    if ($f.PSIsContainer -or $f.Name -ine 'gw_sh.exe') {throw 'Exact Gowin compiler executable required.'}
+    if ($f.FullName -ine 'C:\Gowin\Gowin_V1.9.12.04_x64\IDE\bin\gw_sh.exe') {
+        throw 'Only the owner-confirmed 1.9.12.04 path is admitted in R04.'
+    }
+    $report.compiler_version=[string]$f.VersionInfo.ProductVersion
+    $report.compiler_file_version=[string]$f.VersionInfo.FileVersion
+    $report.compiler_sha256=(Get-FileHash -LiteralPath $f.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+    # Do not read license contents or claim license readiness before synthesis.
+    $report.stage='git_inventory'
+    $git=(Get-Command git.exe -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
+    $env:GIT_TERMINAL_PROMPT='0'
+    $report.stage='clone'
+    Write-Host '1/4 Downloading pinned stock reference source (Internet needed).'
+    [void](Invoke-GitChecked @('-c','core.autocrlf=false','clone','--no-checkout','--',$m.targets.stock.url,'source') $runDir 'git-clone')
+    $root=Join-Path $runDir 'source'
+    [void](Invoke-GitChecked @('config','--local','core.autocrlf','false') $root 'git-autocrlf')
+    [void](Invoke-GitChecked @('checkout','--detach',$m.targets.stock.commit) $root 'git-checkout')
+    Assert-PinnedFile $root $m.targets.stock.inputs[0]
+    $report.stage='submodule'
+    Write-Host '2/4 Obtaining exact MiSTer submodule.'
+    [void](Invoke-GitChecked @('-c','core.autocrlf=false','submodule','update','--init','--','esp32t/src/Gameboy_MiSTer') $root 'git-submodule')
+    Assert-GitCheckout $root $m.targets.stock.commit 'root'
+    Assert-GitCheckout (Join-Path $root $m.submodule.path) $m.submodule.commit 'mister'
+    $report.stage='source_pins'
+    Write-Host '3/4 Verifying all 89 project/constraint/source inputs byte-for-byte.'
+    foreach($entry in $m.targets.stock.inputs) { Assert-PinnedFile $root $entry; $report.pinned_inputs_verified++ }
+    $report.source_verified=$true
+    $projectDir = Join-Path $root 'esp32t'
+    $pnr = Join-Path $projectDir 'impl\pnr'
+    foreach($name in @('evt1_x2.fs','evt1_x2.bin')) {
+        if (Test-Path -LiteralPath (Join-Path $pnr $name)) {throw 'Pre-existing build artifact; refusing ambiguous output.'}
+    }
+    $report.stage='compile'
+    Write-Host '4/4 Starting Gowin stock synthesis and place-and-route. Allow 5-15 minutes or longer.'
+    Write-Host ('Local stdout log: '+(Join-Path $runDir 'gowin.stdout.log'))
+    $report.compilation_attempted=$true
+    $report.compile_exit_code=Run-Captured $f.FullName @('build.tcl') $projectDir (Join-Path $runDir 'gowin')
+    $report.stage='artifact_inventory'
+    # No parsing of raw user paths or licence strings into shareable JSON.
+    $logFiles=@(Join-Path $runDir 'gowin.stdout.log'; Join-Path $runDir 'gowin.stderr.log')
+    foreach($log in $logFiles) {
+        $report.output_warning_lines+=@(Select-String -LiteralPath $log -Pattern '\bWARN(?:ING)?\b' -ErrorAction SilentlyContinue).Count
+        $report.output_error_lines+=@(Select-String -LiteralPath $log -Pattern '\bERROR\b|\bFATAL\b|child process exited abnormally' -ErrorAction SilentlyContinue).Count
+    }
+    foreach($name in @('evt1_x2.fs','evt1_x2.bin')) {
+        $output=Join-Path $pnr $name
+        if (Test-Path -LiteralPath $output -PathType Leaf) {
+            $info=Get-Item -LiteralPath $output
+            $report.artifacts += [ordered]@{name=$name;size_bytes=$info.Length;sha256=(Get-FileHash -LiteralPath $output -Algorithm SHA256).Hash.ToLowerInvariant()}
+        }
+    }
+    if ($report.compile_exit_code -eq 0 -and @($report.artifacts).Count -eq 2 -and
+        @($report.artifacts | Where-Object {$_.size_bytes -le 0}).Count -eq 0 -and $report.output_error_lines -eq 0) {
+        $report.status='STOCK_OUTPUT_PRESENT_REVIEW_REQUIRED'
+    } else { $report.status='BUILD_FAILED_OR_INCOMPLETE' }
+    $report.stage='complete'
+} catch {
+    $report.status='BLOCKED'
+    [IO.File]::WriteAllText((Join-Path $runDir 'local-error.txt'),[string]$_)
+    Write-Warning ('Stopped at '+$report.stage+'. Local error saved; no retry.')
+} finally {
+    $env:GIT_TERMINAL_PROMPT=$originalPrompt
+    $json=$report | ConvertTo-Json -Depth 8
+    $reportPath=Join-Path $runDir 'CHR-R64-build-report.json'
+    [IO.File]::WriteAllText($reportPath,$json,(New-Object System.Text.UTF8Encoding($false)))
+    Write-Host $json
+    Write-Host ('Report: '+$reportPath)
+    Write-Host 'Share this JSON only for now. Raw logs stay local unless specifically requested and reviewed for private information.'
+    Write-Host 'Keep Chromatic disconnected. No output is deployment-qualified.'
+}

@@ -1,0 +1,20 @@
+{
+  "checkpoint": "CHR-R64",
+  "parent": "4e02aa37317998df89db0a118c8a6580b0bed74d",
+  "owner_reported_gowin_tcl": "8.6.4",
+  "owner_reported_commands": ["set_device", "run"],
+  "candidate_compiler_version": "1.9.12.04",
+  "baseline_compiler_version": "1.9.12.03",
+  "stock_mock": {"enabled_files":84,"options":54,"run_all":1,"project_pins_verified":4},
+  "fork_mock": {"enabled_files":87,"options":54,"run_all":1,"project_pins_verified":4},
+  "source_manifest_sha256":"47cff51e3448d5349a10b49faf3507b0827e75411a654d8c94617b34ff1e89bd",
+  "retained_r03_scripts_identical":5,
+  "r04_windows_selftest":"PENDING",
+  "full_checkout_verified":false,
+  "compiler_executed":false,
+  "bitstream_generated":false,
+  "device_calls":0,
+  "firmware_loaded":false,
+  "sd_sectors_read":0,
+  "blocked_stages":["CHR-USB03","CHR-USB04","CHR-USB05","CHR-USB06","CHR-USB07","CHR-USB08"]
+}
