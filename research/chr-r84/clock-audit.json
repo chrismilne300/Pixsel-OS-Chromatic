@@ -1,0 +1,184 @@
+{
+  "upstream_master_snapshot": {
+    "commit": "501a0daa0dd092f6b3a010128197c7bd99ab565d",
+    "bridge_git_blob": "cb2a55f3c9daedda4d7cf18921941691fecb9438",
+    "gowin_git_blob": "d0e42e50029f692ca0a6aa67b839b5c34a29c152",
+    "identical_26_fake_scenario_results": true,
+    "writeSRAM_method_identical": true
+  },
+  "source_commit": "befbab4f646207dbaf1daf8b144dd980ad283dd5",
+  "bridge_git_blob": "764abad0f48c898583a580c98c4128db6ab73a76",
+  "gowin_git_blob": "4c25190837300d599ba94ae27d250d6b6377bd45",
+  "owner_inventory_archive_sha256": "a807608757041f7655d08bbec65a2f64a6dd6c73104c9025ec58048058509462",
+  "owner_readonly_archive_sha256": "6d0c548d89eaa0b578c6effc9ef45088017ed9e3563ac4672db4789ee58126ef",
+  "help_frequency_options": "2.5MHz; 2MHz; 15MHz; 10MHz; 1.5MHz; 1.1MHz; 0.9MHz; 0.75MHz; 0.5MHz; 0.3MHz; 0.4MHz; 0.1MHz; 0.02MHz;",
+  "actual_scan_read_report_mhz": 1.33,
+  "nominal_frequency_cases": [
+    {
+      "request_hz": 119999,
+      "software_report_hz": -1,
+      "fake_usb_calls": 0
+    },
+    {
+      "request_hz": 120000,
+      "software_report_hz": 120000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 234375,
+      "software_report_hz": 234375,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 234376,
+      "software_report_hz": 235294,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 239999,
+      "software_report_hz": 240000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 240000,
+      "software_report_hz": 240000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 1330000,
+      "software_report_hz": 1333333,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 2500000,
+      "software_report_hz": 2500000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 6000000,
+      "software_report_hz": 6000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 10000000,
+      "software_report_hz": 10000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 14999999,
+      "software_report_hz": 15000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 15000000,
+      "software_report_hz": 15000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 15000001,
+      "software_report_hz": 20000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 20000000,
+      "software_report_hz": 20000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 30000000,
+      "software_report_hz": 30000000,
+      "fake_usb_calls": 1
+    },
+    {
+      "request_hz": 30000001,
+      "software_report_hz": -1,
+      "fake_usb_calls": 0
+    }
+  ],
+  "clock_fault_cases": [
+    {
+      "scenario": 0,
+      "return_hz": 15000000,
+      "cached_hz": 15000000,
+      "calls": 1
+    },
+    {
+      "scenario": 1,
+      "return_hz": 15000000,
+      "cached_hz": 15000000,
+      "calls": 1
+    },
+    {
+      "scenario": 2,
+      "return_hz": 15000000,
+      "cached_hz": 15000000,
+      "calls": 1
+    },
+    {
+      "scenario": 3,
+      "return_hz": -1,
+      "cached_hz": 0,
+      "calls": 1
+    }
+  ],
+  "read_fault_cases": [
+    {
+      "scenario": 0,
+      "return_value": 1,
+      "calls": 3,
+      "status_calls": 1,
+      "input_calls": 1
+    },
+    {
+      "scenario": 1,
+      "return_value": 1,
+      "calls": 3,
+      "status_calls": 1,
+      "input_calls": 1
+    },
+    {
+      "scenario": 2,
+      "return_value": 1,
+      "calls": 3,
+      "status_calls": 1,
+      "input_calls": 1
+    },
+    {
+      "scenario": 3,
+      "return_value": 0,
+      "calls": 1,
+      "status_calls": 0,
+      "input_calls": 0
+    },
+    {
+      "scenario": 4,
+      "return_value": 1,
+      "calls": 3,
+      "status_calls": 1,
+      "input_calls": 1
+    },
+    {
+      "scenario": 5,
+      "return_value": -2,
+      "calls": 17,
+      "status_calls": 1,
+      "input_calls": 14
+    }
+  ],
+  "scenario_key": {
+    "0": "fake full-length success",
+    "1": "fake success with one-byte short OUT",
+    "2": "fake success with zero-byte OUT",
+    "3": "fake negative OUT error",
+    "4": "fake error reading intermediate status endpoint",
+    "5": "fake repeated zero-byte IN success"
+  },
+  "observations": {
+    "clock_short_out_success": true,
+    "clock_zero_out_success": true,
+    "intermediate_status_error_ignored": true,
+    "zero_progress_read_hits_mock_guard": true,
+    "actual_clock_readback": false
+  },
+  "scope": "26 offline scenarios, exact C++ methods and entirely fake USB; no hardware, no bitstream, no real libusb calls; fault injection not evidence of actual cable malfunction"
+}
