@@ -1,0 +1,52 @@
+{
+  "schema": "pixsel.chromatic.research-receipt/1",
+  "checkpoint": "CHR-R65",
+  "provenance": "Owner-supplied build report; artifacts not independently read back; timing and pins not yet reviewed",
+  "report_sha256": "c45d7ccf4118b2a23f38927c57cc64baa283cce4391a4861a3ec3cec3d664332",
+  "target_part": "GW5A-EV25UG256CC1/I0",
+  "target_revision": "A",
+  "source_commit": "dced03649d4f5accd95847531180d1219d0ba937",
+  "submodule_commit": "44f43d5797cf6e67480c156b47974d6f1ca9ce4a",
+  "manifest_sha256": "47cff51e3448d5349a10b49faf3507b0827e75411a654d8c94617b34ff1e89bd",
+  "compiler_sha256": "585c12968550a960d1021287742672ff9d6bbeaee5623f6811dfc1f907a4af41",
+  "compatibility_delta": {
+    "option": "gen_text_timing_rpt",
+    "requested_value": 0,
+    "original_sha256": "c877c984c2954c513c47e1a559824510a4b25dee1f6c41949039fb20224cb547",
+    "patched_sha256": "fd56d408cfe297421954de6ebda4b192c0939d85af09c432d95294f0a3df8a43",
+    "process_config_sha256": "5fa33fabe888d640fc64a073d006661e8476791148914148fab9cbf28c127406"
+  },
+  "source_verified": true,
+  "pinned_inputs_verified": 92,
+  "compile_exit_code": 0,
+  "output_warning_lines": 213,
+  "output_error_lines": 0,
+  "status": "REFERENCE_OUTPUT_PRESENT_REVIEW_REQUIRED",
+  "artifacts": [
+    {
+      "name": "evt1_x2.fs",
+      "size_bytes": 7465794,
+      "sha256": "d824ec6a0880fc2d15181c41ac6fd0dd2a1243a70c38d0461c940db54d583133"
+    },
+    {
+      "name": "evt1_x2.bin",
+      "size_bytes": 928574,
+      "sha256": "32944d6196d953c78109f6ed5dfea04be7ad3c38760b67e996bb31e5f09638be"
+    }
+  ],
+  "timing_reviewed": false,
+  "pin_map_reviewed": false,
+  "diagnostic_candidate_qualified": false,
+  "firmware_loaded": false,
+  "device_calls": 0,
+  "cart_commands": false,
+  "sd_sectors_read": 0,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ]
+}
