@@ -1,0 +1,54 @@
+{
+  "checkpoint": "CHR-R64B-OWNER-LOG-AUDIT",
+  "evidence": "Owner supplied stdout SHA256; owner stated stderr empty. Raw log contains private paths and is not published.",
+  "stdout_sha256": "5efc073b5c9ba754b72efd6f831b81a9c19a1b3be9fa0a7165f1684a8fc52106",
+  "lines": 819,
+  "bytes": 149773,
+  "device": "GW5A-25A GW5A-EV25UG256CC1/I0",
+  "actual_markers": {
+    "synthesis_finished": true,
+    "placement_and_routing_completed": true,
+    "timing_analysis_completed": true,
+    "bitstream_generation_completed": true,
+    "power_analysis_completed": true
+  },
+  "warning_codes": {
+    "EX2565": 70,
+    "NL0002": 59,
+    "EX3791": 31,
+    "EX2478": 9,
+    "EX1998": 9,
+    "CV0016": 9,
+    "CK3000": 7,
+    "IF0005": 6,
+    "EX2582": 3,
+    "EX3073": 3,
+    "EX3780": 2,
+    "EX3801": 1,
+    "EX4160": 1,
+    "EX3670": 1
+  },
+  "warning_total": 211,
+  "review_required": [
+    "CK3000 clock relationships",
+    "EX2565 undriven inputs tied to zero",
+    "EX1998 undriven nets",
+    "IF0005 unsupported distributed RAM style",
+    "EX4160 inferred latch",
+    "EX3791 width truncation",
+    "NL0002 optimized modules"
+  ],
+  "generated_reports": [
+    "impl/gwsynthesis/evt1_x2_syn.rpt.html",
+    "impl/pnr/evt1_x2.power.html",
+    "impl/pnr/evt1_x2.pin.html",
+    "impl/pnr/evt1_x2.rpt.html",
+    "impl/pnr/evt1_x2.rpt.txt",
+    "impl/pnr/evt1_x2.tr.html",
+    "impl/pnr/evt1_x2.tr"
+  ],
+  "timing_reviewed": false,
+  "pin_map_reviewed": false,
+  "hardware_qualified": false,
+  "physical_calls": 0
+}
