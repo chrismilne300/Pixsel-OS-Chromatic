@@ -1,0 +1,110 @@
+{
+  "schema": "pixsel.chromatic.owner-build-receipt/1",
+  "checkpoint": "CHR-R67A",
+  "report_sha256": "4d469f761ce2f5ff5c43e4e90c0daff9390ee070efba0f8352f7ea83121d9776",
+  "provenance": "Owner-reported artifact hashes, not independently inspected; full timing, pin and netlist review pending",
+  "build": {
+    "schema": "pixsel.chromatic.gowin-build/1",
+    "tool": "CHR-R67A",
+    "mode": "ISOLATED_IDENTITY_SDC_REPAIR_COMPILE_ONLY",
+    "created_utc": "2026-12-31T18:33:55.3322289Z",
+    "target_part": "GW5A-EV25UG256CC1/I0",
+    "target_revision": "A",
+    "source_commit": "dced03649d4f5accd95847531180d1219d0ba937",
+    "submodule_commit": "44f43d5797cf6e67480c156b47974d6f1ca9ce4a",
+    "manifest_sha256": "47cff51e3448d5349a10b49faf3507b0827e75411a654d8c94617b34ff1e89bd",
+    "diagnostic_manifest_sha256": "f789c1477afe036ee27d8d610682480974272761074aaada113ae7fbfd11d1ee",
+    "candidate_identity": "PIXSEL-R67-ID",
+    "diagnostic_source_delta": [
+      {
+        "path": "esp32t/src/top.v",
+        "payload": "patch/top.v",
+        "original_git_blob": "3092211dcf0b5b713b261d0a7634f26cf8c0918b",
+        "original_sha256": "1e4a4b933a2954c2e08dec17932a05889b820ab93ae798270af3f46f2c4f2a97",
+        "original_size": 31839,
+        "patched_git_blob": "dff0b8ef61811c0e1445dce4093b582b44fefbea",
+        "patched_sha256": "74aeac0771a12bf530bf10a5257be4a3938051b570e311901a96579ddabc18f2",
+        "patched_size": 28845
+      },
+      {
+        "path": "esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+        "payload": "patch/usbuvcuart_top.v",
+        "original_git_blob": "dea2f3015e35d44cf4fec0c499a1c1b43a3817d0",
+        "original_sha256": "3a262e835ddf57731d8e3db3f4dea954a7c33fc8ceaf201d944be33970c9776f",
+        "original_size": 43712,
+        "patched_git_blob": "0abd9c1b6349bd9a2d9880f27af357756670bd3d",
+        "patched_sha256": "ebfbbd52b25881db3b38c7e10721f4eab141899eb3e8425c340605cfb432957c",
+        "patched_size": 44143
+      },
+      {
+        "path": "esp32t/src/rtl/cartio/cartio_top.v",
+        "payload": "patch/cartio_top.v",
+        "original_git_blob": "dd7e725d21d7ad893959ae72f9c148c6f47e82c5",
+        "original_sha256": "ee4a72c171317343523be66ca956dd88f80f25c3b78f21eae92bb28ca83a94e4",
+        "original_size": 14543,
+        "patched_git_blob": "dee61c8915af2d75bfc653790b7d98f817f31d44",
+        "patched_sha256": "627cc78b49cb3d9e54afa4dc807a53cfa6ec03e79c5d216bc23f1b9b0c25eead",
+        "patched_size": 3255
+      }
+    ],
+    "isolated_sdc_delta": {
+      "path": "esp32t/src/board/evt1_x2/evt1_x2.sdc",
+      "original_git_blob": "66a8415cb6226958e4d9f22a5294b1090c0f7972",
+      "original_sha256": "de50cb7b21b92c311114652b35b96d636d1c59ff41c02dde9a189d66a6216f8a",
+      "patched_git_blob": "5c680f5e4d4588da09de56479ee6683016093302",
+      "patched_sha256": "6ed9579d50452635cd4f19c023294e639fd08ce9cb0ccad55a5007403b35b384",
+      "removed_original_lines": [
+        51,
+        52
+      ],
+      "reason": "obsolete cartridge-data multicycle exceptions; isolated CART_D_IN constant; R06 owner TA2003",
+      "other_constraints_unchanged": true
+    },
+    "status": "IDENTITY_OUTPUT_PRESENT_REVIEW_REQUIRED",
+    "stage": "complete",
+    "compiler_version": "",
+    "compiler_file_version": "",
+    "compiler_sha256": "585c12968550a960d1021287742672ff9d6bbeaee5623f6811dfc1f907a4af41",
+    "compatibility_delta": {
+      "option": "gen_text_timing_rpt",
+      "requested_value": 0,
+      "change": "omit explicitly disabled unsupported formatting option",
+      "original_sha256": "c877c984c2954c513c47e1a559824510a4b25dee1f6c41949039fb20224cb547",
+      "patched_sha256": "fd56d408cfe297421954de6ebda4b192c0939d85af09c432d95294f0a3df8a43",
+      "process_config_sha256": "5fa33fabe888d640fc64a073d006661e8476791148914148fab9cbf28c127406"
+    },
+    "source_verified": true,
+    "pinned_inputs_verified": 92,
+    "compilation_attempted": true,
+    "compile_exit_code": 0,
+    "output_warning_lines": 215,
+    "output_error_lines": 0,
+    "artifacts": [
+      {
+        "name": "evt1_x2.fs",
+        "size_bytes": 7358290,
+        "sha256": "2e137623b34198876ce2f4017d67f6cb4568cc2b936793b11c50715dec140e0f"
+      },
+      {
+        "name": "evt1_x2.bin",
+        "size_bytes": 915264,
+        "sha256": "02e1da21797e2b6190ff4447e304a806a9feafad39e8e8b3f34fb4c9b177be34"
+      }
+    ],
+    "timing_reviewed": false,
+    "pin_map_reviewed": false,
+    "diagnostic_candidate_qualified": false,
+    "firmware_loaded": false,
+    "device_calls": 0,
+    "cart_commands": false,
+    "sd_sectors_read": 0,
+    "blocked_stages": [
+      "CHR-USB03",
+      "CHR-USB04",
+      "CHR-USB05",
+      "CHR-USB06",
+      "CHR-USB07",
+      "CHR-USB08"
+    ]
+  }
+}
