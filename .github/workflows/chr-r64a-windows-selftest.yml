@@ -1,0 +1,32 @@
+name: CHR-R64A Windows offline diagnostics
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r64a/diagnostics/**'
+      - '.github/workflows/chr-r64a-windows-selftest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Preserve pinned manifest bytes
+        shell: powershell
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Parse scripts and verify synthetic compatibility tests
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dir = 'research/chr-r64a/diagnostics'
+          foreach ($f in (Get-ChildItem $dir -Filter '*.ps1')) {
+            $tokens = $null
+            $errors = $null
+            $null = [System.Management.Automation.Language.Parser]::ParseFile($f.FullName,[ref]$tokens,[ref]$errors)
+            if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          }
+          & (Join-Path $dir 'Scan-R03.ps1') -SelfTest
+          & (Join-Path $dir 'Build-Gowin-R04A.ps1') -SelfTest

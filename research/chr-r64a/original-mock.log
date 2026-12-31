@@ -1,0 +1,140 @@
+ADD -type verilog src/Gameboy_MiSTer/rtl/hdma.v
+ADD -type verilog src/Gameboy_MiSTer/rtl/timer.v
+ADD -type verilog src/fifo1k/fifo1k.v
+ADD -type verilog src/gowin_adc/gowin_adc.v
+ADD -type verilog src/gowin_pll_preevt/gowin_pll.v
+ADD -type verilog src/rtl/BSP/ST7785_init.v
+ADD -type verilog src/rtl/BSP/ST7785_panel_master.v
+ADD -type verilog src/rtl/BSP/adc_wrap.v
+ADD -type verilog src/rtl/BSP/aud_system_top_8_16.sv
+ADD -type verilog src/rtl/BSP/button_debounce.v
+ADD -type verilog src/rtl/BSP/gb_burst_write.v
+ADD -type verilog src/rtl/BSP/i2c_master_8_16.sv
+ADD -type verilog src/rtl/BSP/mem_system_top.sv
+ADD -type verilog src/rtl/BSP/mm_burst_read_to_stream.v
+ADD -type verilog src/rtl/BSP/mm_burst_write.v
+ADD -type verilog src/rtl/BSP/polling_master_8_16.v
+ADD -type verilog src/rtl/BSP/qspi_slave.v
+ADD -type verilog src/rtl/BSP/system_monitor.sv
+ADD -type verilog src/rtl/BSP/system_monitor_arbiter.sv
+ADD -type verilog src/rtl/BSP/tlv320_init.v
+ADD -type verilog src/rtl/BSP/uart/uart.v
+ADD -type verilog src/rtl/BSP/uart_packet_wrapper_rx.sv
+ADD -type verilog src/rtl/BSP/uart_packet_wrapper_tx.sv
+ADD -type verilog src/rtl/BSP/vid_system_top.sv
+ADD -type verilog src/rtl/EMU/CORE/cheatcodes.sv
+ADD -type verilog src/rtl/EMU/CORE/dpramV.v
+ADD -type verilog src/rtl/EMU/CORE/dpram_difV.v
+ADD -type verilog src/rtl/EMU/CORE/gb.v
+ADD -type verilog src/rtl/EMU/CORE/link.v
+ADD -type verilog src/rtl/EMU/CORE/sprites.v
+ADD -type verilog src/rtl/EMU/CORE/video.v
+ADD -type verilog src/rtl/EMU/CORE/videoBypass.v
+ADD -type verilog src/rtl/EMU/audio_filter.v
+ADD -type verilog src/rtl/EMU/audio_iir1_dsp.v
+ADD -type verilog src/rtl/EMU/audio_biquad_dsp.v
+ADD -type verilog src/rtl/EMU/cartridge_interface.v
+ADD -type verilog src/rtl/EMU/cart.v
+ADD -type verilog src/rtl/EMU/emu_system_top.v
+ADD -type verilog src/rtl/USB/USBUVCUART/Gowin_PLL_UVC/Gowin_PLL_UVC.v
+ADD -type verilog src/rtl/USB/USBUVCUART/sync_fifo/sync_rx_pkt_fifo.v
+ADD -type verilog src/rtl/USB/USBUVCUART/sync_fifo/sync_tx_pkt_fifo.v
+ADD -type verilog src/rtl/USB/USBUVCUART/sync_fifo/usb_fifo.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uart/uart.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb2_0_softphy/static_macro_define.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_encryption.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_name.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_top.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb_device_controller/usb_device_controller.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb_video/usb_defs.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb_video/usb_descriptor_video.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uvc_capture.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uvc_rgb_to_yuy2.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uvc_byte_fifo.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uvc_packetizer.v
+ADD -type verilog src/rtl/USB/USBUVCUART/uvc_control.v
+ADD -type verilog src/rtl/USB/USBUVCUART/usbuvcuart_top.v
+ADD -type verilog src/top.v
+ADD -type vhdl src/Gameboy_MiSTer/rtl/T80/T80_ALU.vhd
+ADD -type vhdl src/Gameboy_MiSTer/rtl/T80/T80_Pack.vhd
+ADD -type vhdl src/Gameboy_MiSTer/rtl/T80/T80_Reg.vhd
+ADD -type vhdl src/Gameboy_MiSTer/rtl/gb_savestates.vhd
+ADD -type vhdl src/Gameboy_MiSTer/rtl/gb_statemanager.vhd
+ADD -type vhdl src/Gameboy_MiSTer/rtl/reg_savestates.vhd
+ADD -type vhdl src/rtl/BSP/MultiPortRamCtrl.vhd
+ADD -type vhdl src/rtl/BSP/PSRAMBIST_Burst.vhd
+ADD -type vhdl src/rtl/BSP/PSRAMController.vhd
+ADD -type vhdl src/rtl/BSP/overlayBatteryBack.vhd
+ADD -type vhdl src/rtl/BSP/overlayBatteryFront.vhd
+ADD -type vhdl src/rtl/BSP/overlayDebug.vhd
+ADD -type vhdl src/rtl/BSP/overlayTimerBack.vhd
+ADD -type vhdl src/rtl/BSP/overlayTimerFront.vhd
+ADD -type vhdl src/rtl/BSP/overlayTimerNumber.vhd
+ADD -type vhdl src/rtl/BSP/uart/uart_rx.vhd
+ADD -type vhdl src/rtl/BSP/uart/uart_tx.vhd
+ADD -type vhdl src/rtl/EMU/CORE/T80/GBse.vhd
+ADD -type vhdl src/rtl/EMU/CORE/T80/T80.vhd
+ADD -type vhdl src/rtl/EMU/CORE/T80/T80_MCode.vhd
+ADD -type vhdl src/rtl/EMU/CORE/bus_savestates.vhd
+ADD -type vhdl src/rtl/EMU/CORE/gbc_snd.vhd
+ADD -type vhdl src/rtl/EMU/CORE/speedcontrol.vhd
+ADD -type cst src/board/evt1_x2/evt1_x2.cst
+ADD -type sdc src/board/evt1_x2/evt1_x2.sdc
+ADD -type other src/rtl/BSP/tlv320regs.hex
+DEVICE GW5A-EV25UG256CC1/I0 -device_version A
+IDE option: -top_module top
+OPTION -top_module top
+IDE option: -output_base_name evt1_x2
+OPTION -output_base_name evt1_x2
+IDE option: -global_freq default
+OPTION -global_freq default
+IDE option: -looplimit 2000
+OPTION -looplimit 2000
+IDE option: -rw_check_on_ram 1
+OPTION -rw_check_on_ram 1
+IDE option: -disable_io_insertion 0
+OPTION -disable_io_insertion 0
+IDE option: -map_option 1
+OPTION -map_option 1
+IDE option: -timing_driven 1
+OPTION -timing_driven 1
+IDE option: -place_option 0
+OPTION -place_option 0
+IDE option: -route_option 1
+OPTION -route_option 1
+IDE option: -clock_route_order 1
+OPTION -clock_route_order 1
+IDE option: -route_maxfan 23
+OPTION -route_maxfan 23
+IDE option: -inc_place 0
+OPTION -inc_place 0
+IDE option: -inc_pnr 0
+OPTION -inc_pnr 0
+IDE option: -ireg_in_iob 1
+OPTION -ireg_in_iob 1
+IDE option: -oreg_in_iob 1
+OPTION -oreg_in_iob 1
+IDE option: -ioreg_in_iob 1
+OPTION -ioreg_in_iob 1
+IDE option: -replicate_resources 0
+OPTION -replicate_resources 0
+IDE option: -correct_hold_violation 1
+OPTION -correct_hold_violation 1
+IDE option: -convert_sdp32_36_to_sdp16_18 1
+OPTION -convert_sdp32_36_to_sdp16_18 1
+IDE option: -co-place_io_registers 0
+OPTION -co-place_io_registers 0
+IDE option: -cst_warn_to_error 1
+OPTION -cst_warn_to_error 1
+IDE option: -rpt_auto_place_io_info 0
+OPTION -rpt_auto_place_io_info 0
+IDE option: -gen_sdf 0
+OPTION -gen_sdf 0
+IDE option: -gen_io_cst 0
+OPTION -gen_io_cst 0
+IDE option: -gen_posp 0
+OPTION -gen_posp 0
+IDE option: -gen_text_timing_rpt 0
+BLOCKED unknown option: -gen_text_timing_rpt
+COUNTS 84 26 0

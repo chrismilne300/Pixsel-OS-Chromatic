@@ -1,0 +1,8 @@
+{
+ "checkpoint":"CHR-R64A",
+ "prior_owner_run":{"status":"BUILD_FAILED_OR_INCOMPLETE","verified_inputs":89,"source_verified":true,"compilation_attempted":true,"exit_code":1,"registered_sources":84,"actual_device":"GW5A-25A GW5A-EV25UG256CC1/I0","blocking_option":"gen_text_timing_rpt","requested_value":0,"artifacts":0,"compiler_sha256":"585c12968550a960d1021287742672ff9d6bbeaee5623f6811dfc1f907a4af41"},
+ "observed_log_hashes":{"stdout_sha256":"e42780f46c5c9b36a1cef0ac4c1f51b57b86cfab8e31de2692dbacc4d9266bc1","stderr_sha256":"2acc4e56dab3ca60b43707f0b57b00da13452d1aecec02731dd751254baa6c79"},
+ "compatibility_delta":{"before_sha256":"c877c984c2954c513c47e1a559824510a4b25dee1f6c41949039fb20224cb547","after_sha256":"fd56d408cfe297421954de6ebda4b192c0939d85af09c432d95294f0a3df8a43","removed_entries":1,"report_enabled":false},
+ "tcl_mock":{"original_unknown_option_reproduced":true,"enabled_sources":84,"remaining_options":53,"run_all":1,"same_target":true},
+ "r04a_actual_compile_attempted":false,"r04a_windows_selftest":"PENDING","bitstream_generated":false,"device_calls":0,"firmware_loaded":false,"sd_sectors_read":0
+}
