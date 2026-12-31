@@ -1,0 +1,70 @@
+{
+  "checkpoint": "CHR-R73",
+  "owner_board_family_self_report": "later 2025\u20132026 model; exact PCB/electrical strap not measured",
+  "owner_power_source_self_report": "official ModRetro rechargeable pack",
+  "source_blobs": {
+    "stock_top": "fa60189ec47c85caad67815f07bdb326cfab59cf",
+    "stock_monitor": "3a4dd41a200936095a87cae98665438868d4e175",
+    "stock_audio_charger": "50def87ed4069cd0a7a9ad5516c005449ced1808",
+    "stock_cart_interface": "3c57ff59b16706f2a5bf4474582ebc7b3d554170",
+    "fork_cart_interface": "76d7d562608eb333ed4e0892582e80fe594835fd",
+    "stock_psram_controller": "ce679eab291efcc60416e7382603ced97f0f1f71",
+    "loader_spi_flash": "9d5755411aebe6755f8d1502616bea0b4c22c509"
+  },
+  "stock_monitor_equal_except_version": true,
+  "top_charger_instance_exactly_equal": true,
+  "same_stock_and_fork_source_blobs": {
+    "esp32t/src/rtl/BSP/aud_system_top_8_16.sv": "50def87ed4069cd0a7a9ad5516c005449ced1808",
+    "esp32t/src/rtl/BSP/i2c_master_8_16.sv": "0cd319d88635c8dfff58656efcff6a927e0cca9d",
+    "esp32t/src/rtl/BSP/polling_master_8_16.v": "3a7bfc2882226c6f00353ab1dbe8f0c7228753f6",
+    "esp32t/src/rtl/BSP/tlv320_init.v": "540085ffcf3444cefde1fc870fa25e434cba9d94",
+    "esp32t/src/rtl/BSP/tlv320regs.hex": "2126a7a1cf7144e7ccc05e3a156f131c43e147ee",
+    "esp32t/src/rtl/BSP/adc_wrap.v": "97c352c2b03b3c1ea9c4246c9a68f3c3630be101",
+    "esp32t/src/gowin_adc/gowin_adc.v": "9e7b1c53beb81ca2310201296474ed937d8e1e94",
+    "esp32t/src/rtl/BSP/PSRAMController.vhd": "ce679eab291efcc60416e7382603ced97f0f1f71",
+    "esp32t/src/rtl/BSP/qspi_slave.v": "f28f482be95263610f5777fdcb7047b0b070d96f",
+    "esp32t/src/rtl/BSP/MultiPortRamCtrl.vhd": "3d9ee03883e5d3efec118e42bf642d1fb61fc947",
+    "esp32t/src/rtl/BSP/mm_burst_write.v": "027f325642f11a709f42403d07a6a437729ad12a",
+    "esp32t/src/rtl/BSP/mem_system_top.sv": "5e07538f491c549638dd1438741bc88dc330cd16"
+  },
+  "candidate_cart_power_oe_constant_zero": true,
+  "expected_later_board_strap": "VERSION_DET=0, based on source not actual hardware measurement",
+  "build_options_observed": {
+    "use_jtag_as_gpio": 0,
+    "use_mspi_as_gpio": 1,
+    "use_mode_as_gpio": 0,
+    "use_ready_as_gpio": 0,
+    "use_done_as_gpio": 0,
+    "bit_security": 1,
+    "bit_crc_check": 1,
+    "hotboot": 0,
+    "user_code": "1337D00D",
+    "multi_boot": 0,
+    "mspi_jump": 0,
+    "bg_programming": "jtag_sspi_qsspi"
+  },
+  "security_readback": "R07 security enabled; UG714 section 4.4 data readback unavailable after secured configuration",
+  "jtag_pin_configuration": "JTAG not repurposed by build option, does not establish physical access after candidate",
+  "usercode": "stock inherited 1337D00D, not unique candidate identifier",
+  "external_flash_dump_source": {
+    "resets_fpga": true,
+    "erases_volatile_sram": true,
+    "enters_spi_mode": true,
+    "resets_and_powers_up_spi_flash": true,
+    "read_commands_and_host_file_write": true,
+    "releases_spi_mode_and_reloads": true,
+    "main_ignores_dump_return": true,
+    "classification": "STATE_ALTERING_NOT_LIVE_READ_ONLY",
+    "physical_operation_qualified": false
+  },
+  "remaining": [
+    "actual FS headers and packed stream hashes",
+    "installed nonvolatile flash image/layout/independent recovery",
+    "board physical power and reset qualification",
+    "opaque reset coherence",
+    "native QSPI crossing physical coverage"
+  ],
+  "firmware_loaded": false,
+  "hardware_authorized": false,
+  "device_calls": 0
+}

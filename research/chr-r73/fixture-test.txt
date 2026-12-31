@@ -1,0 +1,1 @@
+PASS: 17 offline fixture cases (2 header positives, 11 rejections, 1 exact file comparison, 3 tamper rejections); no actual FS files or device operations.
