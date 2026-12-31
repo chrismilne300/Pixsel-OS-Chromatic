@@ -1,0 +1,21 @@
+{
+  "checkpoint": "CHR-R80",
+  "receipt_zip_sha256": "1c25e39fd0cbd892e3caaee759d80151efff7a399d939db58dc347cf0c1e1f76",
+  "report_sha256": "120eb975d4b6ebd196441d162b6b7196be3779c11ea47ab26b1dfd6b9a9da6a5",
+  "status": "HOLD_BEFORE_STOCK_LOAD",
+  "stock_hash_verified": true,
+  "baseline_fpga": "18.14",
+  "scan_exit_code": 0,
+  "scan_stderr_bytes": 0,
+  "observed_cable_type": "GWU2X",
+  "observed_clock_mhz": 1.33,
+  "requested_clock_mhz": 2.5,
+  "target_id": "0x0001281B",
+  "device_count": 1,
+  "stock_attempt_reserved": false,
+  "programming_requested": false,
+  "custom_firmware_requested": false,
+  "flash_operation_requested": false,
+  "read_codes_attempted": false,
+  "correction": "R80A pin observed documented GWU2X cable clock; retain every other programming gate and original one-shot marker"
+}

@@ -1,0 +1,25 @@
+name: CHR-R80A stock SRAM offline self-test
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r80a/**'
+      - '.github/workflows/chr-r80a-stock-sram.yml'
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Parse and test guarded stock SRAM helper without hardware
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r80a/rehearsal/Stock-SRAM-R80A.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          & $p -SelfTest
