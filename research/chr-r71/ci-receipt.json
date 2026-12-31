@@ -1,0 +1,40 @@
+{
+  "checkpoint": "CHR-R71",
+  "tested_commit": "8ba3a8fb5019edae1f6a8dc03df8bc520f047372",
+  "workflow_run": 53026102231,
+  "jobs": [
+    {
+      "id": 164190870197,
+      "matches": [
+        "2026-12-31T19:33:40.6998653Z R71 HDL PASS: 65536 opcode/arg pairs, 187386 asynchronous hClk edge isolation checks; reset, timeout, identity and both board straps",
+        "2026-12-31T19:33:40.8729377Z R71 reset PASS: 2-sample + 32-cycle USB hold, PLL/ERST loss, 2 full MCU boot delays and idle pins",
+        "2026-12-31T19:33:40.9662324Z R71 transport HDL PASS: all non-EP6 data endpoints blocked, suspend/offline reset, idle release, RX/TX commit/rewind, odd-byte bus reset, 7680 incoming bytes, 3840 queued replies and backpressure"
+      ]
+    },
+    {
+      "id": 164190870683,
+      "matches": [
+        "2026-12-31T19:33:40.0842719Z R04 manifest and source-pin self-test PASS (3 checks; no compiler or hardware).",
+        "2026-12-31T19:33:40.1028885Z R04A narrow compatibility self-test PASS 4/4 (synthetic; no compiler or hardware).",
+        "2026-12-31T19:33:40.1109643Z R04B case-distinct JSON regression PASS 5/5 (synthetic; no compiler or hardware).",
+        "2026-12-31T19:33:40.1336159Z R04B actual pinned process-config and Tcl patch PASS 1/1 (no compiler or hardware).",
+        "2026-12-31T19:33:40.2826411Z R07 actual identity source delta PASS 6/6 (4 exact replacements, tamper rejection, double patch rejection; no compiler or hardware).",
+        "2026-12-31T19:33:40.4227779Z R07 actual SDC exception removal PASS 4/4 (exact delta, stock rejection, tamper rejection, double-patch rejection; no compiler or hardware)."
+      ]
+    }
+  ],
+  "conclusion": "Both HDL and Windows jobs passed; source cones/fixture tests only, not full FPGA elaboration",
+  "package": {
+    "name": "Pixsel_Chromatic_Diagnostics_R07.zip",
+    "size_bytes": 49250,
+    "sha256": "1e5dd0e359696479b4abddbf463aab3d69afb79d013653d3df51ac93ed81f3ec"
+  },
+  "hardware_calls": 0,
+  "hardware_authorized": false,
+  "residuals": [
+    "Gowin compile/place-and-route and post-build netlist/pin/clock audit pending",
+    "opaque USB controller and actual enumeration unverified",
+    "stock recovery local SHA verification pending owner build",
+    "native QSPI and physical board/recovery safety unqualified"
+  ]
+}
