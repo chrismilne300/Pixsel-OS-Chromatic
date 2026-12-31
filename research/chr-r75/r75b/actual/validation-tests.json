@@ -1,0 +1,6 @@
+{
+  "scope": "offline report checks; mutated copies in disposable temp directory",
+  "passed": 18,
+  "total": 18,
+  "new_device_operations": 0
+}
