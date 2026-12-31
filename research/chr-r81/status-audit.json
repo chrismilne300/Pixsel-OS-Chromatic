@@ -1,0 +1,37 @@
+{
+  "status": {
+    "raw": "0x70026020",
+    "set_bits": [
+      5,
+      13,
+      14,
+      17,
+      28,
+      29,
+      30
+    ],
+    "required_missing": [],
+    "blocked_set": {
+      "5": "memory_erase (undefined polarity in vendor table)"
+    },
+    "ser_comparison_done": false,
+    "bit5_interpretation": "completion suggested by pinned third-party source, vendor polarity unspecified",
+    "bulk_erase_active": false
+  },
+  "reported_scan_clock_mhz": 1.33,
+  "documented_a_version_config_min_mhz": 15,
+  "holds": [
+    "original status mask blocked; no override in this reviewer",
+    "vendor/exact-device bit5 qualification pending",
+    "physical silicon revision not verified by shared ID",
+    "reported scan clock is not a verified configuration clock",
+    "reported clock below documented A-version configuration minimum",
+    "stock SRAM rehearsal and recovery not performed",
+    "custom electrical and recovery qualifications incomplete"
+  ],
+  "hardware_authorized": false,
+  "device_calls": 0,
+  "checkpoint": "CHR-R81",
+  "source_receipt_sha256": "a15c1a63dc6c724670cc1639c91abb6c18e9a619d9b1bf1f568a046516b11290",
+  "offline_selftest": "PASS 35/35"
+}

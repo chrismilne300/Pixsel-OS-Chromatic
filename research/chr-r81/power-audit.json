@@ -1,0 +1,261 @@
+{
+  "checkpoint": "CHR-R81",
+  "scope": "existing tool estimates only, not actual board measurements",
+  "stock": {
+    "sha256": "4117237d5db995ab35a1b1141ab05a39d2ce391f6f11ee6d1e7c9288a09361bd",
+    "tool": "V1.9.12.04 (64-bit)",
+    "part": "GW5A-EV25UG256CC1/I0",
+    "version": "A",
+    "settings": {
+      "Grade": "Commercial",
+      "Process": "Typical",
+      "Ambient Temperature": "25.000",
+      "Use Custom Theta JA": "false",
+      "Heat Sink": "None",
+      "Air Flow": "LFM_0",
+      "Use Custom Theta SA": "false",
+      "Board Thermal Model": "None",
+      "Use Custom Theta JB": "false",
+      "Related Vcd File": "",
+      "Related Saif File": "",
+      "Filter Glitches": "false",
+      "Default IO Toggle Rate": "0.125",
+      "Default Remain Toggle Rate": "0.125"
+    },
+    "totals": {
+      "Total Power (mW)": "182.665",
+      "Quiescent Power (mW)": "59.632",
+      "Dynamic Power (mW)": "123.033"
+    },
+    "thermal": {
+      "Junction Temperature": "29.910",
+      "Theta JA": "26.880",
+      "Max Allowed Ambient Temperature": "80.090"
+    },
+    "supplies": {
+      "VCC": {
+        "Voltage": "1.200",
+        "Dynamic Current(mA)": "94.814",
+        "Quiescent Current(mA)": "35.020",
+        "Power(mW)": "155.801"
+      },
+      "VCCX": {
+        "Voltage": "3.300",
+        "Dynamic Current(mA)": "1.471",
+        "Quiescent Current(mA)": "3.000",
+        "Power(mW)": "14.753"
+      },
+      "VCCIO18": {
+        "Voltage": "1.800",
+        "Dynamic Current(mA)": "0.302",
+        "Quiescent Current(mA)": "0.104",
+        "Power(mW)": "0.732"
+      },
+      "VCCIO33": {
+        "Voltage": "3.300",
+        "Dynamic Current(mA)": "1.169",
+        "Quiescent Current(mA)": "0.917",
+        "Power(mW)": "6.884"
+      },
+      "VCCLDO": {
+        "Voltage": "1.200",
+        "Dynamic Current(mA)": "0.000",
+        "Quiescent Current(mA)": "3.745",
+        "Power(mW)": "4.495"
+      }
+    },
+    "domains": {
+      "pclk": {
+        "Clock Frequency(Mhz)": "33.555",
+        "Total Dynamic Power(mW)": "0.114"
+      },
+      "hclk": {
+        "Clock Frequency(Mhz)": "16.777",
+        "Total Dynamic Power(mW)": "25.841"
+      },
+      "xclk": {
+        "Clock Frequency(Mhz)": "67.110",
+        "Total Dynamic Power(mW)": "10.143"
+      },
+      "gclk": {
+        "Clock Frequency(Mhz)": "8.389",
+        "Total Dynamic Power(mW)": "0.442"
+      },
+      "sclk": {
+        "Clock Frequency(Mhz)": "40.000",
+        "Total Dynamic Power(mW)": "1.468"
+      },
+      "PHY_CLKOUT": {
+        "Clock Frequency(Mhz)": "60.000",
+        "Total Dynamic Power(mW)": "36.805"
+      },
+      "usbintsclk": {
+        "Clock Frequency(Mhz)": "125.000",
+        "Total Dynamic Power(mW)": "8.747"
+      },
+      "xclk2": {
+        "Clock Frequency(Mhz)": "134.219",
+        "Total Dynamic Power(mW)": "0.025"
+      },
+      "NO CLOCK DOMAIN": {
+        "Clock Frequency(Mhz)": "0.000",
+        "Total Dynamic Power(mW)": "0.000"
+      },
+      "exclk": {
+        "Clock Frequency(Mhz)": "33.555",
+        "Total Dynamic Power(mW)": "12.950"
+      },
+      "ck24": {
+        "Clock Frequency(Mhz)": "24.000",
+        "Total Dynamic Power(mW)": "15.437"
+      }
+    }
+  },
+  "candidate": {
+    "sha256": "3f29b92726374426015d38890a782bc3dac6b0eef5bff13043d5bf3b661d3419",
+    "tool": "V1.9.12.04 (64-bit)",
+    "part": "GW5A-EV25UG256CC1/I0",
+    "version": "A",
+    "settings": {
+      "Grade": "Commercial",
+      "Process": "Typical",
+      "Ambient Temperature": "25.000",
+      "Use Custom Theta JA": "false",
+      "Heat Sink": "None",
+      "Air Flow": "LFM_0",
+      "Use Custom Theta SA": "false",
+      "Board Thermal Model": "None",
+      "Use Custom Theta JB": "false",
+      "Related Vcd File": "",
+      "Related Saif File": "",
+      "Filter Glitches": "false",
+      "Default IO Toggle Rate": "0.125",
+      "Default Remain Toggle Rate": "0.125"
+    },
+    "totals": {
+      "Total Power (mW)": "157.574",
+      "Quiescent Power (mW)": "59.637",
+      "Dynamic Power (mW)": "97.936"
+    },
+    "thermal": {
+      "Junction Temperature": "29.236",
+      "Theta JA": "26.880",
+      "Max Allowed Ambient Temperature": "80.764"
+    },
+    "supplies": {
+      "VCC": {
+        "Voltage": "1.200",
+        "Dynamic Current(mA)": "75.071",
+        "Quiescent Current(mA)": "35.021",
+        "Power(mW)": "132.111"
+      },
+      "VCCX": {
+        "Voltage": "3.300",
+        "Dynamic Current(mA)": "1.258",
+        "Quiescent Current(mA)": "3.000",
+        "Power(mW)": "14.050"
+      },
+      "VCCIO18": {
+        "Voltage": "1.800",
+        "Dynamic Current(mA)": "0.302",
+        "Quiescent Current(mA)": "0.105",
+        "Power(mW)": "0.734"
+      },
+      "VCCIO33": {
+        "Voltage": "3.300",
+        "Dynamic Current(mA)": "0.956",
+        "Quiescent Current(mA)": "0.917",
+        "Power(mW)": "6.184"
+      },
+      "VCCLDO": {
+        "Voltage": "1.200",
+        "Dynamic Current(mA)": "0.000",
+        "Quiescent Current(mA)": "3.745",
+        "Power(mW)": "4.495"
+      }
+    },
+    "domains": {
+      "gclk": {
+        "Clock Frequency(Mhz)": "8.389",
+        "Total Dynamic Power(mW)": "0.092"
+      },
+      "xclk": {
+        "Clock Frequency(Mhz)": "67.110",
+        "Total Dynamic Power(mW)": "5.118"
+      },
+      "sclk": {
+        "Clock Frequency(Mhz)": "40.000",
+        "Total Dynamic Power(mW)": "1.468"
+      },
+      "hclk": {
+        "Clock Frequency(Mhz)": "16.777",
+        "Total Dynamic Power(mW)": "23.152"
+      },
+      "PHY_CLKOUT": {
+        "Clock Frequency(Mhz)": "60.000",
+        "Total Dynamic Power(mW)": "21.451"
+      },
+      "usbintsclk": {
+        "Clock Frequency(Mhz)": "125.000",
+        "Total Dynamic Power(mW)": "8.748"
+      },
+      "xclk2": {
+        "Clock Frequency(Mhz)": "134.219",
+        "Total Dynamic Power(mW)": "0.023"
+      },
+      "pclk": {
+        "Clock Frequency(Mhz)": "33.555",
+        "Total Dynamic Power(mW)": "0.112"
+      },
+      "NO CLOCK DOMAIN": {
+        "Clock Frequency(Mhz)": "0.000",
+        "Total Dynamic Power(mW)": "0.000"
+      },
+      "exclk": {
+        "Clock Frequency(Mhz)": "33.555",
+        "Total Dynamic Power(mW)": "12.950"
+      },
+      "ck24": {
+        "Clock Frequency(Mhz)": "24.000",
+        "Total Dynamic Power(mW)": "15.437"
+      }
+    }
+  },
+  "settings_equal": true,
+  "frequency_domains_equal": true,
+  "delta": {
+    "total_mw": "-25.091",
+    "dynamic_mw": "-25.097",
+    "junction_c": "-0.674",
+    "rail_mw": {
+      "VCC": "-23.690",
+      "VCCX": "-0.703",
+      "VCCIO18": "0.002",
+      "VCCIO33": "-0.700",
+      "VCCLDO": "0.000"
+    },
+    "rail_total_current_ma": {
+      "VCC": "-19.742",
+      "VCCX": "-0.213",
+      "VCCIO18": "0.001",
+      "VCCIO33": "-0.213",
+      "VCCLDO": "0.000"
+    },
+    "clock_dynamic_mw": {
+      "pclk": "-0.002",
+      "hclk": "-2.689",
+      "xclk": "-5.025",
+      "gclk": "-0.350",
+      "sclk": "0.000",
+      "PHY_CLKOUT": "-15.354",
+      "usbintsclk": "0.001",
+      "xclk2": "-0.002",
+      "NO CLOCK DOMAIN": "0.000",
+      "exclk": "0.000",
+      "ck24": "0.000"
+    },
+    "total_percent": "-13.74"
+  },
+  "physical_power_qualified": false,
+  "hardware_calls": 0
+}
