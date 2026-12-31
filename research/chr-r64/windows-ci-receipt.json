@@ -1,0 +1,19 @@
+{
+  "checkpoint": "CHR-R64",
+  "workflow_run": 53004654250,
+  "job": 164119182596,
+  "head_sha": "877f729198d977ba6b51c3a36a818e4d533d52eb",
+  "conclusion": "success",
+  "tests": {
+    "r03_sector": "19/19",
+    "r02": "16/16",
+    "r01": "18/18",
+    "gowin_preflight": "10/10",
+    "r04_manifest_and_pin": "3/3"
+  },
+  "total_windows_synthetic_checks": 66,
+  "physical_device_calls": 0,
+  "compiler_executed": false,
+  "sd_sectors_read": 0,
+  "zip_sha256": "6efbcfb9e35297474aad2f49442579aa3b82916c15f65c81e5a79809a1765215"
+}
