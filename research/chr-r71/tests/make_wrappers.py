@@ -29,7 +29,7 @@ output usb_rxrdy,output [7:0] usb_txdat,output [11:0] usb_txdat_len,
 output usb_txcork,usb_txval,output [12:0] tx_count,tx_free,rx_count,output cartio_stream_reset);
 localparam EP_CTRL=4'd0,EP_CARTIO=4'd6;
 wire [7:0] endpt0_dat=8'hcc;wire [11:0] endpt0_txlen=12'd1;
-wire cuart_txval=1'b1,cuvc_txval=1'b0,cuac_txval=1'b0,endpt0_send;
+wire cuart_txval=1'b1,cuvc_txval=1'b0,cuac_txval=1'b0; wire endpt0_send;
 wire [7:0] cartio_txdat;reg [11:0] cartio_txdat_len;reg cartio_txcork;
 wire cartio_tx_flush,cartio_tx_dval,cartio_rx_rdy,cartio_rx_dval;
 wire [7:0] cartio_tx_data,cartio_rx_data;
