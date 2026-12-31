@@ -1,0 +1,44 @@
+{
+  "checkpoint": "CHR-R76",
+  "commit": "f9cbf8749a18b9df29ec8f7b489c6c58c6a1202b",
+  "workflow_run": 53040332293,
+  "jobs": [
+    {
+      "name": "hdl",
+      "id": 164237952503,
+      "conclusion": "success",
+      "pass": [
+        "R76 HDL PASS: 65536 opcode/arg pairs, 187386 asynchronous hClk edge isolation checks; reset, timeout, identity and both board straps",
+        "R76 reset PASS: 2-sample + 32-cycle USB hold, PLL/ERST loss, 2 full MCU boot delays and idle pins",
+        "R76 transport HDL PASS: 64 independent status combinations, short PHY reset with stopped pClk, all non-EP6 data endpoints blocked, suspend/offline reset, idle release, RX/TX commit/rewind, odd-byte bus reset, 7680 incoming bytes, 3840 queued replies and backpressure"
+      ],
+      "headConfirmed": true
+    },
+    {
+      "name": "windows",
+      "id": 164237952711,
+      "conclusion": "success",
+      "pass": [
+        "R04 manifest and source-pin self-test PASS (3 checks; no compiler or hardware).",
+        "R04A narrow compatibility self-test PASS 4/4 (synthetic; no compiler or hardware).",
+        "R04B case-distinct JSON regression PASS 5/5 (synthetic; no compiler or hardware).",
+        "R04B actual pinned process-config and Tcl patch PASS 1/1 (no compiler or hardware).",
+        "R09 actual identity source delta PASS 8/8 (6 exact replacements, tamper rejection, double patch rejection; no compiler or hardware).",
+        "R09 actual SDC exception removal PASS 4/4 (exact delta, stock rejection, tamper rejection, double-patch rejection; no compiler or hardware)."
+      ],
+      "headConfirmed": true
+    }
+  ],
+  "initial_ci_failure": "Linux fixture path omitted pinned system_monitor.sv; corrected workflow setup only; R09 payload unchanged.",
+  "actual_gowin_compilation": false,
+  "device_calls": 0,
+  "hardware_load_authorized": false,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ]
+}
