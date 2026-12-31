@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CHR-R75B",
+  "baseline_receipt_sha256": "eedc80b51fe56d6d3c181bc7597c98f38bcee3e72c6c7dba5473a036bb77d29e",
+  "baseline_result": {
+    "schema": "pixsel.chromatic.r75a-review/1",
+    "status": "STOCK_OWNER_OBSERVATIONS_AND_SCAN_CONSISTENT",
+    "failed_checks": [],
+    "evidence_scope": "SUPPLIED_RECEIPT_AND_OWNER_OBSERVATIONS_ONLY",
+    "device_attested": false,
+    "flash_equivalence_proven": false,
+    "reload_qualified": false,
+    "custom_recovery_proven": false,
+    "programming_authorized": false,
+    "usb03_08_authorized": false
+  },
+  "owner_procedure_confirmation": "Owner explicitly affirmed previous power-cycle procedure with official rechargeable pack and approved stock-only reload. The normalized observations reflect the confirmed procedure, not independently measured power state.",
+  "owner_authorized_stock_only_reload": true,
+  "custom_firmware_authorized": false,
+  "physical_reload_performed": false,
+  "windows_offline_ci": {
+    "commit": "5ed37b1e3b16721d20ed889903f6f82b15d0d4a8",
+    "run_id": 53037370912,
+    "job_id": 164228237404,
+    "conclusion": "success",
+    "passed": 40,
+    "total": 40,
+    "log_line": "CHR-R75B SELFTEST PASS 40/40 (synthetic, zero device calls)"
+  },
+  "scope": "PowerShell parsing and synthetic pure gates/temp-file guard only. Actual loader, Windows live PnP, device restart and timeout behavior of live device untested.",
+  "files": {
+    "Stock-Reload-R75B.ps1": "f48dbc81478256dd40e7b694bced1c85d0d6f8001d6278b8a89a09f83312d805",
+    "Start-Stock-Reload.cmd": "97562a49e86fac9a88da2294ac3ff2e89d00eea546ed642098da4f97a1ef2ead",
+    "README.txt": "c56434e496541b0b83c9d133e5db900fc18fc331acbe5e6884b6a6bd631c39c0"
+  }
+}
