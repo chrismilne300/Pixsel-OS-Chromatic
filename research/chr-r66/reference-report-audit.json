@@ -1,0 +1,516 @@
+{
+  "checkpoint": "CHR-R66",
+  "reference_target": "GW5A-EV25UG256CC1/I0 A",
+  "tool": "V1.9.12.04 (64-bit)",
+  "constraints": {
+    "cst_git_blob": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+    "sdc_git_blob": "66a8415cb6226958e4d9f22a5294b1090c0f7972"
+  },
+  "stock": {
+    "reports_sha256": {
+      "evt1_x2.pin.html": "3b9812c6522930057b41dd923c190efc5d874df407469b415b82e4bb83529f44",
+      "evt1_x2_tr_content.html": "67251ced6cab0d921ae6b8109b5d364693715ebdccbd6093210b7c0237689dfd",
+      "evt1_x2.rpt.txt": "8e799cacebfc4f0b52e4ac79525531f965a240e2c878a77dc54172c9b10fc805",
+      "evt1_x2.power.html": "4117237d5db995ab35a1b1141ab05a39d2ce391f6f11ee6d1e7c9288a09361bd",
+      "gowin.stdout(1).log": "5efc073b5c9ba754b72efd6f831b81a9c19a1b3be9fa0a7165f1684a8fc52106",
+      "evt1_x2.rpt.html": "df2fd88e1c2dc947298b408647aad14b694fc5eb3f6dbbfdd68da58d7f4e1c39",
+      "evt1_x2.tr.html": "59d314095cd6e0b5e605157ab814fa5817f2b2ed2b0065351bf1e31bdb65bc02",
+      "evt1_x2_tr_cata.html": "83d548957d7313c432375aca125570bb11e2494ef0efc7e5a77eafd2b142f47e"
+    },
+    "resource": {
+      "Logic": {
+        "used": 16234.0,
+        "total": 23040.0,
+        "reported_pct": 71
+      },
+      "Register": {
+        "used": 8525.0,
+        "total": 23595.0,
+        "reported_pct": 37
+      },
+      "CLS": {
+        "used": 10131.0,
+        "total": 11520.0,
+        "reported_pct": 88
+      },
+      "I/O Port": {
+        "used": 125.0,
+        "total": 191.0,
+        "reported_pct": 66
+      },
+      "BSRAM": {
+        "used": 44.0,
+        "total": 56.0,
+        "reported_pct": 79
+      },
+      "DSP": {
+        "used": 11.5,
+        "total": 28.0,
+        "reported_pct": 42
+      },
+      "ADC": {
+        "used": 1.0,
+        "total": 1.0,
+        "reported_pct": 100
+      },
+      "PRIMARY": {
+        "used": 8.0,
+        "total": 8.0,
+        "reported_pct": 100
+      },
+      "LW": {
+        "used": 8.0,
+        "total": 8.0,
+        "reported_pct": 100
+      },
+      "GCLK_PIN": {
+        "used": 32.0,
+        "total": 40.0,
+        "reported_pct": 80
+      },
+      "CLKDIV": {
+        "used": 1.0,
+        "total": 16.0,
+        "reported_pct": 7
+      },
+      "DHCE": {
+        "used": 1.0,
+        "total": 16.0,
+        "reported_pct": 7
+      },
+      "PLLA": {
+        "used": 2.0,
+        "total": 6.0,
+        "reported_pct": 34
+      }
+    },
+    "power_mw": 182.665,
+    "paths_analyzed": 42618,
+    "endpoints_analyzed": 27682,
+    "setup_violated_endpoints": 0,
+    "hold_violated_endpoints": 0,
+    "tns_rows_total": 22,
+    "tns_nonzero": [],
+    "min_reported_slack_ns": {
+      "setup": 0.993,
+      "hold": 0.13,
+      "recovery": 0.892,
+      "removal": 0.05,
+      "minimum_pulse_width": 1.965
+    },
+    "negative_detail_paths": {
+      "setup": [],
+      "hold": [],
+      "recovery": [],
+      "removal": []
+    },
+    "fmax": {
+      "sclk": {
+        "constraint": "40.000(MHz)",
+        "actual": "123.073(MHz)"
+      },
+      "usbintsclk": {
+        "constraint": "125.000(MHz)",
+        "actual": "220.814(MHz)"
+      },
+      "xclk2": {
+        "constraint": "134.219(MHz)",
+        "actual": "366.250(MHz)"
+      },
+      "pclk": {
+        "constraint": "33.555(MHz)",
+        "actual": "43.340(MHz)"
+      },
+      "gclk": {
+        "constraint": "8.389(MHz)",
+        "actual": "129.245(MHz)"
+      },
+      "xclk": {
+        "constraint": "67.110(MHz)",
+        "actual": "110.410(MHz)"
+      },
+      "hclk": {
+        "constraint": "16.777(MHz)",
+        "actual": "22.921(MHz)"
+      },
+      "PHY_CLKOUT": {
+        "constraint": "60.000(MHz)",
+        "actual": "77.075(MHz)"
+      }
+    },
+    "pin_locations_match": 125,
+    "pin_properties_match": 223,
+    "warning_lines": 211,
+    "error_lines": 0,
+    "warning_codes": {
+      "CK3000": 7,
+      "CV0016": 9,
+      "EX1998": 9,
+      "EX2478": 9,
+      "EX2565": 70,
+      "EX2582": 3,
+      "EX3073": 3,
+      "EX3670": 1,
+      "EX3780": 2,
+      "EX3791": 31,
+      "EX3801": 1,
+      "EX4160": 1,
+      "IF0005": 6,
+      "NL0002": 59
+    },
+    "unresolved_clock_relationships": [
+      "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\" and \"QSPI_CLK\"",
+      "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\""
+    ]
+  },
+  "reference": {
+    "reports_sha256": {
+      "evt1_x2.pin(1).html": "ade5f82316115782bb09e6e81173c7bcbedbe2dd3a066061dbc2488bc954d083",
+      "evt1_x2_tr_content(1).html": "1b1a6b0adf8a5ec4f3b62864a7ad72e218e68c0ab792b419489d182f029d80cc",
+      "evt1_x2.rpt(1).txt": "0133590d552a626789eb6118a4a6f3b51ebe938ded1a3838f4ad5832e579ea16",
+      "evt1_x2.power(1).html": "6820ae1f076ca712b0b0b96b9556d162c7a582f761aabf9419a6cad3e11315f5",
+      "gowin.stdout(2).log": "cfcefd6ea349274458b2c25577d44164ab2256bab392e66b001eaa002811b32a",
+      "evt1_x2.rpt(1).html": "129fe51db3d855519a5884be8cbc3733ccbac18b7f440d472f212d6eea3bc2e0",
+      "evt1_x2.tr(1).html": "59d314095cd6e0b5e605157ab814fa5817f2b2ed2b0065351bf1e31bdb65bc02",
+      "evt1_x2_tr_cata(1).html": "cddf60351084d54c80572dabcb319061624fd1650022d40761e9273f86861fdf",
+      "evt1_x2.tr": "6a6efa23730629f4c090be474a6443e96bd332f4ff97234ebe770e6a9e0e2fd3",
+      "evt1_x2.pr": "2570c966604e1f68cf3e4ad4d7c86adbdd41bba951864181f817db446a1fbca1",
+      "evt1_x2.timing_paths": "c601833e4a1c126624d35ac660ef8dce0527b73ca5a28a582d1c99c9d074886f"
+    },
+    "resource": {
+      "Logic": {
+        "used": 16901.0,
+        "total": 23040.0,
+        "reported_pct": 74
+      },
+      "Register": {
+        "used": 8900.0,
+        "total": 23595.0,
+        "reported_pct": 38
+      },
+      "CLS": {
+        "used": 10265.0,
+        "total": 11520.0,
+        "reported_pct": 90
+      },
+      "I/O Port": {
+        "used": 125.0,
+        "total": 191.0,
+        "reported_pct": 66
+      },
+      "BSRAM": {
+        "used": 49.0,
+        "total": 56.0,
+        "reported_pct": 88
+      },
+      "DSP": {
+        "used": 11.5,
+        "total": 28.0,
+        "reported_pct": 42
+      },
+      "ADC": {
+        "used": 1.0,
+        "total": 1.0,
+        "reported_pct": 100
+      },
+      "PRIMARY": {
+        "used": 8.0,
+        "total": 8.0,
+        "reported_pct": 100
+      },
+      "LW": {
+        "used": 8.0,
+        "total": 8.0,
+        "reported_pct": 100
+      },
+      "GCLK_PIN": {
+        "used": 32.0,
+        "total": 40.0,
+        "reported_pct": 80
+      },
+      "CLKDIV": {
+        "used": 1.0,
+        "total": 16.0,
+        "reported_pct": 7
+      },
+      "DHCE": {
+        "used": 1.0,
+        "total": 16.0,
+        "reported_pct": 7
+      },
+      "PLLA": {
+        "used": 2.0,
+        "total": 6.0,
+        "reported_pct": 34
+      }
+    },
+    "power_mw": 204.52,
+    "paths_analyzed": 45505,
+    "endpoints_analyzed": 28999,
+    "setup_violated_endpoints": 2,
+    "hold_violated_endpoints": 0,
+    "tns_rows_total": 22,
+    "tns_nonzero": [
+      {
+        "clock": "xclk2",
+        "type": "Setup",
+        "tns_ns": -0.03,
+        "endpoints": 2
+      }
+    ],
+    "min_reported_slack_ns": {
+      "setup": 0.466,
+      "hold": 0.192,
+      "recovery": -0.015,
+      "removal": 0.266,
+      "minimum_pulse_width": 1.958
+    },
+    "negative_detail_paths": {
+      "setup": [],
+      "hold": [],
+      "recovery": [
+        {
+          "slack_ns": -0.015,
+          "from": "memrst_s0/Q",
+          "to": "u_mem_system_top/iMultiPortRamCtrl/iPsramController/gdq[4].oser4_dq/RESET",
+          "from_clock": "xclk2:[R]",
+          "to_clock": "xclk2:[F]"
+        },
+        {
+          "slack_ns": -0.015,
+          "from": "memrst_s0/Q",
+          "to": "u_mem_system_top/iMultiPortRamCtrl/iPsramController/gdq[2].oser4_dq/RESET",
+          "from_clock": "xclk2:[R]",
+          "to_clock": "xclk2:[F]"
+        }
+      ],
+      "removal": []
+    },
+    "fmax": {
+      "sclk": {
+        "constraint": "40.000(MHz)",
+        "actual": "108.223(MHz)"
+      },
+      "usbintsclk": {
+        "constraint": "125.000(MHz)",
+        "actual": "174.411(MHz)"
+      },
+      "xclk2": {
+        "constraint": "134.219(MHz)",
+        "actual": "385.133(MHz)"
+      },
+      "pclk": {
+        "constraint": "33.555(MHz)",
+        "actual": "46.754(MHz)"
+      },
+      "gclk": {
+        "constraint": "8.389(MHz)",
+        "actual": "110.544(MHz)"
+      },
+      "xclk": {
+        "constraint": "67.110(MHz)",
+        "actual": "122.373(MHz)"
+      },
+      "hclk": {
+        "constraint": "16.777(MHz)",
+        "actual": "22.442(MHz)"
+      },
+      "PHY_CLKOUT": {
+        "constraint": "60.000(MHz)",
+        "actual": "86.474(MHz)"
+      }
+    },
+    "pin_locations_match": 125,
+    "pin_properties_match": 223,
+    "warning_lines": 213,
+    "error_lines": 0,
+    "warning_codes": {
+      "CK3000": 8,
+      "CV0016": 7,
+      "EX1998": 9,
+      "EX2478": 9,
+      "EX2565": 70,
+      "EX2582": 6,
+      "EX3073": 3,
+      "EX3670": 1,
+      "EX3780": 2,
+      "EX3791": 31,
+      "EX3801": 1,
+      "EX4160": 1,
+      "IF0005": 6,
+      "NL0002": 59
+    },
+    "unresolved_clock_relationships": [
+      "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\" and \"QSPI_CLK\"",
+      "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\""
+    ]
+  },
+  "pin_report_field_differences": [
+    {
+      "port": "CART_AUDIN",
+      "field": "Dir.",
+      "stock": "in",
+      "reference": "io"
+    },
+    {
+      "port": "CART_AUDIN",
+      "field": "Drive",
+      "stock": "OFF",
+      "reference": "8"
+    },
+    {
+      "port": "CART_AUDIN",
+      "field": "Hysteresis",
+      "stock": "ON",
+      "reference": "OFF"
+    },
+    {
+      "port": "CART_AUDIN",
+      "field": "Pull Strength",
+      "stock": "MEDIUM",
+      "reference": "WEAK"
+    },
+    {
+      "port": "CART_A[0]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[10]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[11]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[12]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[13]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[14]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[15]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[1]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[2]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[3]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[4]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[5]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[6]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[7]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[8]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    },
+    {
+      "port": "CART_A[9]",
+      "field": "Dir.",
+      "stock": "out",
+      "reference": "io"
+    }
+  ],
+  "warnings_code_delta": {
+    "CK3000": 1,
+    "CV0016": -2,
+    "EX2582": 3
+  },
+  "new_unresolved_clock_relationships": [
+    "Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\""
+  ],
+  "resource_used_delta": {
+    "Logic": 667.0,
+    "Register": 375.0,
+    "CLS": 134.0,
+    "I/O Port": 0.0,
+    "BSRAM": 5.0,
+    "DSP": 0.0,
+    "ADC": 0.0,
+    "PRIMARY": 0.0,
+    "LW": 0.0,
+    "GCLK_PIN": 0.0,
+    "CLKDIV": 0.0,
+    "DHCE": 0.0,
+    "PLLA": 0.0
+  },
+  "power_delta_mw": 21.855,
+  "qualification": {
+    "reference_compilation": "PASS",
+    "pin_constraint_comparison": "PASS",
+    "reference_sta": "FAIL",
+    "hardware_deployment": "BLOCKED",
+    "cdc_review": "OPEN",
+    "external_bus_assumptions": "OPEN",
+    "bitstreams_independently_read_back": false,
+    "device_calls": 0,
+    "firmware_loaded": false
+  }
+}
