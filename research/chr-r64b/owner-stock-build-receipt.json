@@ -1,0 +1,60 @@
+{
+  "checkpoint": "CHR-R64B-OWNER-STOCK-BUILD",
+  "evidence": "owner-provided R04B report; hashes reported by owner script, not independently read back",
+  "owner_report_sha256": "88ca3d6137c629b536548e080c6b0bdf112a9b14c4c1de3343567d3999587ed6",
+  "schema": "pixsel.chromatic.gowin-build/1",
+  "tool": "CHR-R64B",
+  "mode": "STOCK_REFERENCE_COMPAT_COMPILE_ONLY",
+  "created_utc": "2026-12-31T17:33:10.0899313Z",
+  "target_part": "GW5A-EV25UG256CC1/I0",
+  "target_revision": "A",
+  "source_commit": "a01aa375147943cbcd4a41f41585220d55e0c28a",
+  "submodule_commit": "44f43d5797cf6e67480c156b47974d6f1ca9ce4a",
+  "manifest_sha256": "47cff51e3448d5349a10b49faf3507b0827e75411a654d8c94617b34ff1e89bd",
+  "status": "STOCK_OUTPUT_PRESENT_REVIEW_REQUIRED",
+  "stage": "complete",
+  "compiler_version": "",
+  "compiler_file_version": "",
+  "compiler_sha256": "585c12968550a960d1021287742672ff9d6bbeaee5623f6811dfc1f907a4af41",
+  "compatibility_delta": {
+    "option": "gen_text_timing_rpt",
+    "requested_value": 0,
+    "change": "omit explicitly disabled unsupported formatting option",
+    "original_sha256": "c877c984c2954c513c47e1a559824510a4b25dee1f6c41949039fb20224cb547",
+    "patched_sha256": "fd56d408cfe297421954de6ebda4b192c0939d85af09c432d95294f0a3df8a43",
+    "process_config_sha256": "5fa33fabe888d640fc64a073d006661e8476791148914148fab9cbf28c127406"
+  },
+  "source_verified": true,
+  "pinned_inputs_verified": 89,
+  "compilation_attempted": true,
+  "compile_exit_code": 0,
+  "output_warning_lines": 211,
+  "output_error_lines": 0,
+  "artifacts": [
+    {
+      "name": "evt1_x2.fs",
+      "size_bytes": 7465794,
+      "sha256": "96e43922650dc75bef514ca5b34c26c7ff82cc3ea783526937510d38e60e1a37"
+    },
+    {
+      "name": "evt1_x2.bin",
+      "size_bytes": 928574,
+      "sha256": "d6ba98485cb212a52ab68e2b1eaa47095f97862dd6f1f92184b556fba5572df0"
+    }
+  ],
+  "timing_reviewed": false,
+  "pin_map_reviewed": false,
+  "diagnostic_candidate_qualified": false,
+  "firmware_loaded": false,
+  "device_calls": 0,
+  "cart_commands": false,
+  "sd_sectors_read": 0,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ]
+}
