@@ -1,0 +1,557 @@
+{
+  "stock_report_sha256": "8e799cacebfc4f0b52e4ac79525531f965a240e2c878a77dc54172c9b10fc805",
+  "candidate_report_sha256": "327fd40084688f0890f55ceb00dd6c34c835e5b50b39303ae4fa722e2cdc0743",
+  "candidate_netlist_sha256": "ade90bbf0c295ab5a33ff964bf3130282d3a459df8ca6183c39bbdebcb9979c4",
+  "rows_in_all_package_pins_table": 191,
+  "identical_rows": 183,
+  "differences": [
+    {
+      "site": "T12/1",
+      "signal": "CART_D[0]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "R10/1",
+      "signal": "CART_D[3]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "T10/1",
+      "signal": "CART_D[4]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "R11/1",
+      "signal": "CART_D[1]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "T11/1",
+      "signal": "CART_D[2]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "R9/1",
+      "signal": "CART_D[5]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "T9/1",
+      "signal": "CART_D[6]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    },
+    {
+      "site": "R8/2",
+      "signal": "CART_D[7]",
+      "changes": [
+        {
+          "field": "direction",
+          "stock": "io",
+          "candidate": "out"
+        }
+      ],
+      "actual_netlist": {
+        "primitive": "TBUF",
+        "constant_input": "GND",
+        "output_enable_net": "CART_CLK_d"
+      }
+    }
+  ],
+  "configuration_related_rows": {
+    "F15/7": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOT19[A]",
+      "configuration_alias": "EMCCLK",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus0"
+    },
+    "H13/7": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOT25[A]",
+      "configuration_alias": "MODE0",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus0"
+    },
+    "H12/7": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOT25[B]",
+      "configuration_alias": "MODE1",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus0"
+    },
+    "G12/7": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOT27[A]",
+      "configuration_alias": "MODE2",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus0"
+    },
+    "H14/7": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOT27[B]",
+      "configuration_alias": "DONE",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus0"
+    },
+    "E6/5": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB10[A]",
+      "configuration_alias": "D06/SSPI_CS_N",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "C6/5": {
+      "signal": "AUD_DIN",
+      "direction": "out",
+      "site": "IOB12[A]",
+      "configuration_alias": "GCLKT_10B/D15/SSPI_WPN/SSI2",
+      "io_type": "LVCMOS33",
+      "drive": "16",
+      "pull_mode": "NONE",
+      "pci_clamp": "OFF",
+      "hysteresis": "OFF",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "B6/5": {
+      "signal": "FPGA_LED_B",
+      "direction": "out",
+      "site": "IOB14[A]",
+      "configuration_alias": "SSPI_CLK",
+      "io_type": "LVCMOS33",
+      "drive": "16",
+      "pull_mode": "NONE",
+      "pci_clamp": "OFF",
+      "hysteresis": "OFF",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "C1/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB31[B]",
+      "configuration_alias": "GCLKC_10A/D01/MOSI/MI0/BPLL_C_FB0",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "D2/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB33[A]",
+      "configuration_alias": "GCLKT_9A/D13/MCS_N/BPLL_T_IN1",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "H5/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB52[A]",
+      "configuration_alias": "RECONFIG_N",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "G2/4": {
+      "signal": "I2S_WS",
+      "direction": "in",
+      "site": "IOB54[A]",
+      "configuration_alias": "GCLKT_11B/D10/MI2",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "NONE",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "G1/4": {
+      "signal": "I2S_BCLK",
+      "direction": "out",
+      "site": "IOB54[B]",
+      "configuration_alias": "GCLKC_11B/MI3/BPLL_C_FB1",
+      "io_type": "LVCMOS33",
+      "drive": "8",
+      "pull_mode": "NONE",
+      "pci_clamp": "OFF",
+      "hysteresis": "OFF",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "H2/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB58[A]",
+      "configuration_alias": "D00/DIN/MISO/MI1",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "H1/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB62[A]",
+      "configuration_alias": "CCLK",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "bus1"
+    },
+    "F4/4": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOB64[A]",
+      "configuration_alias": "READY",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "-"
+    },
+    "H3/10": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOR1[A]",
+      "configuration_alias": "TCK",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "-"
+    },
+    "H4/10": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOR1[B]",
+      "configuration_alias": "TDI",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "-"
+    },
+    "J5/10": {
+      "signal": "-",
+      "direction": "in",
+      "site": "IOR3[A]",
+      "configuration_alias": "TMS",
+      "io_type": "LVCMOS33",
+      "drive": "OFF",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "ON",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "-"
+    },
+    "J4/10": {
+      "signal": "-",
+      "direction": "out",
+      "site": "IOR3[B]",
+      "configuration_alias": "TDO",
+      "io_type": "LVCMOS33",
+      "drive": "8",
+      "pull_mode": "UP",
+      "pci_clamp": "OFF",
+      "hysteresis": "OFF",
+      "open_drain": "OFF",
+      "vref": "OFF",
+      "single_resistor": "OFF",
+      "diff_resistor": "OFF",
+      "bank_vccio": "3.3",
+      "pull_strength": "MEDIUM",
+      "ctle": "NONE",
+      "adc_input": "-"
+    }
+  },
+  "dedicated_configuration_aliases_unassigned_to_user_logic": [
+    "DONE",
+    "MODE0",
+    "MODE1",
+    "MODE2",
+    "READY",
+    "RECONFIG_N",
+    "TCK",
+    "TDI",
+    "TDO",
+    "TMS"
+  ],
+  "process_config_fields": 99,
+  "config_delta": {
+    "USERCODE": [
+      "1337D00D",
+      "50585276"
+    ]
+  },
+  "retained_options": {
+    "JTAG": false,
+    "MODE_IO": false,
+    "DONE": false,
+    "READY": false,
+    "RECONFIG_N": false,
+    "BACKGROUND_PROGRAMMING": "jtag_sspi_qsspi",
+    "CRC_CHECK": true,
+    "SECURITY_BIT": true,
+    "SSPI": true,
+    "MSPI": true,
+    "CPU": true,
+    "I2C": true,
+    "MULTIBOOT_MODE": "Single",
+    "MSPI_JUMP": false,
+    "PROGRAM_DONE_BYPASS": false,
+    "turn_off_bg": false
+  },
+  "scope": "Actual compiler reports and visible netlist; 191 listed I/O rows, not all 256 package balls; no physical strap voltages, startup timing, board wiring or actual recovery observed"
+}

@@ -1,0 +1,296 @@
+{
+  "community_commit": "a637538ca326df6c8f9483b46426368e5ad62c02",
+  "loader_v111_commit": "85be4fa02b2dd6a83716d7dfac3d25bbd260ff7b",
+  "loader_v120_commit": "befbab4f646207dbaf1daf8b144dd980ad283dd5",
+  "verified_blobs": {
+    "r85_sources/v111/gowin.cpp": "13834946bfb5a6dc77153765a32af2f5b3164458",
+    "r85_sources/v111/gwu2x_jtag.cpp": "764abad0f48c898583a580c98c4128db6ab73a76",
+    "r85_sources/v111/fsparser.cpp": "3d9a22ce15c0580b444dfb0404fb03692d80abe6",
+    "r70_sources/loader/gowin.cpp": "4c25190837300d599ba94ae27d250d6b6377bd45",
+    "r70_sources/loader/gwu2x_jtag.cpp": "764abad0f48c898583a580c98c4128db6ab73a76",
+    "r70_sources/loader/fsparser.cpp": "19820763b897696da6094b5d12bb0a1904de5d1b",
+    "r85_sources/community/cli.py": "807070dde20de227aa9e41201beb580ab67337b4",
+    "r85_sources/community/README.md": "e76f6908107936d4160117e6a725e128156bd142"
+  },
+  "identical_gowin_methods": {
+    "detectFamily": {
+      "identical": true,
+      "sha256_v111": "a832bd270fd1cd53c13801abb3f0e2a7b70a84ae1c9bbdba774a235e2a254484",
+      "sha256_v120": "a832bd270fd1cd53c13801abb3f0e2a7b70a84ae1c9bbdba774a235e2a254484"
+    },
+    "send_command": {
+      "identical": true,
+      "sha256_v111": "b8c3f143b33356b91caa8ca490f16c05d05064f0786b8dde640814cf14d596b7",
+      "sha256_v120": "b8c3f143b33356b91caa8ca490f16c05d05064f0786b8dde640814cf14d596b7"
+    },
+    "readReg32": {
+      "identical": true,
+      "sha256_v111": "6304d25589362eb6396e46e67c51a05eb4c5d7b97dbe1ace067b7357a1094aff",
+      "sha256_v120": "6304d25589362eb6396e46e67c51a05eb4c5d7b97dbe1ace067b7357a1094aff"
+    },
+    "reset": {
+      "identical": true,
+      "sha256_v111": "788ccafad752fd3e8c2c4c87c060e1193aa833b7cc6fbdd24e414edd504f2704",
+      "sha256_v120": "788ccafad752fd3e8c2c4c87c060e1193aa833b7cc6fbdd24e414edd504f2704"
+    },
+    "programSRAM": {
+      "identical": true,
+      "sha256_v111": "05b8a29f357399e26f95ad4f105f1f375410f467a51af2b5e092214fc4ecda2d",
+      "sha256_v120": "05b8a29f357399e26f95ad4f105f1f375410f467a51af2b5e092214fc4ecda2d"
+    },
+    "program": {
+      "identical": true,
+      "sha256_v111": "9f6bd76f7b066331baf3f42e16056335d65e7de6eb4c2a55d88a51a745a756be",
+      "sha256_v120": "9f6bd76f7b066331baf3f42e16056335d65e7de6eb4c2a55d88a51a745a756be"
+    },
+    "enableCfg": {
+      "identical": true,
+      "sha256_v111": "98ee98b4e9f51a6b0eae5f9f517f1721eaed600b18c2ee2650f2ad1e1d3411bb",
+      "sha256_v120": "98ee98b4e9f51a6b0eae5f9f517f1721eaed600b18c2ee2650f2ad1e1d3411bb"
+    },
+    "disableCfg": {
+      "identical": true,
+      "sha256_v111": "631fee7e01bacdc870052899bd7fa4b6ac0a8347b65cbd6c1dd1bedbd57860cf",
+      "sha256_v120": "631fee7e01bacdc870052899bd7fa4b6ac0a8347b65cbd6c1dd1bedbd57860cf"
+    },
+    "readStatusReg": {
+      "identical": true,
+      "sha256_v111": "52350c5c49ffd321f32e9bbc9eb067dd4a05403a759a104e3f4f0effac1837c5",
+      "sha256_v120": "52350c5c49ffd321f32e9bbc9eb067dd4a05403a759a104e3f4f0effac1837c5"
+    },
+    "readUserCode": {
+      "identical": true,
+      "sha256_v111": "4f81d40b2d18a4ef43da1d481672fab65e73d366ee4c4a80d44fbcff4718da9a",
+      "sha256_v120": "4f81d40b2d18a4ef43da1d481672fab65e73d366ee4c4a80d44fbcff4718da9a"
+    },
+    "pollFlag": {
+      "identical": true,
+      "sha256_v111": "73d20a7b2bae14958ce633024bb426ef614068efb5601405cddcf082f87bcef1",
+      "sha256_v120": "73d20a7b2bae14958ce633024bb426ef614068efb5601405cddcf082f87bcef1"
+    },
+    "writeSRAM": {
+      "identical": true,
+      "sha256_v111": "4c15dd2348a7f334ece6d306fd5d8d53687f272ff9bb001c3581935dd60decce",
+      "sha256_v120": "4c15dd2348a7f334ece6d306fd5d8d53687f272ff9bb001c3581935dd60decce"
+    },
+    "eraseSRAM": {
+      "identical": true,
+      "sha256_v111": "c7146219b05d0fdb4725a8b5b5a5cfd06008a93e92f9e51da16f28d557c9790c",
+      "sha256_v120": "c7146219b05d0fdb4725a8b5b5a5cfd06008a93e92f9e51da16f28d557c9790c"
+    },
+    "sendClkUs": {
+      "identical": true,
+      "sha256_v111": "388cb775dfd6d5d9597b486e0a99cdbc7b73db83e822dceaa5710e810cc6d3b4",
+      "sha256_v120": "388cb775dfd6d5d9597b486e0a99cdbc7b73db83e822dceaa5710e810cc6d3b4"
+    }
+  },
+  "gwu2x_bridge_byte_identical": true,
+  "checksum_summation_loop_identical": true,
+  "stock_top_sha256": "659a7fb66e45ffb055dcc2ca3c3f1cf6978db14898e1709b2b1386fc15cbd5a8",
+  "stock_usb_switch_off_is_logic_state": true,
+  "fake_scenarios": [
+    {
+      "name": "normal",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": null,
+      "printed": "PASS",
+      "body_entered": false
+    },
+    {
+      "name": "missing-file",
+      "fake_process_calls": [],
+      "fake_serial_events": [],
+      "simulated_sleep_calls": 0,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "load-nonzero",
+      "fake_process_calls": [
+        "load"
+      ],
+      "fake_serial_events": [],
+      "simulated_sleep_calls": 0,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "load-exception",
+      "fake_process_calls": [
+        "load"
+      ],
+      "fake_serial_events": [],
+      "simulated_sleep_calls": 0,
+      "exception": "OSError",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "no-port",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [],
+      "simulated_sleep_calls": 20,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "serial-open-exception",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "OSError",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "body-exception",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "RuntimeError",
+      "printed": "",
+      "body_entered": true
+    },
+    {
+      "name": "short-reply",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "wrong-command-reply",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": false
+    },
+    {
+      "name": "wrong-payload",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": null,
+      "printed": "FAIL",
+      "body_entered": false
+    },
+    {
+      "name": "unrelated-first-port-echo",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "AA_UNRELATED",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": null,
+      "printed": "PASS",
+      "body_entered": false
+    },
+    {
+      "name": "reset-nonzero-after-echo",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "SystemExit",
+      "printed": "PASS",
+      "body_entered": false
+    },
+    {
+      "name": "reset-exception-after-echo",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "OSError",
+      "printed": "PASS",
+      "body_entered": false
+    },
+    {
+      "name": "body-error-plus-reset-error",
+      "fake_process_calls": [
+        "load",
+        "reset"
+      ],
+      "fake_serial_events": [
+        "FAKE_PORT",
+        "serial-clear",
+        "serial-close"
+      ],
+      "simulated_sleep_calls": 1,
+      "exception": "SystemExit",
+      "printed": "",
+      "body_entered": true
+    }
+  ],
+  "scenario_count": 14,
+  "scope": "exact pinned source comparison and 14 fake recovery-wrapper cases; not hardware test, no external program started or USB accessed"
+}
