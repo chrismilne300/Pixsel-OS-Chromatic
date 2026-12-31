@@ -1,0 +1,12 @@
+{
+  "checkpoint": "CHR-R79",
+  "commit": "040da5614e6201d3e7f8ab430179c82ddec00ef8",
+  "workflow_run": 53043439498,
+  "job_id": 164248199415,
+  "windows_selftest": "PASS 5/5",
+  "frame_reference_vector": "PASS",
+  "actual_candidate_frame_check": "PASS",
+  "in_memory_tamper_checks": "PASS 6/6",
+  "device_calls": 0,
+  "firmware_load_authorized": false
+}
