@@ -1,0 +1,23 @@
+{
+  "checkpoint": "CHR-R67A",
+  "owner_R67_failure": {
+    "report_sha256": "60fbfbb22140bbf94d76079dae46cc61fa239b0056358534fe7de7ff569133bd",
+    "stdout_sha256": "ba51a63d4e60aa611e11f3fab72ff85335e8f6298169d16bf5d0e5752f80fe45",
+    "stderr_sha256": "09504262ba8b18e11e08904fe79f21385fbc8ef26d038c6732e1a9e392bdd892",
+    "verified_inputs": 92,
+    "exit_code": 1,
+    "warning_lines": 215,
+    "error_lines": 3,
+    "synthesis_completed": true,
+    "physical_constraint_parsed": true,
+    "error_code": "TA2003",
+    "error_target": "u_emu_system_top/u_cart/CART_DIN_r1_*",
+    "original_sdc_lines": [
+      51,
+      52
+    ],
+    "artifacts": [],
+    "device_calls": 0,
+    "firmware_loaded": false
+  }
+}

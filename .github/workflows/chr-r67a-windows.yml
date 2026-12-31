@@ -1,0 +1,31 @@
+name: CHR-R67A Windows exact isolated SDC repair
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r67a/diagnostics/**'
+      - 'research/chr-r67a/fixtures/**'
+      - '.github/workflows/chr-r67a-windows.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Preserve pinned input bytes
+        shell: powershell
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify exact isolated constraint repair and original source deltas
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r67a/diagnostics/Build-Gowin-R06A.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          & 'research/chr-r65/diagnostics/Scan-R03.ps1' -SelfTest
+          & $p -SelfTest -CompatFixtureDirectory 'research/chr-r65/fixtures' -DiagnosticFixtureDirectory 'research/chr-r67/upstream' -SdcFixtureFile 'research/chr-r67a/fixtures/evt1_x2.sdc'

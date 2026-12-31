@@ -1,0 +1,30 @@
+{
+  "checkpoint": "CHR-R67",
+  "source_commit": "889233f7f73f33f3c89c8ec21cc10a8831a3acc9",
+  "workflow_run": 53015746105,
+  "hdl_job": 164156377040,
+  "windows_job": 164156377315,
+  "hdl_simulator": "Icarus Verilog 12.0",
+  "windows_offline_checks_passed": 81,
+  "hdl_opcode_arg_pairs_passed": 65536,
+  "hdl_asynchronous_hclk_edge_checks_passed": 187386,
+  "hdl_transport": {
+    "incoming_bytes": 7680,
+    "queued_replies": 3840,
+    "commit_rewind": "PASS",
+    "odd_byte_bus_reset": "PASS",
+    "backpressure": "PASS"
+  },
+  "source_reconstruction": "PASS",
+  "full_gowin_compile": "NOT_RUN",
+  "physical_hardware_test": "NOT_RUN",
+  "firmware_loaded": false,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ]
+}
