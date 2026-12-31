@@ -1,0 +1,259 @@
+{
+  "checkpoint": "CHR-R72",
+  "hashes": {
+    "netlist": "4dc682785f9699a87d24b69af73f03492c8cfd99d5585276b0b597cdb36dcb4b",
+    "synthesis_report": "e5786aa2bc492f9f2a974424840fdae33e86b980434648910b6afc3905600fad",
+    "stdout": "6754752c98e4eeb4f5cd014c0bfe508b9f7d72c566fd79666a996509f1477b1e"
+  },
+  "provenance": "Matching R07 run, timestamps, tool and target; no signed or bitstream equivalence evidence",
+  "modules": 82,
+  "synthesis_resources": {
+    "logic": 12256,
+    "registers": 6064,
+    "bsram": 37,
+    "io_ports": 125,
+    "top_level_primitive_counts": {
+      "IBUF": 25,
+      "OBUF": 45,
+      "TBUF": 27,
+      "IOBUF": 15
+    }
+  },
+  "cartridge_pad_audit": {
+    "CART_PWR_EN": {
+      "primitive": "OBUF",
+      "instance": "CART_PWR_EN_obuf",
+      "input": "GND",
+      "oen": null
+    },
+    "CART_CTRL_OE": {
+      "primitive": "OBUF",
+      "instance": "CART_CTRL_OE_obuf",
+      "input": "GND",
+      "oen": null
+    },
+    "CART_CLK": {
+      "primitive": "OBUF",
+      "instance": "CART_CLK_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_CS": {
+      "primitive": "OBUF",
+      "instance": "CART_CS_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_RD": {
+      "primitive": "OBUF",
+      "instance": "CART_RD_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_WR": {
+      "primitive": "OBUF",
+      "instance": "CART_WR_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_DATA_DIR_E": {
+      "primitive": "OBUF",
+      "instance": "CART_DATA_DIR_E_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_A[0]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[1]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s1",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[2]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s2",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[3]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s3",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[4]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s4",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[5]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s5",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[6]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s6",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[7]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s7",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[8]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s8",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[9]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s9",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[10]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s10",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[11]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s11",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[12]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s12",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[13]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s13",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[14]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s14",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[15]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s15",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[0]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[1]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s1",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[2]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s2",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[3]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s3",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[4]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s4",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[5]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s5",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[6]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s6",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[7]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s7",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_RST": {
+      "primitive": "IOBUF",
+      "instance": "CART_RST_iobuf",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_AUDIN": {
+      "primitive": "TBUF",
+      "instance": "CART_AUDIN_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    }
+  },
+  "power_enable": "constant GND",
+  "control_oe": "constant GND",
+  "pad_mode_logic": "identical R69 legacy latch/state[2] cone",
+  "legacy_stable_strap_latch_trace": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "native_core": "No synthesized cartridge data/control port on emu_system_top; CART_RST input dead; CART_DET retained",
+  "esp32_io0_and_uart_rx": "constant VCC; D3 no sink; native EN gClk clock",
+  "identity_endpoint": "All data and permit nets connected to USB wrapper only; FLUSH output optimized away as no longer required",
+  "logic_tests": {
+    "strap_reset_sequences": 4096,
+    "strap_reset_edges": 24576,
+    "endpoint_primitive_count": 137,
+    "opcode_arg_pairs": 65536,
+    "expected_reply_pairs": 270,
+    "timeout_boundary_values": 6,
+    "visible_usb_pop_truth_table_cases": 16777216,
+    "reset_and_coherent_permit_test": "PASS"
+  },
+  "qualification": {
+    "visible_post_synthesis_structure": "PASS",
+    "modeled_visible_endpoint_function": "PASS",
+    "board_electrical_and_startup": "OPEN",
+    "encrypted_USB_PHY_permit_and_reset": "OPEN",
+    "CDC": "OPEN",
+    "independent_recovery": "OPEN",
+    "routed_bitstream_equivalence": "NOT_ESTABLISHED",
+    "hardware_deployment": "BLOCKED",
+    "device_calls": 0,
+    "sd_card_access": "NOT_DEMONSTRATED"
+  }
+}

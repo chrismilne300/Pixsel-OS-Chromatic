@@ -1,0 +1,294 @@
+{
+  "checkpoint": "CHR-R72",
+  "owner_run_id": "R07-20261231-194018-92aed9c9",
+  "owner_report_sha256": {
+    "CHR-R72-build-report(1).json": "016fd2be9dcd82e7fd8ea8c2f98c9f76a92ff938ebe01e8be1ebb8eadaf3f940",
+    "gowin.stdout(5).log": "6754752c98e4eeb4f5cd014c0bfe508b9f7d72c566fd79666a996509f1477b1e",
+    "evt1_x2.rpt(3).txt": "6eacf283c74f80874d5f1cdb66c4b21056b4d71a6a4e090dec9f3ffc45e787fe",
+    "evt1_x2.pin(3).html": "be922f72934d05b32975251810b56051dac1f6ec39972eed8091269f9730504a",
+    "evt1_x2_tr_content(3).html": "04627f4ea6a6e6015d4422abb92bcefffcd6e946202e962cf41c15f47ff2b8b2",
+    "evt1_x2.power(3).html": "60be419a3acfeed40eb827eb0a72c0c7fe1e5d55b5a1037a3d7b731b182bdc34",
+    "evt1_x2(2).timing_paths": "7e53ded922120bc47e6f986446f4628354e22cfc79d045123d454d90f2eb9059",
+    "evt1_x2(1).vg": "4dc682785f9699a87d24b69af73f03492c8cfd99d5585276b0b597cdb36dcb4b",
+    "evt1_x2_syn.rpt(1).html": "e5786aa2bc492f9f2a974424840fdae33e86b980434648910b6afc3905600fad"
+  },
+  "source_pins": 92,
+  "exact_source_deltas": 4,
+  "compiler_exit_code": 0,
+  "recovery_asset": {
+    "name": "V18_14_14d4d7ba30da12477dd8f0af739b6e5ef7653805.fs",
+    "size_bytes": 7465794,
+    "sha256": "3e37ee1f3b3aa8bce2075f6e8217053023114ce21c46492c65269577f0277fde",
+    "release": "v18.14",
+    "verification": "LOCAL_FILE_MATCHES_RELEASE_METADATA_ONLY",
+    "installed_flash_equivalence": false
+  },
+  "owner_output_metadata_only": [
+    {
+      "name": "evt1_x2.fs",
+      "size_bytes": 7197666,
+      "sha256": "3a31f6e562dea4606ee93244598d423312fb2f3d27c74d56b4790ab8334056aa"
+    },
+    {
+      "name": "evt1_x2.bin",
+      "size_bytes": 895376,
+      "sha256": "ccd356c21a2eeb8be4c8cdf86ff01dc197a1a0a17641cd5916bc4aded63ac6ed"
+    }
+  ],
+  "timing": {
+    "paths": 32846,
+    "endpoints": 20220,
+    "tns_zero_rows": 22,
+    "minimum_slack_ns": {
+      "setup": 2.778,
+      "hold": 0.213,
+      "recovery": 0.105,
+      "removal": 0.266,
+      "minimum_pulse_width": 1.965
+    },
+    "unresolved_clock_relationships": [
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\" and \"QSPI_CLK\"",
+      "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk\""
+    ]
+  },
+  "pins": {
+    "locations": 125,
+    "explicit_attributes_checked": 223,
+    "all_fields_equal_r06a": true,
+    "stock_differences": {
+      "CART_A[0]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[1]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[2]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[3]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[4]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[5]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[6]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[7]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[8]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[9]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[10]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[11]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[12]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[13]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[14]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_A[15]": {
+        "Dir.": [
+          "out",
+          "io"
+        ]
+      },
+      "CART_AUDIN": {
+        "Dir.": [
+          "in",
+          "io"
+        ],
+        "Drive": [
+          "OFF",
+          "8"
+        ],
+        "Hysteresis": [
+          "ON",
+          "OFF"
+        ],
+        "Pull Strength": [
+          "MEDIUM",
+          "WEAK"
+        ]
+      }
+    }
+  },
+  "resource": {
+    "Logic": {
+      "used": 12289,
+      "total": 23040,
+      "pct": 54
+    },
+    "Register": {
+      "used": 6064,
+      "total": 23595,
+      "pct": 26
+    },
+    "CLS": {
+      "used": 8609,
+      "total": 11520,
+      "pct": 75
+    },
+    "I/O Port": {
+      "used": 125,
+      "total": 191,
+      "pct": 66
+    },
+    "BSRAM": {
+      "used": 37,
+      "total": 56,
+      "pct": 67
+    },
+    "DSP": {
+      "used": 5,
+      "total": 28,
+      "pct": 18
+    },
+    "ADC": {
+      "used": 1,
+      "total": 1,
+      "pct": 100
+    },
+    "PRIMARY": {
+      "used": 8,
+      "total": 8,
+      "pct": 100
+    },
+    "LW": {
+      "used": 8,
+      "total": 8,
+      "pct": 100
+    },
+    "GCLK_PIN": {
+      "used": 32,
+      "total": 40,
+      "pct": 80
+    },
+    "CLKDIV": {
+      "used": 1,
+      "total": 16,
+      "pct": 7
+    },
+    "DHCE": {
+      "used": 1,
+      "total": 16,
+      "pct": 7
+    },
+    "PLLA": {
+      "used": 2,
+      "total": 6,
+      "pct": 34
+    }
+  },
+  "power_report": {
+    "Total Power (mW)": "157.566",
+    "Quiescent Power (mW)": "59.640",
+    "Dynamic Power (mW)": "97.927"
+  },
+  "warning_codes": {
+    "EX3801": 1,
+    "EX2478": 13,
+    "EX2582": 6,
+    "EX3791": 31,
+    "EX3073": 3,
+    "EX3780": 2,
+    "EX4160": 1,
+    "EX1998": 8,
+    "EX3670": 1,
+    "EX2565": 70,
+    "CV0016": 9,
+    "IF0005": 2,
+    "NL0002": 65,
+    "CK3000": 4
+  },
+  "warning_total": 216,
+  "synthesis_primitive_counts": {
+    "IBUF": 25,
+    "OBUF": 45,
+    "TBUF": 27,
+    "IOBUF": 15,
+    "Register": 6064,
+    "BSRAM": 37
+  },
+  "qualified_hardware": false,
+  "device_calls": 0,
+  "warning_comparison": {
+    "baseline_log_sha256": "b83c0aa6e3bd1517454621d5a404c45d0c9c96695549230cffd83f59a4d0a08a",
+    "baseline_total": 215,
+    "new": {
+      "WARN  (EX2478) : Non-net output port 'ESP32_EN' cannot be initialized at declaration in SystemVerilog mode": 1,
+      "WARN  (CV0016) : Input ESP32_MCU_D3 is unused": 1,
+      "WARN  (NL0002) : The module \"mm_burst_read_to_stream\" instantiated to \"u_mm_burst_read_to_stream\" is swept in optimizing": 1,
+      "WARN  (NL0002) : The module \"color_correction\" instantiated to \"u_color_correction\" is swept in optimizing": 1,
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk\"": 1
+    },
+    "removed": {
+      "WARN  (EX1998) : Net 'serial[63]' does not have a driver": 1,
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\"": 1,
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"": 1,
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT2.default_gen_clk\"": 1
+    },
+    "source_paths_and_line_numbers_removed": true
+  }
+}

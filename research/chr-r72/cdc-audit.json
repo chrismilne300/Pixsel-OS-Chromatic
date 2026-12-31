@@ -1,0 +1,576 @@
+{
+  "checkpoint": "CHR-R72",
+  "netlist_sha256": "4dc682785f9699a87d24b69af73f03492c8cfd99d5585276b0b597cdb36dcb4b",
+  "r72_directed_clock_warnings": [
+    "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\" and \"QSPI_CLK\"",
+    "Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\"",
+    "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+    "Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk\""
+  ],
+  "elaborated_modules": 82,
+  "visible_flipflops": 4975,
+  "signals": 18326,
+  "clock_register_counts": {
+    "QSPI_CLK": 54,
+    "xClk": 254,
+    "hClk": 3329,
+    "gClk": 673,
+    "USB_60MHz": 387,
+    "fClk": 19,
+    "pClk": 222
+  },
+  "all_visible_register_clock_names": {
+    "top/AUD_MCLK_d": 673,
+    "top/xClk": 254,
+    "top/fClk": 19,
+    "top/hClk": 3329,
+    "top/pClk": 222,
+    "top/QSPI_CLK_d": 54,
+    "top/u_emu_system_top/n4_6": 37,
+    "top/PHY_CLKOUT": 387
+  },
+  "unknown_or_sequential_boundary_cuts": {
+    "TBUF": 27,
+    "IOBUF": 15,
+    "ODDR": 1,
+    "IODELAY": 11,
+    "OSER4": 11,
+    "IDES4": 5,
+    "\\~fifo.fifo1k": 1,
+    "\\~fifo.fifo1k_0": 1,
+    "pROM": 3,
+    "MULT12X12": 2,
+    "SP": 9,
+    "SDPB": 21,
+    "MULTALU27X18": 4,
+    "\\~usb_device_controller.USB_Device_Controller_Top": 1,
+    "\\~usb2_0_softphy.USB2_0_SoftPHY_Top": 1,
+    "TLVDS_IBUF_ADC": 1,
+    "ADC": 1
+  },
+  "cut_path_examples": {
+    "TBUF": [
+      "top/CART_A_15_s0",
+      "top/CART_A_15_s1",
+      "top/CART_A_15_s2",
+      "top/CART_A_15_s3"
+    ],
+    "IOBUF": [
+      "top/CART_RST_iobuf",
+      "top/LINK_CLK_iobuf",
+      "top/PS_DQ_0_iobuf",
+      "top/PS_DQ_1_iobuf"
+    ],
+    "ODDR": [
+      "top/u_vid_system_top/u_ODDR"
+    ],
+    "IODELAY": [
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/u_iodelay_psram_cs_n",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/u_iodelay_psram_clk",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/u_iodelay_psram_rwds",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[0].u_iodelay_dq"
+    ],
+    "OSER4": [
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/oser4_psram_cs_n",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/oser4_psram_clk",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/oser4_psram_rwds",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[0].oser4_dq"
+    ],
+    "IDES4": [
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[1].ides4_dq",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[2].ides4_dq",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[3].ides4_dq",
+      "top/u_mem_system_top/iMultiPortRamCtrl/iPsramController/\\gdq[4].ides4_dq"
+    ],
+    "\\~fifo.fifo1k": [
+      "top/u_mem_system_top/u_mm_burst_write/u_fifo1k/fifo_inst"
+    ],
+    "\\~fifo.fifo1k_0": [
+      "top/u_mem_system_top/u_gb_burst_write/u_fifo1k/fifo_inst"
+    ],
+    "pROM": [
+      "top/u_emu_system_top/u_gb/cpu/u0/PC_0_s244",
+      "top/u_emu_system_top/u_gb/audio/noi_freqchange_s1",
+      "top/u_emu_system_top/u_gb/boot_rom/myramdA_myramdA_0_0_s"
+    ],
+    "MULT12X12": [
+      "top/u_emu_system_top/u_gb/audio/snd_r_0_s",
+      "top/u_emu_system_top/u_gb/audio/snd_l_0_s"
+    ],
+    "SP": [
+      "top/u_emu_system_top/u_gb/video/sprites/oam_data/dpram_dpram_0_0_s",
+      "top/u_emu_system_top/u_gb/vram0/dpram_dpram_0_0_s",
+      "top/u_emu_system_top/u_gb/vram0/dpram_dpram_0_1_s",
+      "top/u_emu_system_top/u_gb/vram0/dpram_dpram_0_2_s"
+    ],
+    "SDPB": [
+      "top/u_emu_system_top/u_gb/zpram/dpram_dpram_0_0_s",
+      "top/u_emu_system_top/u_gb/wram/dpram_dpram_0_0_s",
+      "top/u_emu_system_top/u_gb/wram/dpram_dpram_0_1_s",
+      "top/u_emu_system_top/u_gb/wram/dpram_dpram_0_2_s"
+    ],
+    "MULTALU27X18": [
+      "top/u_emu_system_top/u_audio_filter/lp_l/dsp",
+      "top/u_emu_system_top/u_audio_filter/lp_r/dsp",
+      "top/u_emu_system_top/u_audio_filter/bq_l/dsp",
+      "top/u_emu_system_top/u_audio_filter/bq_r/dsp"
+    ],
+    "\\~usb_device_controller.USB_Device_Controller_Top": [
+      "top/u_usb_top/u_usb_device_controller_top/u_usb_device_controller"
+    ],
+    "\\~usb2_0_softphy.USB2_0_SoftPHY_Top": [
+      "top/u_usb_top/u_USB_SoftPHY_Top/usb2_0_softphy"
+    ],
+    "TLVDS_IBUF_ADC": [
+      "top/u_adc_wrap/u_IBUF_ADC"
+    ],
+    "ADC": [
+      "top/u_adc_wrap/u_Gowin_ADC/adc_inst"
+    ]
+  },
+  "identity_and_fifo_clock_purity": {
+    "top/u_cartio/": {
+      "visible_flipflops": 44,
+      "clocks": {
+        "top/PHY_CLKOUT": 44
+      }
+    },
+    "top/u_usb_top/cartio_rxfifo/": {
+      "visible_flipflops": 52,
+      "clocks": {
+        "top/PHY_CLKOUT": 52
+      }
+    },
+    "top/u_usb_top/cartio_txfifo/": {
+      "visible_flipflops": 52,
+      "clocks": {
+        "top/PHY_CLKOUT": 52
+      }
+    }
+  },
+  "crossing_inventory": [
+    {
+      "launch": "QSPI_CLK",
+      "latch": "xClk",
+      "potential_receiving_pins": 22,
+      "receiver_registers": 22,
+      "sink_groups": {
+        "u_mem_system_top/iMultiPortRamCtrl": 22
+      },
+      "witnesses": [
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_22_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_22_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n160_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n160_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_21_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_21_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n161_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n161_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_20_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_20_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n162_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n162_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_19_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_19_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n163_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n163_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_18_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_18_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n164_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n164_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_17_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_17_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n165_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n165_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_16_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_16_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n166_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n166_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_15_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_15_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n167_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n167_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_14_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_14_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n168_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n168_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_13_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_13_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n169_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n169_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_12_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_12_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n170_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n170_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_11_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_11_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n171_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n171_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_10_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_10_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n172_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n172_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_9_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_9_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n173_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n173_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_8_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_8_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n174_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n174_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_7_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_7_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n175_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n175_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_6_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_6_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n176_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n176_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_5_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_5_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n177_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n177_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_4_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_4_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n178_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n178_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_3_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_3_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n179_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n179_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_2_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_2_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n180_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n180_19"
+        },
+        {
+          "launch_register": "top/u_mem_system_top/u_QSPI_Slave/qAddress_1_s0",
+          "capture_register": "top/u_mem_system_top/iMultiPortRamCtrl/addr_1_s0",
+          "capture_pin": "D",
+          "combinational_cells": [
+            "top/u_mem_system_top/iMultiPortRamCtrl/n181_s11"
+          ],
+          "target_net": "top/u_mem_system_top/iMultiPortRamCtrl/n181_19"
+        }
+      ]
+    },
+    {
+      "launch": "xClk",
+      "latch": "QSPI_CLK",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "hClk",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "hClk",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "gClk",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 10,
+      "receiver_registers": 10,
+      "sink_groups": {
+        "u_usb_top": 10
+      },
+      "witnesses": [
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/reset_release_0_s0",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/reset_release_1_s0",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_7_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_6_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_5_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_4_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_3_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_2_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_1_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        },
+        {
+          "launch_register": "top/usbrst_s0",
+          "capture_register": "top/u_usb_top/rst_cnt_0_s1",
+          "capture_pin": "CLEAR",
+          "combinational_cells": [
+            "top/u_usb_top/n22_s2"
+          ],
+          "target_net": "top/u_usb_top/n22_7"
+        }
+      ]
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "gClk",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "fClk",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "fClk",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "xClk",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "xClk",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "pClk",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "pClk",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "QSPI_CLK",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "QSPI_CLK",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "core_derived",
+      "latch": "USB_60MHz",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    },
+    {
+      "launch": "USB_60MHz",
+      "latch": "core_derived",
+      "potential_receiving_pins": 0,
+      "receiver_registers": 0,
+      "sink_groups": {},
+      "witnesses": []
+    }
+  ],
+  "limitations": "Path witnesses only. Conservative combinational dependence, one nearest source per receiving pin, no timing/functional sensitization; hard IP, RAM and unknown cells cut; not full CDC qualification."
+}
