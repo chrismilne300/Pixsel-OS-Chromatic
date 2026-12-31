@@ -1,0 +1,29 @@
+{
+  "checkpoint": "CHR-R71",
+  "candidate_sha256": {
+    "cartio_top.v": "240da86bacb1b26ef71b033b6da486bc25da8473fb7113321099b6e61db93208",
+    "system_monitor.sv": "5eaf4917294cdaa560af7e984ae226c21f300c0553a22a4d2a49eb884a787685",
+    "top.v": "f8ac0f17663f1c212c90bfb6174e8b03a7820b687f21318db6fa075afb263460",
+    "usbuvcuart_top.v": "a3bca5ed8ea65946e0db3d574942658cdcf93e8a4e1806c797f111fb780a66c6"
+  },
+  "exact_regeneration": true,
+  "usb_port_whitelist_count": 20,
+  "native_subsystem_blocks_unchanged": [
+    "cartridge_interface",
+    "mem_system_top",
+    "system_monitor",
+    "UART2",
+    "cartio_top instantiation"
+  ],
+  "permit_mux_model_cases": 8192,
+  "mcu_enable_release_model_gclk_edges": 32771,
+  "identity": "PIXSEL-R71-ID",
+  "version": "0.7 debug; USB bcdDevice 0x0271",
+  "hardware_calls": 0,
+  "limitations": [
+    "source-text and abstract model checks, not actual HDL simulation",
+    "opaque controller status and packet timing assumptions unqualified",
+    "retained QSPI/PSRAM and board strap electrical behavior not proved",
+    "not firmware approval"
+  ]
+}
