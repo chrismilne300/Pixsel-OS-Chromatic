@@ -1,0 +1,19 @@
+{
+  "checkpoint": "CHR-R64A",
+  "workflow_run": 53007613599,
+  "job": 164129142014,
+  "head_sha": "22c336a601f1ab38a0593437a059635e7ff2c08a",
+  "conclusion": "success",
+  "tests": {
+    "r03_sector": "19/19",
+    "r02": "16/16",
+    "r01": "18/18",
+    "gowin_preflight": "10/10",
+    "r04_manifest_and_pin": "3/3",
+    "r04a_compatibility": "4/4"
+  },
+  "total_windows_synthetic_checks": 70,
+  "compiler_executed": false,
+  "hardware_calls": 0,
+  "zip_sha256": "b20fac37528d9584c388349c4f989a56c8ebef511bebeed129b6f3f4d68bf6cc"
+}
