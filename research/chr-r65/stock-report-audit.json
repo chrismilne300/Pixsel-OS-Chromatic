@@ -1,0 +1,159 @@
+{
+  "checkpoint": "CHR-R64B-REPORT-REVIEW",
+  "compiler_version": "V1.9.12.04 (64-bit)",
+  "device": "GW5A-EV25UG256CC1/I0",
+  "revision": "A",
+  "constraints": {
+    "cst_git_blob": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+    "sdc_git_blob": "66a8415cb6226958e4d9f22a5294b1090c0f7972"
+  },
+  "reports_sha256": {
+    "evt1_x2.pin.html": "3b9812c6522930057b41dd923c190efc5d874df407469b415b82e4bb83529f44",
+    "evt1_x2.power.html": "4117237d5db995ab35a1b1141ab05a39d2ce391f6f11ee6d1e7c9288a09361bd",
+    "evt1_x2.rpt.html": "df2fd88e1c2dc947298b408647aad14b694fc5eb3f6dbbfdd68da58d7f4e1c39",
+    "evt1_x2.rpt.txt": "8e799cacebfc4f0b52e4ac79525531f965a240e2c878a77dc54172c9b10fc805",
+    "evt1_x2.tr.html": "59d314095cd6e0b5e605157ab814fa5817f2b2ed2b0065351bf1e31bdb65bc02",
+    "evt1_x2_tr_cata.html": "83d548957d7313c432375aca125570bb11e2494ef0efc7e5a77eafd2b142f47e",
+    "evt1_x2_tr_content.html": "67251ced6cab0d921ae6b8109b5d364693715ebdccbd6093210b7c0237689dfd"
+  },
+  "timing": {
+    "paths_analyzed": 42618,
+    "endpoints_analyzed": 27682,
+    "setup_violated_endpoints": 0,
+    "hold_violated_endpoints": 0,
+    "tns_summary_rows_zero": 22,
+    "worst_reported_slack_ns": {
+      "setup": 0.993,
+      "hold": 0.13,
+      "recovery": 0.892,
+      "removal": 0.05,
+      "minimum_pulse_width": 1.965
+    },
+    "fmax_summary": [
+      {
+        "clock": "sclk",
+        "constraint": "40.000(MHz)",
+        "actual": "123.073(MHz)"
+      },
+      {
+        "clock": "usbintsclk",
+        "constraint": "125.000(MHz)",
+        "actual": "220.814(MHz)"
+      },
+      {
+        "clock": "xclk2",
+        "constraint": "134.219(MHz)",
+        "actual": "366.250(MHz)"
+      },
+      {
+        "clock": "pclk",
+        "constraint": "33.555(MHz)",
+        "actual": "43.340(MHz)"
+      },
+      {
+        "clock": "gclk",
+        "constraint": "8.389(MHz)",
+        "actual": "129.245(MHz)"
+      },
+      {
+        "clock": "xclk",
+        "constraint": "67.110(MHz)",
+        "actual": "110.410(MHz)"
+      },
+      {
+        "clock": "hclk",
+        "constraint": "16.777(MHz)",
+        "actual": "22.921(MHz)"
+      },
+      {
+        "clock": "PHY_CLKOUT",
+        "constraint": "60.000(MHz)",
+        "actual": "77.075(MHz)"
+      }
+    ]
+  },
+  "pin_comparison": {
+    "locations_match": 125,
+    "locations_total": 125,
+    "explicit_properties_match": 223,
+    "explicit_properties_total": 223,
+    "all_report_constraints_yes": true,
+    "duplicate_pins": 0
+  },
+  "resources": {
+    "Logic": {
+      "used": 16234.0,
+      "total": 23040.0,
+      "reported_utilization_pct": 71
+    },
+    "Register": {
+      "used": 8525.0,
+      "total": 23595.0,
+      "reported_utilization_pct": 37
+    },
+    "CLS": {
+      "used": 10131.0,
+      "total": 11520.0,
+      "reported_utilization_pct": 88
+    },
+    "I/O Port": {
+      "used": 125.0,
+      "total": 191.0,
+      "reported_utilization_pct": 66
+    },
+    "BSRAM": {
+      "used": 44.0,
+      "total": 56.0,
+      "reported_utilization_pct": 79
+    },
+    "DSP": {
+      "used": 11.5,
+      "total": 28.0,
+      "reported_utilization_pct": 42
+    },
+    "ADC": {
+      "used": 1.0,
+      "total": 1.0,
+      "reported_utilization_pct": 100
+    },
+    "PRIMARY": {
+      "used": 8.0,
+      "total": 8.0,
+      "reported_utilization_pct": 100
+    },
+    "LW": {
+      "used": 8.0,
+      "total": 8.0,
+      "reported_utilization_pct": 100
+    },
+    "GCLK_PIN": {
+      "used": 32.0,
+      "total": 40.0,
+      "reported_utilization_pct": 80
+    },
+    "CLKDIV": {
+      "used": 1.0,
+      "total": 16.0,
+      "reported_utilization_pct": 7
+    },
+    "DHCE": {
+      "used": 1.0,
+      "total": 16.0,
+      "reported_utilization_pct": 7
+    },
+    "PLLA": {
+      "used": 2.0,
+      "total": 6.0,
+      "reported_utilization_pct": 34
+    }
+  },
+  "estimated_fpga_power_mw": 182.665,
+  "qualification": {
+    "stock_compile": "PASS",
+    "reported_sta_setup_hold": "PASS",
+    "pin_constraint_comparison": "PASS",
+    "hardware_deployment": "BLOCKED",
+    "all_cdc_and_bus_assumptions_validated": false,
+    "bitstreams_independently_read_back": false
+  }
+}
