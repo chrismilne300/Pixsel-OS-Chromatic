@@ -1,0 +1,26 @@
+{
+  "checkpoint": "CHR-R67A",
+  "source_commit": "b42e1e1591e783c18dbd231be6d543285c00b8b1",
+  "workflow_run": 53017540125,
+  "windows_job": 164162339637,
+  "windows_checks_passed": 85,
+  "exact_sdc_delta_checks_passed": 4,
+  "hdl_changes_vs_R67": 0,
+  "R67_synthesis": "PASS",
+  "R67A_full_gowin_compile": "NOT_RUN",
+  "firmware_loaded": false,
+  "device_calls": 0,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ],
+  "package": {
+    "name": "Pixsel_Chromatic_Diagnostics_R06A.zip",
+    "sha256": "248b039a05fbdc8940650c69c2da207d952768e929fd13321c4d0c9987017b9f",
+    "size_bytes": 46684
+  }
+}
