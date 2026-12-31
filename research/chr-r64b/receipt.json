@@ -1,0 +1,13 @@
+{
+  "checkpoint":"CHR-R64B",
+  "prior_owner_r04a":{"status":"BLOCKED","stage":"compatibility_delta","pins_verified":89,"source_verified":true,"compilation_attempted":false,"exit_code":null,"compiler_sha256":"585c12968550a960d1021287742672ff9d6bbeaee5623f6811dfc1f907a4af41","cause":"PowerShell ConvertFrom-Json case-distinct Show_All_Warnings and show_all_warnings keys"},
+  "process_config_sha256":"5fa33fabe888d640fc64a073d006661e8476791148914148fab9cbf28c127406",
+  "original_tcl_sha256":"c877c984c2954c513c47e1a559824510a4b25dee1f6c41949039fb20224cb547",
+  "patched_tcl_sha256":"fd56d408cfe297421954de6ebda4b192c0939d85af09c432d95294f0a3df8a43",
+  "zip_sha256":"a8c8046904cbd955e108500cfeeea37833a83f80be19ceeaf901bcb7897c1189",
+  "windows_ci":"PENDING",
+  "owner_compiler_run":false,
+  "device_calls":0,
+  "firmware_loaded":false,
+  "sd_sectors_read":0
+}
