@@ -1,0 +1,15 @@
+{
+  "pads_checked": 32,
+  "parser_rx_block_proven_under_shared_reset": true,
+  "cart_audio_input_only": true,
+  "strap_sequences": 4096,
+  "strap_edges": 24576,
+  "parser_pairs": 65536,
+  "expected_replies": 270,
+  "shared_gate_cases": 8192,
+  "common_gate": true,
+  "release_async_clear": true,
+  "opaque_phy_reset_leaf": "n19_5",
+  "opaque_reset_equivalence_proven": false,
+  "hardware_qualified": false
+}

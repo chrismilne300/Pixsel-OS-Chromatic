@@ -1,0 +1,115 @@
+{
+  "checkpoint": "CHR-R78",
+  "run": "R09-20261231-212551-fc99b895",
+  "file_hashes": {
+    "CHR-R77-build-report.json": "4b125efe048debc20d8958085316ffae6d6089abfd8153c7519422fb365f43b7",
+    "evt1_x2.bin": "caf1e90f044f192e61ce383496fd4fc5f796d9495e0d8a86af58583ae360b633",
+    "evt1_x2.fs": "2277588d903c7510e860a75f187f9e706ec709e87dca8390999cd43e2d4c17ab",
+    "evt1_x2.pin.html": "9f04cb0bc31fa4540541fd0b9e850a0ecc6d008a0302d31009e07431d998712d",
+    "evt1_x2.power.html": "3f29b92726374426015d38890a782bc3dac6b0eef5bff13043d5bf3b661d3419",
+    "evt1_x2.rpt.txt": "327fd40084688f0890f55ceb00dd6c34c835e5b50b39303ae4fa722e2cdc0743",
+    "evt1_x2.timing_paths": "cee0e5add760283641d8bfb21c01dd3481249506ffd0f319a1fb662afa13c5e2",
+    "evt1_x2.vg": "ade90bbf0c295ab5a33ff964bf3130282d3a459df8ca6183c39bbdebcb9979c4",
+    "evt1_x2_syn.rpt.html": "3767d95f7aa844a4b1418d1e8233b2b2fca618f1beaae502c51eabf1bd16c28b",
+    "evt1_x2_tr_content.html": "2ec01b7c01b982596a3ee214c418f2d8a91b4d090bf765e8618f50a9b784b0dd",
+    "gowin.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gowin.stdout.log": "159ddcfbcf02bec27f2f78101dfb4b0cda07555806c1fc584baf757053215b85"
+  },
+  "timing": {
+    "paths": 32832,
+    "endpoints": 20203,
+    "tns_zero_rows": 22,
+    "minimum_slack_ns": {
+      "setup": 2.588,
+      "hold": 0.13,
+      "recovery": 0.074,
+      "removal": 0.264,
+      "minimum_pulse_width": 1.965
+    }
+  },
+  "pin_locations": 125,
+  "explicit_attributes": 223,
+  "all_report_fields_match_stock": true,
+  "stock_field_differences": 0,
+  "warnings": {
+    "total": 216,
+    "new": {
+      "WARN  (CV0016) : Input CART_AUDIN is unused": 1
+    },
+    "removed": {
+      "WARN  (EX2478) : Non-net output port 'ESP32_EN' cannot be initialized at declaration in SystemVerilog mode": 1
+    },
+    "unresolved_clock_relationships": [
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\" and \"QSPI_CLK\"",
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"QSPI_CLK\" and \"u_Gowin_PLL/PLLA_inst/CLKOUT4.default_gen_clk\"",
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_Gowin_PLL_USB/PLLA_inst/CLKOUT1.default_gen_clk\"",
+      "WARN  (CK3000) : Can't calculate clocks' relationship between: \"u_Gowin_PLL/PLLA_inst/CLKOUT3.default_gen_clk\" and \"u_usb_top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk\""
+    ]
+  },
+  "synthesis_usage": {
+    "I/O Port": "125",
+    "I/O Buf": "113",
+    "IBUF": "25",
+    "OBUF": "61",
+    "TBUF": "10",
+    "IOBUF": "15",
+    "ELVDS_IOBUF": "1",
+    "TLVDS_IBUF_ADC": "1",
+    "Register": "6064",
+    "DFFSE": "215",
+    "DFFRE": "3910",
+    "DFFPE": "40",
+    "DFFCE": "1899",
+    "LUT": "11218",
+    "LUT2": "1258",
+    "LUT3": "3588",
+    "LUT4": "6372",
+    "ALU": "923",
+    "ROM16": "109",
+    "INV": "84",
+    "IOLOGIC": "32",
+    "ODDR": "1",
+    "IDES4": "5",
+    "IDES8": "2",
+    "IDES16": "1",
+    "OSER4": "11",
+    "OSER16": "1",
+    "IODELAY": "11",
+    "DSP": "",
+    "MULTALU27X18": "4",
+    "MULT12X12": "2",
+    "BSRAM": "37",
+    "SP": "9",
+    "SDPB": "25",
+    "pROM": "3",
+    "CLOCK": "4",
+    "CLKDIV": "1",
+    "DHCE": "1",
+    "PLLA": "2",
+    "ADC": "1"
+  },
+  "estimated_power_mw": {
+    "Total Power (mW)": "157.574",
+    "Quiescent Power (mW)": "59.637",
+    "Dynamic Power (mW)": "97.936"
+  },
+  "configuration": {
+    "fs_size": 7143922,
+    "fs_sha256": "2277588d903c7510e860a75f187f9e706ec709e87dca8390999cd43e2d4c17ab",
+    "target_idcode": "0001281b",
+    "crc_header_enabled": true,
+    "security_header_present": true,
+    "compressed_header": false,
+    "done_bypass": false,
+    "declared_config_data_lines": 11072,
+    "observed_post_header_lines": 16731,
+    "packed_msb_size": 888722,
+    "packed_msb_sha256": "caf1e90f044f192e61ce383496fd4fc5f796d9495e0d8a86af58583ae360b633",
+    "header_spi_address": "00000000"
+  },
+  "fs_bin_exact_equivalence": true,
+  "usercode_in_header": "0x50585276",
+  "background_programming_header": "OFF",
+  "hardware_qualified": false,
+  "device_calls": 0
+}
