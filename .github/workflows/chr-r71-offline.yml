@@ -22,7 +22,10 @@ jobs:
         run: |
           set -e
           cd research/chr-r71
-          python3 audit_r71.py ../chr-r67a/diagnostics/patch ../chr-r67/upstream diagnostics/patch > /tmp/r71-replay.json
+          cp -a ../chr-r67/upstream /tmp/r71-upstream
+          mkdir -p /tmp/r71-upstream/esp32t/src/rtl/BSP
+          cp fixtures/esp32t/src/rtl/BSP/system_monitor.sv /tmp/r71-upstream/esp32t/src/rtl/BSP/
+          python3 audit_r71.py ../chr-r67a/diagnostics/patch /tmp/r71-upstream diagnostics/patch > /tmp/r71-replay.json
           cmp source-audit.json /tmp/r71-replay.json
           python3 tests/make_wrappers.py diagnostics/patch /tmp/r71-wrapper.v
           iverilog -g2012 -s tb_r67 -o /tmp/r71-identity diagnostics/patch/cartio_top.v /tmp/r71-wrapper.v ../chr-r67/upstream/esp32t/src/rtl/EMU/cartridge_interface.v ../chr-r67/upstream/esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv tests/tb_r71_identity.sv
@@ -47,4 +50,9 @@ jobs:
           $errors = $null
           $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
           if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
-          & $p -SelfTest -CompatFixtureDirectory 'research/chr-r65/fixtures' -DiagnosticFixtureDirectory 'research/chr-r67/upstream' -SdcFixtureFile 'research/chr-r67a/fixtures/evt1_x2.sdc'
+          $fixture = Join-Path $env:RUNNER_TEMP 'r71-upstream'
+          Copy-Item -LiteralPath 'research/chr-r67/upstream' -Destination $fixture -Recurse
+          $monitor = Join-Path $fixture 'esp32t/src/rtl/BSP/system_monitor.sv'
+          [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($monitor))
+          Copy-Item -LiteralPath 'research/chr-r71/fixtures/esp32t/src/rtl/BSP/system_monitor.sv' -Destination $monitor
+          & $p -SelfTest -CompatFixtureDirectory 'research/chr-r65/fixtures' -DiagnosticFixtureDirectory $fixture -SdcFixtureFile 'research/chr-r67a/fixtures/evt1_x2.sdc'
