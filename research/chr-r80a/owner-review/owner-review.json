@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CHR-R80A",
+  "status": "HOLD_BEFORE_STOCK_LOAD",
+  "owner_zip_sha256": "6d0c548d89eaa0b578c6effc9ef45088017ed9e3563ac4672db4789ee58126ef",
+  "report_sha256": "8334c6035d93a5350aa413fd12bcfcc75db4b7002cd6efc85c25a21d9e911f5a",
+  "baseline_normal": true,
+  "baseline_fpga": "18.14",
+  "stock_file_hash_verified": true,
+  "actual_target_id": "0x0001281B",
+  "actual_usercode": "0x1337D00D",
+  "raw_status": "0x70026020",
+  "set_status_bits": [
+    5,
+    13,
+    14,
+    17,
+    28,
+    29,
+    30
+  ],
+  "required_mask": "0x60006000",
+  "required_bits_all_set": true,
+  "blocked_mask": "0x8E380BBF",
+  "blocked_bits_set": [
+    5
+  ],
+  "documented_crc_timeout_bad_command_id_error_bits_clear": true,
+  "auto_erase_in_progress_bit_clear": true,
+  "scan_and_read_code_exit_zero": true,
+  "read_only_vendor_operations_completed": 2,
+  "stock_attempt_reserved": false,
+  "stock_programming_attempted": false,
+  "custom_programming_attempted": false,
+  "next_action": "PAUSE_HARDWARE_TESTS; offline review only; no new package or permission to load; bit 5 interpretation requires independent confirmation"
+}
