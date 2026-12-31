@@ -1,0 +1,28 @@
+{
+  "mcu_commit": "63ed3b62b16768ad2415c9e3b865b438ca40fcc6",
+  "pinned_mcu_blobs": {
+    "components/osd/status/fw.c": "baf0664bf7b7e75da526cd2b8a8dc443b132f3a0",
+    "components/osd/system/serial_num.c": "4eb9c0a08baa62767c3d1537e733ac11d603233e",
+    "main/fpga_rx.c": "429026fc2dd709b00ade2a3d61128fe4709b753a",
+    "CHANGELOG.md": "f68873a8ace77bb276431c8c1ff5b8711342804c"
+  },
+  "pinned_stock_monitor_blob": "3a4dd41a200936095a87cae98665438868d4e175",
+  "candidate_monitor_sha256": "85fdb47dba5a9f8e5f8ae606ca6de3d4da0ae8e2e8a3c0ac132f6858718e597d",
+  "pcb_revisions": {
+    "stock_version_detect_1": "100-0171_06 original",
+    "stock_version_detect_0": "100-0843-02 revised"
+  },
+  "pcb_flag_used_for": "MCU AA/LiPo battery-voltage calibration, not die identity",
+  "serial_scope": "MCU provisioned device serial string; no demonstrated mapping to die revision",
+  "stock_firmware_identity": "18.14",
+  "candidate_source_firmware_identity": "0.8 (dbg)",
+  "mock_c_results": {
+    "initial": "v18.14 ",
+    "same_view_after_change": "v18.14 ",
+    "recreated_view": "v0.8 (dbg)",
+    "same_view_after_restore": "v0.8 (dbg)",
+    "recreated_view_after_restore": "v18.14 ",
+    "decoded_cases": "65536"
+  },
+  "scope": "Pinned public MCU v4.6 source, stock and candidate RTL constants and actual selected native C routines using fake memory-only UI; owner MCU version not verified; no physical observation, no real transport or programmer, no new firmware"
+}
