@@ -1,0 +1,40 @@
+{
+  "schema": "pixsel.chromatic.identity-source-delta/1",
+  "checkpoint": "CHR-R67",
+  "identity": "PIXSEL-R67-ID",
+  "source_commit": "dced03649d4f5accd95847531180d1219d0ba937",
+  "source_deltas": [
+    {
+      "path": "esp32t/src/top.v",
+      "payload": "patch/top.v",
+      "original_git_blob": "3092211dcf0b5b713b261d0a7634f26cf8c0918b",
+      "original_sha256": "1e4a4b933a2954c2e08dec17932a05889b820ab93ae798270af3f46f2c4f2a97",
+      "original_size": 31839,
+      "patched_git_blob": "dff0b8ef61811c0e1445dce4093b582b44fefbea",
+      "patched_sha256": "74aeac0771a12bf530bf10a5257be4a3938051b570e311901a96579ddabc18f2",
+      "patched_size": 28845
+    },
+    {
+      "path": "esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+      "payload": "patch/usbuvcuart_top.v",
+      "original_git_blob": "dea2f3015e35d44cf4fec0c499a1c1b43a3817d0",
+      "original_sha256": "3a262e835ddf57731d8e3db3f4dea954a7c33fc8ceaf201d944be33970c9776f",
+      "original_size": 43712,
+      "patched_git_blob": "0abd9c1b6349bd9a2d9880f27af357756670bd3d",
+      "patched_sha256": "ebfbbd52b25881db3b38c7e10721f4eab141899eb3e8425c340605cfb432957c",
+      "patched_size": 44143
+    },
+    {
+      "path": "esp32t/src/rtl/cartio/cartio_top.v",
+      "payload": "patch/cartio_top.v",
+      "original_git_blob": "dd7e725d21d7ad893959ae72f9c148c6f47e82c5",
+      "original_sha256": "ee4a72c171317343523be66ca956dd88f80f25c3b78f21eae92bb28ca83a94e4",
+      "original_size": 14543,
+      "patched_git_blob": "dee61c8915af2d75bfc653790b7d98f817f31d44",
+      "patched_sha256": "627cc78b49cb3d9e54afa4dc807a53cfa6ec03e79c5d216bc23f1b9b0c25eead",
+      "patched_size": 3255
+    }
+  ],
+  "unchanged_cst_git_blob": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+  "unchanged_sdc_git_blob": "66a8415cb6226958e4d9f22a5294b1090c0f7972"
+}

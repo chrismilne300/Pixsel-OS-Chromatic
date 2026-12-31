@@ -1,0 +1,52 @@
+name: CHR-R67 isolation HDL and Windows offline source gate
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r67/**'
+      - '.github/workflows/chr-r67-offline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hdl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install open-source simulator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y iverilog
+          iverilog -V | head -5
+      - name: Reconstruct and simulate actual candidate RTL
+        run: |
+          set -e
+          cd research/chr-r67
+          cp -a diagnostics/patch candidate
+          python3 generate_candidate.py
+          for f in candidate/*.v; do cmp "$f" "diagnostics/patch/$(basename "$f")"; done
+          python3 tests/make_test_wrapper.py /tmp/r67_isolation.v
+          iverilog -g2012 -s tb_r67 -o /tmp/r67_sim candidate/cartio_top.v /tmp/r67_isolation.v upstream/esp32t/src/rtl/EMU/cartridge_interface.v tests/tb_r67.sv
+          vvp /tmp/r67_sim
+          iverilog -g2012 -s tb_transport -o /tmp/r67_transport candidate/cartio_top.v /tmp/r67_isolation.v upstream/esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv tests/tb_transport.sv
+          vvp /tmp/r67_transport
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Preserve pinned input bytes
+        shell: powershell
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify exact source patches on pinned fixtures using Windows PowerShell
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r67/diagnostics/Build-Gowin-R06.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          & 'research/chr-r65/diagnostics/Scan-R03.ps1' -SelfTest
+          & $p -SelfTest -CompatFixtureDirectory 'research/chr-r65/fixtures' -DiagnosticFixtureDirectory 'research/chr-r67/upstream'
