@@ -1,0 +1,20 @@
+{
+  "known_crc_vector": "PASS",
+  "synthetic_payload_crc_tests": 2,
+  "original_exact_stream": "PASS",
+  "in_memory_tamper_rejections": 10,
+  "tamper_cases": [
+    "header target",
+    "first grid payload",
+    "middle grid CRC byte",
+    "last grid padding",
+    "main terminator CRC",
+    "slot 5 CRC",
+    "BSRAM first frame",
+    "BSRAM later frame CRC",
+    "BSRAM terminator",
+    "footer usercode"
+  ],
+  "changed_firmware_files_written": 0,
+  "hardware_calls": 0
+}

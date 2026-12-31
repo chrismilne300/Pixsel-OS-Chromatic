@@ -1,0 +1,72 @@
+{
+  "checkpoint": "CHR-R74",
+  "stock": {
+    "main_frames_crc_passed": 11072,
+    "main_frame_bytes": 67,
+    "main_terminator_crc_passed": true,
+    "slot_records": 3,
+    "slot_crc_passed": 2,
+    "slot_first_crc_not_validated": true,
+    "bsram_blocks": [
+      {
+        "sequence_columns": 28,
+        "frames_crc_passed": 7168,
+        "skip_record_count": 2
+      }
+    ],
+    "bsram_frames_crc_passed": 7168,
+    "bsram_terminator_crc_passed": 1,
+    "final_sequence_matches_known_format": true,
+    "header_and_slots_sha256": "e6462c42f1daac6794e184004f13ddcc9f0a0a6cc887c30c03f4a84184cebe7e",
+    "usercode": "1337d00d"
+  },
+  "candidate": {
+    "main_frames_crc_passed": 11072,
+    "main_frame_bytes": 67,
+    "main_terminator_crc_passed": true,
+    "slot_records": 3,
+    "slot_crc_passed": 2,
+    "slot_first_crc_not_validated": true,
+    "bsram_blocks": [
+      {
+        "sequence_columns": 3,
+        "frames_crc_passed": 768,
+        "skip_record_count": 2
+      },
+      {
+        "sequence_columns": 2,
+        "frames_crc_passed": 512,
+        "skip_record_count": 6
+      },
+      {
+        "sequence_columns": 18,
+        "frames_crc_passed": 4608,
+        "skip_record_count": 12
+      }
+    ],
+    "bsram_frames_crc_passed": 5888,
+    "bsram_terminator_crc_passed": 3,
+    "final_sequence_matches_known_format": true,
+    "header_and_slots_sha256": "e6462c42f1daac6794e184004f13ddcc9f0a0a6cc887c30c03f4a84184cebe7e",
+    "usercode": "1337d00d"
+  },
+  "comparison": {
+    "exact_size_and_sha_matched_all_three": true,
+    "candidate_fs_bin_exact_match": true,
+    "all_header_records_identical": true,
+    "all_pre_bsram_records_identical": true,
+    "all_final_records_identical": true,
+    "main_frames_identical": 113,
+    "main_frames_different": 10959,
+    "main_plus_bsram_frame_crcs_verified_total": 35200
+  },
+  "method": "CRC-16/ARC with empirical exact stream boundaries; first slot CRC seed not recovered, record identical to exact stock. Not comprehensive vendor decoder or bitstream-to-RTL proof.",
+  "apicula_reference": {
+    "commit": "2b32dffbbb0cb0d88b0b3f5e62e5e819d1f0889a",
+    "bslib_blob": "7314e46c296cba8fdb37595db9322d68334e8bcf",
+    "crc16_blob": "1ffa45bd5888e2375cc265b3c866e26485f1b89c",
+    "note": "writer reference; reader skips GW5A row CRC checks"
+  },
+  "hardware_authorized": false,
+  "device_calls": 0
+}

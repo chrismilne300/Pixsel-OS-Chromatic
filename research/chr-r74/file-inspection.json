@@ -1,0 +1,41 @@
+{
+  "checkpoint": "CHR-R73",
+  "stock": {
+    "fs_size": 7465794,
+    "fs_sha256": "3e37ee1f3b3aa8bce2075f6e8217053023114ce21c46492c65269577f0277fde",
+    "target_idcode": "0001281b",
+    "crc_header_enabled": true,
+    "security_header_present": true,
+    "compressed_header": false,
+    "done_bypass": false,
+    "declared_config_data_lines": 11072,
+    "observed_post_header_lines": 18259,
+    "packed_msb_size": 928574,
+    "packed_msb_sha256": "73225a8d1b71f9246335eb316f9730f58ebbfe0770c5d88f42a2910c7d791b30",
+    "header_spi_address": "00000000"
+  },
+  "candidate": {
+    "fs_size": 7197666,
+    "fs_sha256": "3a31f6e562dea4606ee93244598d423312fb2f3d27c74d56b4790ab8334056aa",
+    "target_idcode": "0001281b",
+    "crc_header_enabled": true,
+    "security_header_present": true,
+    "compressed_header": false,
+    "done_bypass": false,
+    "declared_config_data_lines": 11072,
+    "observed_post_header_lines": 16987,
+    "packed_msb_size": 895376,
+    "packed_msb_sha256": "ccd356c21a2eeb8be4c8cdf86ff01dc197a1a0a17641cd5916bc4aded63ac6ed",
+    "header_spi_address": "00000000"
+  },
+  "candidate_bin": {
+    "size": 895376,
+    "sha256": "ccd356c21a2eeb8be4c8cdf86ff01dc197a1a0a17641cd5916bc4aded63ac6ed",
+    "equals_packed_msb_fs": true,
+    "equals_bit_reversed_fs": false
+  },
+  "flash_reference": "packed MSB stream reflects audited loader external-flash parser, not proof of installed bytes; no actual dump supplied",
+  "candidate_matches_stock": false,
+  "hardware_authorized": false,
+  "device_calls": 0
+}
