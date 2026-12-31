@@ -1,0 +1,89 @@
+{
+  "provenance": {
+    "polling_master_8_16.v": {
+      "git_blob": "3a7bfc2882226c6f00353ab1dbe8f0c7228753f6",
+      "sha256": "94e67acf8b1b8db3a431460d3b1f7d29b89d101cc556e5c66ce4aeca9a14900b",
+      "size": 18702
+    },
+    "tlv320_init.v": {
+      "git_blob": "540085ffcf3444cefde1fc870fa25e434cba9d94",
+      "sha256": "d9cb36cc8a416fcad33f7165fd4bf9712d266cdf2d1ac565576bc99292c0db6f",
+      "size": 2983
+    },
+    "i2c_master_8_16.sv": {
+      "git_blob": "0cd319d88635c8dfff58656efcff6a927e0cca9d",
+      "sha256": "1611ce22a9e4fe534a432444cb6b8ac3fbfef10b6a2b2621ac06d5428b48158e",
+      "size": 26942
+    },
+    "aud_system_top_8_16.sv": {
+      "git_blob": "50def87ed4069cd0a7a9ad5516c005449ced1808",
+      "sha256": "ee6d6bac67fa6f1d6a80876e09bc6fc4f39cefca65c5c08a3ccf86126bbe161c",
+      "size": 6964
+    }
+  },
+  "polling_states": 16,
+  "pmic_preparations": [
+    {
+      "preparation_state": "S_HP_EN4",
+      "direction": "'d1",
+      "register": "8'd08",
+      "data_expressions": []
+    },
+    {
+      "preparation_state": "S_SYS_STATUS",
+      "direction": "'d1",
+      "register": "8'd09",
+      "data_expressions": []
+    },
+    {
+      "preparation_state": "S_NEW_FAULT",
+      "direction": "'d1",
+      "register": "8'd00",
+      "data_expressions": []
+    },
+    {
+      "preparation_state": "S_INLIM",
+      "direction": "1'b0",
+      "register": "8'h05",
+      "data_expressions": [
+        "CHARGE_TIMERS"
+      ]
+    },
+    {
+      "preparation_state": "S_WATCHDOG",
+      "direction": "1'b0",
+      "register": "8'h02",
+      "data_expressions": [
+        "CHARGE_LEGACY"
+      ]
+    },
+    {
+      "preparation_state": "S_TEMPREAD",
+      "direction": "1'b0",
+      "register": "8'h02",
+      "data_expressions": [
+        "i2c_transaction_error?CHARGE_COLD:($signed(i2c_miso_data[15:8])<8'sd15?CHARGE_COLD:CHARGE_WARM)"
+      ]
+    },
+    {
+      "preparation_state": "S_CHARGEWRITE",
+      "direction": "1'b1",
+      "register": "8'h02",
+      "data_expressions": [
+        "requested_current"
+      ]
+    }
+  ],
+  "source_mute_references": 2,
+  "model_launch_cases": 4096,
+  "model_completed_read_cases": 512,
+  "model_scope": "independent Python policy truth table, not a simulation or proof of the compiled I2C timing",
+  "unresolved": [
+    "physical VERSION_DET and temperature sensor presence",
+    "I2C signal levels and recovery from a held bus",
+    "actual transaction launch/age boundary timing",
+    "write ACK and readback not independently verified on device",
+    "revision-specific physical charge policy",
+    "R81 JTAG/status/recovery hold"
+  ]
+}
