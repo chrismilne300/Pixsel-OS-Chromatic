@@ -1,0 +1,46 @@
+{
+  "checkpoint": "CHR-R77",
+  "receipt_sha256": "4b125efe048debc20d8958085316ffae6d6089abfd8153c7519422fb365f43b7",
+  "owner_receipt_validated": true,
+  "manifest_hashes_match": true,
+  "source_deltas_match": 6,
+  "source_pins_reported": 92,
+  "compiler_hash_match": true,
+  "recovery_asset_hash_matches": true,
+  "compilation_attempted": true,
+  "compile_exit_code": 0,
+  "warning_lines_reported": 216,
+  "error_lines_reported": 0,
+  "candidate_identity": "PIXSEL-R76-ID",
+  "expected_usercode": "50585276",
+  "security_requested": true,
+  "crc_requested": true,
+  "artifact_metadata": [
+    {
+      "name": "evt1_x2.fs",
+      "size_bytes": 7143922,
+      "sha256": "2277588d903c7510e860a75f187f9e706ec709e87dca8390999cd43e2d4c17ab"
+    },
+    {
+      "name": "evt1_x2.bin",
+      "size_bytes": 888722,
+      "sha256": "caf1e90f044f192e61ce383496fd4fc5f796d9495e0d8a86af58583ae360b633"
+    }
+  ],
+  "timing_reviewed": false,
+  "pin_map_reviewed": false,
+  "artifact_bytes_received": false,
+  "board_electrical_qualified": false,
+  "firmware_loaded": false,
+  "device_calls": 0,
+  "hardware_load_authorized": false,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ],
+  "next": "Collect exact R09 run logs, P&R timing, pins, resources, power, synthesis report and netlist, and generated FS/BIN for offline inspection only."
+}
