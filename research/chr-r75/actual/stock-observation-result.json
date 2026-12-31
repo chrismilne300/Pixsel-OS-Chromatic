@@ -1,0 +1,82 @@
+{
+  "checkpoint": "CHR-R75A",
+  "overall": "STOCK_DETECTION_AND_OBSERVED_BOOT_VERSION_PASS",
+  "report": {
+    "sha256": "eedc80b51fe56d6d3c181bc7597c98f38bcee3e72c6c7dba5473a036bb77d29e",
+    "created_utc": "2026-12-31T20:44:58.2634267Z",
+    "scan_status": "FPGA_ID_MATCH",
+    "identity": {
+      "idcode": "0x0001281b",
+      "manufacturer": "Gowin",
+      "family": "GW5A",
+      "model": "GW5A-25",
+      "irlength": 8
+    },
+    "exe_sha256": "8303ef37244ae860e07990c5daacc84311bf394715d03481b5367af258642e28",
+    "archive_sha256": "25db574b01eb6efba40175538f3970200cf6f803df57f503d7cf44e3a3d55e5b",
+    "inventory": {
+      "Links": [
+        {
+          "Status": "OK",
+          "Service": "WinUSB"
+        }
+      ],
+      "Composite": [
+        {
+          "Status": "OK"
+        }
+      ]
+    },
+    "exit_code": 0,
+    "termination_confirmed": true,
+    "stdout_length": 143,
+    "stderr_length": 0,
+    "stock_boot": "OWNER_CONFIRMED_NORMAL",
+    "firmware_loaded": false,
+    "cart_commands": false,
+    "sd_sectors_read": 0
+  },
+  "owner_confirmed": {
+    "receipt_created_utc": "2026-12-31T20:44:58.2634267Z",
+    "empty_slot_throughout": true,
+    "normal_stock_boot_before": true,
+    "normal_stock_boot_after": true,
+    "anomaly": false,
+    "fpga_before": "18.14",
+    "fpga_after": "18.14"
+  },
+  "previous_owner_profile": {
+    "normally_used_power_source": "OFFICIAL_MODRETRO_RECHARGEABLE",
+    "later_model": "2025-2026"
+  },
+  "strict_full_procedure_classifier": {
+    "schema": "pixsel.chromatic.r75a-review/1",
+    "status": "HOLD",
+    "failed_checks": [
+      "same_unit",
+      "usb_unplugged_before",
+      "usb_unplugged_after",
+      "ordinary_power_switch_cycle",
+      "one_scan_only",
+      "power_source"
+    ],
+    "evidence_scope": "SUPPLIED_RECEIPT_AND_OWNER_OBSERVATIONS_ONLY",
+    "device_attested": false,
+    "flash_equivalence_proven": false,
+    "reload_qualified": false,
+    "custom_recovery_proven": false,
+    "programming_authorized": false,
+    "usb03_08_authorized": false
+  },
+  "scope": "Actual provided scan receipt and explicit owner observations. Additional procedural metadata not independently confirmed; no proof of complete power-off, flash contents or reload from modified configuration.",
+  "reload_authorized": false,
+  "custom_candidate_authorized": false,
+  "blocked_stages": [
+    "CHR-USB03",
+    "CHR-USB04",
+    "CHR-USB05",
+    "CHR-USB06",
+    "CHR-USB07",
+    "CHR-USB08"
+  ]
+}
