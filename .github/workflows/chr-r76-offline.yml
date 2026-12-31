@@ -22,7 +22,10 @@ jobs:
         run: |
           set -e
           cd research/chr-r76
-          python3 audit_r76.py ../chr-r71/diagnostics ../chr-r67/upstream ../chr-r65/fixtures/impl/evt1_x2_process_config.json
+          cp -a ../chr-r67/upstream /tmp/r76-upstream
+          mkdir -p /tmp/r76-upstream/esp32t/src/rtl/BSP
+          cp ../chr-r71/fixtures/esp32t/src/rtl/BSP/system_monitor.sv /tmp/r76-upstream/esp32t/src/rtl/BSP/
+          python3 audit_r76.py ../chr-r71/diagnostics /tmp/r76-upstream ../chr-r65/fixtures/impl/evt1_x2_process_config.json
           python3 tests/make_wrappers.py diagnostics/patch /tmp/r76-wrapper.v
           iverilog -g2012 -s tb_r67 -o /tmp/r76-identity diagnostics/patch/cartio_top.v /tmp/r76-wrapper.v diagnostics/patch/cartridge_interface.v ../chr-r67/upstream/esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv tests/tb_r76_identity.sv
           vvp /tmp/r76-identity
