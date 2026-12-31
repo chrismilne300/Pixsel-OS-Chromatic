@@ -1,0 +1,371 @@
+{
+  "stock_top_git_blob": "fa60189ec47c85caad67815f07bdb326cfab59cf",
+  "groups": 91,
+  "bits": 125,
+  "ports": {
+    "ADC_SEL": {
+      "dir": "output",
+      "width": ""
+    },
+    "AUD_BCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "AUD_DIN": {
+      "dir": "output",
+      "width": ""
+    },
+    "AUD_MCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "AUD_RESET": {
+      "dir": "output",
+      "width": ""
+    },
+    "AUD_WCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "BTN_A": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_B": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_DPAD_DOWN": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_DPAD_LEFT": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_DPAD_RIGHT": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_DPAD_UP": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_MENU": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_SEL": {
+      "dir": "input",
+      "width": ""
+    },
+    "BTN_START": {
+      "dir": "input",
+      "width": ""
+    },
+    "CART_A": {
+      "dir": "output",
+      "width": "[15:0]"
+    },
+    "CART_CLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_CS": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_D": {
+      "dir": "inout",
+      "width": "[7:0]"
+    },
+    "CART_RD": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_RST": {
+      "dir": "inout",
+      "width": ""
+    },
+    "CART_WR": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_DATA_DIR_E": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_CTRL_OE": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_PWR_EN": {
+      "dir": "output",
+      "width": ""
+    },
+    "CART_DET": {
+      "dir": "input",
+      "width": ""
+    },
+    "CART_AUDIN": {
+      "dir": "input",
+      "width": ""
+    },
+    "CLK_FPGA": {
+      "dir": "input",
+      "width": ""
+    },
+    "CLK_27MHz": {
+      "dir": "input",
+      "width": ""
+    },
+    "CLK_24MHz": {
+      "dir": "input",
+      "width": ""
+    },
+    "ESP32_EN": {
+      "dir": "output",
+      "width": ""
+    },
+    "SDIO_LS": {
+      "dir": "output",
+      "width": ""
+    },
+    "POWER_ON_FPGA": {
+      "dir": "input",
+      "width": ""
+    },
+    "POWER_DOWN_IO": {
+      "dir": "output",
+      "width": ""
+    },
+    "ESP32_IO0": {
+      "dir": "output",
+      "width": ""
+    },
+    "I2S_BCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "I2S_WS": {
+      "dir": "input",
+      "width": ""
+    },
+    "I2S_DIN": {
+      "dir": "input",
+      "width": ""
+    },
+    "I2S_DOUT": {
+      "dir": "input",
+      "width": ""
+    },
+    "ESP32_MCU_D12": {
+      "dir": "input",
+      "width": ""
+    },
+    "ESP32_MCU_D11": {
+      "dir": "output",
+      "width": ""
+    },
+    "QSPI_CS": {
+      "dir": "input",
+      "width": ""
+    },
+    "QSPI_CLK": {
+      "dir": "input",
+      "width": ""
+    },
+    "QSPI_MOSI": {
+      "dir": "input",
+      "width": ""
+    },
+    "QSPI_MISO": {
+      "dir": "input",
+      "width": ""
+    },
+    "QSPI_WP": {
+      "dir": "input",
+      "width": ""
+    },
+    "QSPI_HD": {
+      "dir": "input",
+      "width": ""
+    },
+    "ESP32_MCU_D4": {
+      "dir": "output",
+      "width": ""
+    },
+    "ESP32_MCU_D3": {
+      "dir": "input",
+      "width": ""
+    },
+    "FPGA_LED_EN": {
+      "dir": "output",
+      "width": ""
+    },
+    "FPGA_LED_R": {
+      "dir": "output",
+      "width": ""
+    },
+    "FPGA_LED_G": {
+      "dir": "output",
+      "width": ""
+    },
+    "FPGA_LED_B": {
+      "dir": "output",
+      "width": ""
+    },
+    "IR_RX": {
+      "dir": "input",
+      "width": ""
+    },
+    "IR_LED": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_PWM": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_DB": {
+      "dir": "output",
+      "width": "[5:0]"
+    },
+    "LCD_DOTCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_ENABLE": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_HSYNC": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_RESET": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_SPI_CSX": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_SPI_SCLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_SPI_SDA": {
+      "dir": "output",
+      "width": ""
+    },
+    "LCD_TE": {
+      "dir": "input",
+      "width": ""
+    },
+    "LCD_VSYNC": {
+      "dir": "output",
+      "width": ""
+    },
+    "LINK_CLK": {
+      "dir": "inout",
+      "width": ""
+    },
+    "LINK_CLK_DIR_LV": {
+      "dir": "output",
+      "width": ""
+    },
+    "LINK_IN": {
+      "dir": "input",
+      "width": ""
+    },
+    "LINK_OUT": {
+      "dir": "output",
+      "width": ""
+    },
+    "LINK_SD": {
+      "dir": "input",
+      "width": ""
+    },
+    "LINK_SD_DIR_LV": {
+      "dir": "output",
+      "width": ""
+    },
+    "PS_CE_N": {
+      "dir": "output",
+      "width": ""
+    },
+    "PS_CLK": {
+      "dir": "output",
+      "width": ""
+    },
+    "PS_DQ": {
+      "dir": "inout",
+      "width": "[7:0]"
+    },
+    "PS_DQS": {
+      "dir": "inout",
+      "width": ""
+    },
+    "SCL": {
+      "dir": "inout",
+      "width": ""
+    },
+    "SDA": {
+      "dir": "inout",
+      "width": ""
+    },
+    "usb_dxp_io": {
+      "dir": "inout",
+      "width": ""
+    },
+    "usb_dxn_io": {
+      "dir": "inout",
+      "width": ""
+    },
+    "usb_rxdp_i": {
+      "dir": "input",
+      "width": ""
+    },
+    "usb_rxdn_i": {
+      "dir": "input",
+      "width": ""
+    },
+    "usb_pullup_en_o": {
+      "dir": "output",
+      "width": ""
+    },
+    "usb_term_dp_io": {
+      "dir": "inout",
+      "width": ""
+    },
+    "usb_term_dn_io": {
+      "dir": "inout",
+      "width": ""
+    },
+    "VBAT_ADC_P": {
+      "dir": "input",
+      "width": ""
+    },
+    "VBAT_ADC_N": {
+      "dir": "input",
+      "width": ""
+    },
+    "VERSION_DET": {
+      "dir": "input",
+      "width": ""
+    },
+    "VERSION_DET2": {
+      "dir": "input",
+      "width": ""
+    },
+    "DISPLAY_ID": {
+      "dir": "input",
+      "width": ""
+    },
+    "CHG_EN_FPGA": {
+      "dir": "output",
+      "width": ""
+    }
+  }
+}

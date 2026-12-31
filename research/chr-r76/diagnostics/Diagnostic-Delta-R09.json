@@ -1,0 +1,70 @@
+{
+  "schema": "pixsel.chromatic.identity-source-delta/1",
+  "checkpoint": "CHR-R76",
+  "identity": "PIXSEL-R76-ID",
+  "source_commit": "dced03649d4f5accd95847531180d1219d0ba937",
+  "source_deltas": [
+    {
+      "path": "esp32t/src/top.v",
+      "payload": "patch/top.v",
+      "original_size": 31839,
+      "original_sha256": "1e4a4b933a2954c2e08dec17932a05889b820ab93ae798270af3f46f2c4f2a97",
+      "original_git_blob": "3092211dcf0b5b713b261d0a7634f26cf8c0918b",
+      "patched_size": 27907,
+      "patched_sha256": "534ca84fe50a972b2ce0604129d868aaac1abdaf4a3690c8f9e74b22833c542d",
+      "patched_git_blob": "faddcf83300c0726dd0acd3ea5a5c377b3bf1692"
+    },
+    {
+      "path": "esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+      "payload": "patch/usbuvcuart_top.v",
+      "original_size": 43712,
+      "original_sha256": "3a262e835ddf57731d8e3db3f4dea954a7c33fc8ceaf201d944be33970c9776f",
+      "original_git_blob": "dea2f3015e35d44cf4fec0c499a1c1b43a3817d0",
+      "patched_size": 35701,
+      "patched_sha256": "8b9ba361d052f6fbebf7ea4e1c296ec8c152d6944bde9259d403e06e760538b8",
+      "patched_git_blob": "a63fc7beba682d35e2fdb656ee61695d96ed8c78"
+    },
+    {
+      "path": "esp32t/src/rtl/cartio/cartio_top.v",
+      "payload": "patch/cartio_top.v",
+      "original_size": 14543,
+      "original_sha256": "ee4a72c171317343523be66ca956dd88f80f25c3b78f21eae92bb28ca83a94e4",
+      "original_git_blob": "dd7e725d21d7ad893959ae72f9c148c6f47e82c5",
+      "patched_size": 3255,
+      "patched_sha256": "62923645a65c3e26aa8e468087a7c9b28afe382d65dc009ad996e397598ed1a3",
+      "patched_git_blob": "d0be21fc1772a79659a3d8447e6dd70cdbe7cdd3"
+    },
+    {
+      "path": "esp32t/src/rtl/BSP/system_monitor.sv",
+      "payload": "patch/system_monitor.sv",
+      "original_size": 25845,
+      "original_sha256": "a9151cc3e5651e5aa54edcd541f1cb28d4ead1d4a38aa42e94fcab035c108782",
+      "original_git_blob": "7e2ea7e73daff500b825db9cfd2bb762a777f99f",
+      "patched_size": 25843,
+      "patched_sha256": "85fdb47dba5a9f8e5f8ae606ca6de3d4da0ae8e2e8a3c0ac132f6858718e597d",
+      "patched_git_blob": "d756afca5c6beef6c28390c3f8d8f28385e338f2"
+    },
+    {
+      "path": "esp32t/src/rtl/EMU/cartridge_interface.v",
+      "payload": "patch/cartridge_interface.v",
+      "original_size": 4757,
+      "original_sha256": "143ce445dc8b8ca341d2b83fa7d5659fbb1f27afdf76c2cd2ac8105937bbf9e1",
+      "original_git_blob": "76d7d562608eb333ed4e0892582e80fe594835fd",
+      "patched_size": 4376,
+      "patched_sha256": "c803f9a78885584e8d2bfbdf80961c2fe775f933f5c8a8409d9397947df4ddbd",
+      "patched_git_blob": "3c57ff59b16706f2a5bf4474582ebc7b3d554170"
+    },
+    {
+      "path": "esp32t/impl/evt1_x2_process_config.json",
+      "payload": "patch/evt1_x2_process_config.json",
+      "original_size": 3145,
+      "original_sha256": "5fa33fabe888d640fc64a073d006661e8476791148914148fab9cbf28c127406",
+      "original_git_blob": "51cd9aba0479e8ab0bea4629bffc2c6d9e4f8273",
+      "patched_size": 3145,
+      "patched_sha256": "1bf2bbaaa76442cb295b507526d8733d8207d9f5956b6ba0714439d26064b79e",
+      "patched_git_blob": "ccabd750a5f6ec7b4071ca831f305c2c4b5810db"
+    }
+  ],
+  "unchanged_cst_git_blob": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+  "unchanged_sdc_git_blob": "66a8415cb6226958e4d9f22a5294b1090c0f7972"
+}

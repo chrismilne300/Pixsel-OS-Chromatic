@@ -1,0 +1,18 @@
+{
+  "checkpoint": "CHR-R76",
+  "exact_regeneration": true,
+  "stock_port_groups": 91,
+  "stock_port_bits": 125,
+  "identity": "PIXSEL-R76-ID",
+  "security_crc_retained": true,
+  "expected_usercode": "50585276",
+  "source_sha256": {
+    "cartio_top.v": "62923645a65c3e26aa8e468087a7c9b28afe382d65dc009ad996e397598ed1a3",
+    "cartridge_interface.v": "c803f9a78885584e8d2bfbdf80961c2fe775f933f5c8a8409d9397947df4ddbd",
+    "evt1_x2_process_config.json": "1bf2bbaaa76442cb295b507526d8733d8207d9f5956b6ba0714439d26064b79e",
+    "system_monitor.sv": "85fdb47dba5a9f8e5f8ae606ca6de3d4da0ae8e2e8a3c0ac132f6858718e597d",
+    "top.v": "534ca84fe50a972b2ce0604129d868aaac1abdaf4a3690c8f9e74b22833c542d",
+    "usbuvcuart_top.v": "8b9ba361d052f6fbebf7ea4e1c296ec8c152d6944bde9259d403e06e760538b8"
+  },
+  "hardware_operations": 0
+}

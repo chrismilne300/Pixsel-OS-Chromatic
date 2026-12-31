@@ -1,0 +1,57 @@
+name: CHR-R76 stock-pad reset-hardened identity and Windows gate
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r76/**'
+      - '.github/workflows/chr-r76-offline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hdl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install open-source simulator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y iverilog
+      - name: Source and exact extracted-cone HDL checks
+        run: |
+          set -e
+          cd research/chr-r76
+          python3 audit_r76.py ../chr-r71/diagnostics ../chr-r67/upstream ../chr-r65/fixtures/impl/evt1_x2_process_config.json
+          python3 tests/make_wrappers.py diagnostics/patch /tmp/r76-wrapper.v
+          iverilog -g2012 -s tb_r67 -o /tmp/r76-identity diagnostics/patch/cartio_top.v /tmp/r76-wrapper.v diagnostics/patch/cartridge_interface.v ../chr-r67/upstream/esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv tests/tb_r76_identity.sv
+          vvp /tmp/r76-identity
+          iverilog -g2012 -s tb_r71_reset -o /tmp/r76-reset diagnostics/patch/cartio_top.v /tmp/r76-wrapper.v tests/tb_r76_reset.sv
+          vvp /tmp/r76-reset
+          iverilog -g2012 -s tb_r71_transport -o /tmp/r76-transport diagnostics/patch/cartio_top.v /tmp/r76-wrapper.v ../chr-r67/upstream/esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv tests/tb_r76_transport.sv
+          vvp /tmp/r76-transport
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - shell: powershell
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify exact source substitution and SDC guard, no compiler or hardware
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r76/diagnostics/Build-Gowin-R09.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          $fixture = Join-Path $env:RUNNER_TEMP 'r71-upstream'
+          Copy-Item -LiteralPath 'research/chr-r67/upstream' -Destination $fixture -Recurse
+          $monitor = Join-Path $fixture 'esp32t/src/rtl/BSP/system_monitor.sv'
+          [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($monitor))
+          Copy-Item -LiteralPath 'research/chr-r71/fixtures/esp32t/src/rtl/BSP/system_monitor.sv' -Destination $monitor -Force
+          $cfg = Join-Path $fixture 'esp32t/impl/evt1_x2_process_config.json'
+          [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($cfg))
+          Copy-Item -LiteralPath 'research/chr-r65/fixtures/impl/evt1_x2_process_config.json' -Destination $cfg
+          & $p -SelfTest -CompatFixtureDirectory 'research/chr-r65/fixtures' -DiagnosticFixtureDirectory $fixture -SdcFixtureFile 'research/chr-r67a/fixtures/evt1_x2.sdc'

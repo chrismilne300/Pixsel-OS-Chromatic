@@ -1,0 +1,1113 @@
+{
+  "schema": "pixsel.chromatic.build-source/1",
+  "part": "GW5A-EV25UG256CC1/I0",
+  "revision": "A",
+  "project_device": "GW5A-25A",
+  "submodule": {
+    "path": "esp32t/src/Gameboy_MiSTer",
+    "url": "https://github.com/MiSTer-devel/Gameboy_MiSTer.git",
+    "commit": "44f43d5797cf6e67480c156b47974d6f1ca9ce4a"
+  },
+  "targets": {
+    "stock": {
+      "url": "https://github.com/ModRetro/oss-chromatic-console-fpga.git",
+      "commit": "a01aa375147943cbcd4a41f41585220d55e0c28a",
+      "enabled_count": 84,
+      "inputs": [
+        {
+          "path": ".gitmodules",
+          "type": "project",
+          "sha1": "61559410c7fab54d0feb30f774065ac959f12dc6",
+          "size": 132
+        },
+        {
+          "path": "esp32t/build.tcl",
+          "type": "project",
+          "sha1": "e410899c2d8c94f41429e85549fc107ebb962191",
+          "size": 658
+        },
+        {
+          "path": "esp32t/build_options.tcl",
+          "type": "project",
+          "sha1": "d55b515d9e3dc7d8f0f8b22a8c2e8e6ace0dd41b",
+          "size": 3356
+        },
+        {
+          "path": "esp32t/evt1_x2.gprj",
+          "type": "project",
+          "sha1": "6a389080e558410fea249517c873900dd3014ed5",
+          "size": 7699
+        },
+        {
+          "path": "esp32t/impl/evt1_x2_process_config.json",
+          "type": "project",
+          "sha1": "51cd9aba0479e8ab0bea4629bffc2c6d9e4f8273",
+          "size": 3145
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/hdma.v",
+          "type": "verilog",
+          "sha1": "411c4b74d627dce2c1ccfa300ee951d3e9ae6a83",
+          "size": 8752
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/timer.v",
+          "type": "verilog",
+          "sha1": "ab6ecfae49657afcd14d1cc956a0fcd7e76dbb47",
+          "size": 5365
+        },
+        {
+          "path": "esp32t/src/fifo1k/fifo1k.v",
+          "type": "verilog",
+          "sha1": "a800312b2d824167c2e4dadc289462673430666f",
+          "size": 45118
+        },
+        {
+          "path": "esp32t/src/gowin_adc/gowin_adc.v",
+          "type": "verilog",
+          "sha1": "9e7b1c53beb81ca2310201296474ed937d8e1e94",
+          "size": 1675
+        },
+        {
+          "path": "esp32t/src/gowin_pll_preevt/gowin_pll.v",
+          "type": "verilog",
+          "sha1": "ed1bac24aa1c9ac33f354b851c4db6f42e429733",
+          "size": 4369
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/ST7785_init.v",
+          "type": "verilog",
+          "sha1": "d1864b527fa9c56478548536e4bd39d7fc128705",
+          "size": 5319
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/ST7785_panel_master.v",
+          "type": "verilog",
+          "sha1": "fa1e47f4ea682aebbf108839b3eeca54d6c0ed41",
+          "size": 8297
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/adc_wrap.v",
+          "type": "verilog",
+          "sha1": "97c352c2b03b3c1ea9c4246c9a68f3c3630be101",
+          "size": 2193
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/aud_system_top_8_16.sv",
+          "type": "verilog",
+          "sha1": "50def87ed4069cd0a7a9ad5516c005449ced1808",
+          "size": 6964
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/button_debounce.v",
+          "type": "verilog",
+          "sha1": "1ba0c275f3f06a65a528329467f36312f4e3381d",
+          "size": 923
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/gb_burst_write.v",
+          "type": "verilog",
+          "sha1": "e9edb2799e144c7caaef1b289b07c80f6cbaab2f",
+          "size": 1903
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/i2c_master_8_16.sv",
+          "type": "verilog",
+          "sha1": "0cd319d88635c8dfff58656efcff6a927e0cca9d",
+          "size": 26942
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mem_system_top.sv",
+          "type": "verilog",
+          "sha1": "5e07538f491c549638dd1438741bc88dc330cd16",
+          "size": 7210
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mm_burst_read_to_stream.v",
+          "type": "verilog",
+          "sha1": "6cae7ccaa2b225f1dcfd5fafdeef394732d51c7c",
+          "size": 2661
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mm_burst_write.v",
+          "type": "verilog",
+          "sha1": "027f325642f11a709f42403d07a6a437729ad12a",
+          "size": 1409
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/polling_master_8_16.v",
+          "type": "verilog",
+          "sha1": "3a7bfc2882226c6f00353ab1dbe8f0c7228753f6",
+          "size": 18702
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/qspi_slave.v",
+          "type": "verilog",
+          "sha1": "f28f482be95263610f5777fdcb7047b0b070d96f",
+          "size": 3117
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/system_monitor.sv",
+          "type": "verilog",
+          "sha1": "3a4dd41a200936095a87cae98665438868d4e175",
+          "size": 25694
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/system_monitor_arbiter.sv",
+          "type": "verilog",
+          "sha1": "de4a2d39ed870c1e7b474e4b76ed6398b589442e",
+          "size": 3459
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/tlv320_init.v",
+          "type": "verilog",
+          "sha1": "540085ffcf3444cefde1fc870fa25e434cba9d94",
+          "size": 2983
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart.v",
+          "type": "verilog",
+          "sha1": "8dfed8c70da4e5c44fb56f1b88603d7f4ccfcb9b",
+          "size": 5504
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart_packet_wrapper_rx.sv",
+          "type": "verilog",
+          "sha1": "aca2dbc69b297b19164e48c824f6ae6c737f9db6",
+          "size": 3149
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart_packet_wrapper_tx.sv",
+          "type": "verilog",
+          "sha1": "40677fef1372b75ba68034b07539af037b975e1e",
+          "size": 5762
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/vid_system_top.sv",
+          "type": "verilog",
+          "sha1": "6a211ac9189eabd3180cf351924eb1ef9b2f974c",
+          "size": 17661
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/cheatcodes.sv",
+          "type": "verilog",
+          "sha1": "9b3bcffc0b815b1faa5acbb53b2fe8d7fe25cf16",
+          "size": 2990
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/dpramV.v",
+          "type": "verilog",
+          "sha1": "184c7dd52a536e1a17b309a9f675bed1900eaa8a",
+          "size": 999
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/dpram_difV.v",
+          "type": "verilog",
+          "sha1": "82fc8b38667b1f876e933f858527993ae40a5667",
+          "size": 710
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/gb.v",
+          "type": "verilog",
+          "sha1": "61144f4c58fa9d0fb19768df2c07521cad2612c6",
+          "size": 43022
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/link.v",
+          "type": "verilog",
+          "sha1": "90ec4724fdd70b82e187e4d87fe56407929e3dec",
+          "size": 4141
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/sprites.v",
+          "type": "verilog",
+          "sha1": "e351f54a0feb3e3526e915a192da58c2dca09052",
+          "size": 6257
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/video.v",
+          "type": "verilog",
+          "sha1": "04969c2b0481ac729b8a39006fa804a36515a9a0",
+          "size": 45417
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/videoBypass.v",
+          "type": "verilog",
+          "sha1": "428ed741ebc146a04ebf0e9b7252a552b9760121",
+          "size": 19356
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_filter.v",
+          "type": "verilog",
+          "sha1": "052f57c4761d08772fad256268ce2b7cd6cbae61",
+          "size": 2804
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_iir1_dsp.v",
+          "type": "verilog",
+          "sha1": "0baa6c30dd6eb55e11fe9106d1685ac2637a7f8e",
+          "size": 1366
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_biquad_dsp.v",
+          "type": "verilog",
+          "sha1": "b9e65ac6ba5ed5b261efc65d8b31a4b3c6ec900b",
+          "size": 3105
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/cartridge_interface.v",
+          "type": "verilog",
+          "sha1": "3c57ff59b16706f2a5bf4474582ebc7b3d554170",
+          "size": 4376
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/cart.v",
+          "type": "verilog",
+          "sha1": "9bfa448fa3349483c3221de879b302542c9b9638",
+          "size": 5267
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/emu_system_top.v",
+          "type": "verilog",
+          "sha1": "b3fee7b3846925cdda9ce206aa99cbfdd52f45f2",
+          "size": 15842
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/Gowin_PLL_UVC/Gowin_PLL_UVC.v",
+          "type": "verilog",
+          "sha1": "ef60143684c93a1d4d1a2a822e87b9e72ac72c79",
+          "size": 4340
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/sync_rx_pkt_fifo.v",
+          "type": "verilog",
+          "sha1": "c7fc1952ccd4bdeb96797a8548ff662be3ce495c",
+          "size": 2828
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/sync_tx_pkt_fifo.v",
+          "type": "verilog",
+          "sha1": "0ff28cdd77a74a6296c09abc10b3695f404f0df9",
+          "size": 3878
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/usb_fifo.v",
+          "type": "verilog",
+          "sha1": "07d40b1fbf80b820e90208beaa8c5be0e9e2b265",
+          "size": 57784
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uart/uart.v",
+          "type": "verilog",
+          "sha1": "648a83b9820294168f7d3c38d6b7ef36a02adf74",
+          "size": 6343
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/static_macro_define.v",
+          "type": "verilog",
+          "sha1": "5a05f7b7c679cd4ca6c516aef4369b438b8a5639",
+          "size": 62
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_encryption.v",
+          "type": "verilog",
+          "sha1": "54f37ef7a89520ef40b844a0a79bae28b9890eca",
+          "size": 322087
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_name.v",
+          "type": "verilog",
+          "sha1": "57eeba94397e29209e4ce9feacddb7f2c7f23ef3",
+          "size": 260
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_top.v",
+          "type": "verilog",
+          "sha1": "5fc484d46228721b84f23673af5f6f1ee1c1f578",
+          "size": 2536
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_device_controller/usb_device_controller.v",
+          "type": "verilog",
+          "sha1": "74eb9ed61160f62410f18f57cf315cc30e2921b3",
+          "size": 531577
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/usb_defs.v",
+          "type": "verilog",
+          "sha1": "0cbeaa5f8f4a1b5a0a44670c9cca7a516c7a7804",
+          "size": 1748
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/usb_descriptor_video.v",
+          "type": "verilog",
+          "sha1": "3f6f2a0193107c2b238cb8b8438f8ae1764218e5",
+          "size": 52735
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v",
+          "type": "verilog",
+          "sha1": "d94986bfa5066e2c1e911c054fa3065012f430d3",
+          "size": 2698
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_capture.v",
+          "type": "verilog",
+          "sha1": "aa746b08a459b455326bf07b4f5bc4cdfaa86392",
+          "size": 5949
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_rgb_to_yuy2.v",
+          "type": "verilog",
+          "sha1": "679b0681590beac46e2752139427fc42f5f4ce26",
+          "size": 2885
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_byte_fifo.v",
+          "type": "verilog",
+          "sha1": "3fcadf4aee924fe45cc867bc5811880b53eb07b0",
+          "size": 1384
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_packetizer.v",
+          "type": "verilog",
+          "sha1": "3affb68e37a7ba227ec837a304f9f672a57ad9e5",
+          "size": 7568
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_control.v",
+          "type": "verilog",
+          "sha1": "59fb7ceb8154962923ec9962089ce017d76c31c3",
+          "size": 4524
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+          "type": "verilog",
+          "sha1": "a7873cda612cf8adaf297bca17f6b96366e85f1b",
+          "size": 37579
+        },
+        {
+          "path": "esp32t/src/top.v",
+          "type": "verilog",
+          "sha1": "fa60189ec47c85caad67815f07bdb326cfab59cf",
+          "size": 26773
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_ALU.vhd",
+          "type": "vhdl",
+          "sha1": "8d5685c4be6bab3dc34bad950f21864aa1f82bf3",
+          "size": 12821
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_Pack.vhd",
+          "type": "vhdl",
+          "sha1": "79bf62f5f8d15ddd5081a3eb56059e935bec9de0",
+          "size": 10015
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_Reg.vhd",
+          "type": "vhdl",
+          "sha1": "e0cd7bec9b459eb8da429c4babcda3dc6a9c5b6d",
+          "size": 5650
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/gb_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "de1293111c0f2036436c98d3d8101607d08e6ca1",
+          "size": 14122
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/gb_statemanager.vhd",
+          "type": "vhdl",
+          "sha1": "897a254d38cd2ea9f9f915236038ddacbf9903bc",
+          "size": 5415
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/reg_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "7f85dba28ff80b1527089af71cb96b1fd96c2d8f",
+          "size": 3074
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/MultiPortRamCtrl.vhd",
+          "type": "vhdl",
+          "sha1": "3d9ee03883e5d3efec118e42bf642d1fb61fc947",
+          "size": 6953
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/PSRAMBIST_Burst.vhd",
+          "type": "vhdl",
+          "sha1": "f46ef04293940c5f69a2ce5dfdb0fd6cc38ddd80",
+          "size": 6330
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/PSRAMController.vhd",
+          "type": "vhdl",
+          "sha1": "ce679eab291efcc60416e7382603ced97f0f1f71",
+          "size": 24314
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayBatteryBack.vhd",
+          "type": "vhdl",
+          "sha1": "07b53c845f2137aeefd415f8358afee3e32ef331",
+          "size": 763
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayBatteryFront.vhd",
+          "type": "vhdl",
+          "sha1": "d3c9d1bc4a5a2c6f0307866911416a3aff8d96a3",
+          "size": 1229
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayDebug.vhd",
+          "type": "vhdl",
+          "sha1": "ab0fc8c29c9ee42c03ebd5f0ecbc5d40b73311d1",
+          "size": 2152
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerBack.vhd",
+          "type": "vhdl",
+          "sha1": "defc3321279ea58a3a931f33c6af604c6a3bbff7",
+          "size": 751
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerFront.vhd",
+          "type": "vhdl",
+          "sha1": "bd27b140a2c1817c54a319cdacdd89383bbd1332",
+          "size": 756
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerNumber.vhd",
+          "type": "vhdl",
+          "sha1": "263d1aa2470619262f67d88a334d3242fb4102fc",
+          "size": 1853
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart_rx.vhd",
+          "type": "vhdl",
+          "sha1": "cd2558e6828cb4f7f9481e88d3eb86e067a3d056",
+          "size": 19532
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart_tx.vhd",
+          "type": "vhdl",
+          "sha1": "99fd4662e18de62c2d91ad07b4e93da976b991fa",
+          "size": 22072
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/GBse.vhd",
+          "type": "vhdl",
+          "sha1": "85bd6046427677f1ab1c9e64300bff885418629b",
+          "size": 8743
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/T80.vhd",
+          "type": "vhdl",
+          "sha1": "a49194138c160a8d0c17b6f6e6c1c96fde2e7b07",
+          "size": 41332
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/T80_MCode.vhd",
+          "type": "vhdl",
+          "sha1": "493185f973279d264590841e572ea4bfb042033d",
+          "size": 57201
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/bus_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "f8feeb76ddd63bd617f3b55d2d4fc7ffd69699dc",
+          "size": 4529
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/gbc_snd.vhd",
+          "type": "vhdl",
+          "sha1": "a10363b3c4d33487fbf4bb433635f4fa9018b3ee",
+          "size": 66840
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/speedcontrol.vhd",
+          "type": "vhdl",
+          "sha1": "c170f5216190d8802e5deaebc27679c6e0004ea9",
+          "size": 4269
+        },
+        {
+          "path": "esp32t/src/board/evt1_x2/evt1_x2.cst",
+          "type": "cst",
+          "sha1": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+          "size": 10166
+        },
+        {
+          "path": "esp32t/src/board/evt1_x2/evt1_x2.sdc",
+          "type": "sdc",
+          "sha1": "66a8415cb6226958e4d9f22a5294b1090c0f7972",
+          "size": 5434
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/tlv320regs.hex",
+          "type": "other",
+          "sha1": "2126a7a1cf7144e7ccc05e3a156f131c43e147ee",
+          "size": 319
+        }
+      ]
+    },
+    "fork_reference": {
+      "url": "https://github.com/fredemmott/chromatic-flashgbx-fpga.git",
+      "commit": "dced03649d4f5accd95847531180d1219d0ba937",
+      "enabled_count": 87,
+      "inputs": [
+        {
+          "path": ".gitmodules",
+          "type": "project",
+          "sha1": "61559410c7fab54d0feb30f774065ac959f12dc6",
+          "size": 132
+        },
+        {
+          "path": "esp32t/build.tcl",
+          "type": "project",
+          "sha1": "e410899c2d8c94f41429e85549fc107ebb962191",
+          "size": 658
+        },
+        {
+          "path": "esp32t/build_options.tcl",
+          "type": "project",
+          "sha1": "d55b515d9e3dc7d8f0f8b22a8c2e8e6ace0dd41b",
+          "size": 3356
+        },
+        {
+          "path": "esp32t/evt1_x2.gprj",
+          "type": "project",
+          "sha1": "cfef667942f39dce6e2e6c9d56280cd80401fb78",
+          "size": 7962
+        },
+        {
+          "path": "esp32t/impl/evt1_x2_process_config.json",
+          "type": "project",
+          "sha1": "51cd9aba0479e8ab0bea4629bffc2c6d9e4f8273",
+          "size": 3145
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/hdma.v",
+          "type": "verilog",
+          "sha1": "411c4b74d627dce2c1ccfa300ee951d3e9ae6a83",
+          "size": 8752
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/timer.v",
+          "type": "verilog",
+          "sha1": "ab6ecfae49657afcd14d1cc956a0fcd7e76dbb47",
+          "size": 5365
+        },
+        {
+          "path": "esp32t/src/fifo1k/fifo1k.v",
+          "type": "verilog",
+          "sha1": "a800312b2d824167c2e4dadc289462673430666f",
+          "size": 45118
+        },
+        {
+          "path": "esp32t/src/gowin_adc/gowin_adc.v",
+          "type": "verilog",
+          "sha1": "9e7b1c53beb81ca2310201296474ed937d8e1e94",
+          "size": 1675
+        },
+        {
+          "path": "esp32t/src/gowin_pll_preevt/gowin_pll.v",
+          "type": "verilog",
+          "sha1": "ed1bac24aa1c9ac33f354b851c4db6f42e429733",
+          "size": 4369
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/ST7785_init.v",
+          "type": "verilog",
+          "sha1": "d1864b527fa9c56478548536e4bd39d7fc128705",
+          "size": 5319
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/ST7785_panel_master.v",
+          "type": "verilog",
+          "sha1": "fa1e47f4ea682aebbf108839b3eeca54d6c0ed41",
+          "size": 8297
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/adc_wrap.v",
+          "type": "verilog",
+          "sha1": "97c352c2b03b3c1ea9c4246c9a68f3c3630be101",
+          "size": 2193
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/aud_system_top_8_16.sv",
+          "type": "verilog",
+          "sha1": "50def87ed4069cd0a7a9ad5516c005449ced1808",
+          "size": 6964
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/button_debounce.v",
+          "type": "verilog",
+          "sha1": "1ba0c275f3f06a65a528329467f36312f4e3381d",
+          "size": 923
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/gb_burst_write.v",
+          "type": "verilog",
+          "sha1": "e9edb2799e144c7caaef1b289b07c80f6cbaab2f",
+          "size": 1903
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/i2c_master_8_16.sv",
+          "type": "verilog",
+          "sha1": "0cd319d88635c8dfff58656efcff6a927e0cca9d",
+          "size": 26942
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mem_system_top.sv",
+          "type": "verilog",
+          "sha1": "5e07538f491c549638dd1438741bc88dc330cd16",
+          "size": 7210
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mm_burst_read_to_stream.v",
+          "type": "verilog",
+          "sha1": "6cae7ccaa2b225f1dcfd5fafdeef394732d51c7c",
+          "size": 2661
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/mm_burst_write.v",
+          "type": "verilog",
+          "sha1": "027f325642f11a709f42403d07a6a437729ad12a",
+          "size": 1409
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/polling_master_8_16.v",
+          "type": "verilog",
+          "sha1": "3a7bfc2882226c6f00353ab1dbe8f0c7228753f6",
+          "size": 18702
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/qspi_slave.v",
+          "type": "verilog",
+          "sha1": "f28f482be95263610f5777fdcb7047b0b070d96f",
+          "size": 3117
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/system_monitor.sv",
+          "type": "verilog",
+          "sha1": "7e2ea7e73daff500b825db9cfd2bb762a777f99f",
+          "size": 25845
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/system_monitor_arbiter.sv",
+          "type": "verilog",
+          "sha1": "de4a2d39ed870c1e7b474e4b76ed6398b589442e",
+          "size": 3459
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/tlv320_init.v",
+          "type": "verilog",
+          "sha1": "540085ffcf3444cefde1fc870fa25e434cba9d94",
+          "size": 2983
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart.v",
+          "type": "verilog",
+          "sha1": "8dfed8c70da4e5c44fb56f1b88603d7f4ccfcb9b",
+          "size": 5504
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart_packet_wrapper_rx.sv",
+          "type": "verilog",
+          "sha1": "aca2dbc69b297b19164e48c824f6ae6c737f9db6",
+          "size": 3149
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart_packet_wrapper_tx.sv",
+          "type": "verilog",
+          "sha1": "40677fef1372b75ba68034b07539af037b975e1e",
+          "size": 5762
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/vid_system_top.sv",
+          "type": "verilog",
+          "sha1": "6a211ac9189eabd3180cf351924eb1ef9b2f974c",
+          "size": 17661
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/cheatcodes.sv",
+          "type": "verilog",
+          "sha1": "9b3bcffc0b815b1faa5acbb53b2fe8d7fe25cf16",
+          "size": 2990
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/dpramV.v",
+          "type": "verilog",
+          "sha1": "184c7dd52a536e1a17b309a9f675bed1900eaa8a",
+          "size": 999
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/dpram_difV.v",
+          "type": "verilog",
+          "sha1": "82fc8b38667b1f876e933f858527993ae40a5667",
+          "size": 710
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/gb.v",
+          "type": "verilog",
+          "sha1": "61144f4c58fa9d0fb19768df2c07521cad2612c6",
+          "size": 43022
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/link.v",
+          "type": "verilog",
+          "sha1": "90ec4724fdd70b82e187e4d87fe56407929e3dec",
+          "size": 4141
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/sprites.v",
+          "type": "verilog",
+          "sha1": "e351f54a0feb3e3526e915a192da58c2dca09052",
+          "size": 6257
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/video.v",
+          "type": "verilog",
+          "sha1": "04969c2b0481ac729b8a39006fa804a36515a9a0",
+          "size": 45417
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/videoBypass.v",
+          "type": "verilog",
+          "sha1": "428ed741ebc146a04ebf0e9b7252a552b9760121",
+          "size": 19356
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_biquad_dsp.v",
+          "type": "verilog",
+          "sha1": "b9e65ac6ba5ed5b261efc65d8b31a4b3c6ec900b",
+          "size": 3105
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_filter.v",
+          "type": "verilog",
+          "sha1": "052f57c4761d08772fad256268ce2b7cd6cbae61",
+          "size": 2804
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/audio_iir1_dsp.v",
+          "type": "verilog",
+          "sha1": "0baa6c30dd6eb55e11fe9106d1685ac2637a7f8e",
+          "size": 1366
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/cart.v",
+          "type": "verilog",
+          "sha1": "9bfa448fa3349483c3221de879b302542c9b9638",
+          "size": 5267
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/cartridge_interface.v",
+          "type": "verilog",
+          "sha1": "76d7d562608eb333ed4e0892582e80fe594835fd",
+          "size": 4757
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/emu_system_top.v",
+          "type": "verilog",
+          "sha1": "b3fee7b3846925cdda9ce206aa99cbfdd52f45f2",
+          "size": 15842
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/Gowin_PLL_UVC/Gowin_PLL_UVC.v",
+          "type": "verilog",
+          "sha1": "ef60143684c93a1d4d1a2a822e87b9e72ac72c79",
+          "size": 4340
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/sync_rx_pkt_fifo.v",
+          "type": "verilog",
+          "sha1": "c7fc1952ccd4bdeb96797a8548ff662be3ce495c",
+          "size": 2828
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/sync_tx_pkt_fifo.v",
+          "type": "verilog",
+          "sha1": "0ff28cdd77a74a6296c09abc10b3695f404f0df9",
+          "size": 3878
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/sync_fifo/usb_fifo.v",
+          "type": "verilog",
+          "sha1": "07d40b1fbf80b820e90208beaa8c5be0e9e2b265",
+          "size": 57784
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uart/uart.v",
+          "type": "verilog",
+          "sha1": "648a83b9820294168f7d3c38d6b7ef36a02adf74",
+          "size": 6343
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/static_macro_define.v",
+          "type": "verilog",
+          "sha1": "5a05f7b7c679cd4ca6c516aef4369b438b8a5639",
+          "size": 62
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_encryption.v",
+          "type": "verilog",
+          "sha1": "54f37ef7a89520ef40b844a0a79bae28b9890eca",
+          "size": 322087
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_name.v",
+          "type": "verilog",
+          "sha1": "57eeba94397e29209e4ce9feacddb7f2c7f23ef3",
+          "size": 260
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb2_0_softphy/usb2_0_softphy_top.v",
+          "type": "verilog",
+          "sha1": "5fc484d46228721b84f23673af5f6f1ee1c1f578",
+          "size": 2536
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_device_controller/usb_device_controller.v",
+          "type": "verilog",
+          "sha1": "593b7d04e56c25bd8313ca7c2ecd118b0d986610",
+          "size": 530986
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/usb_defs.v",
+          "type": "verilog",
+          "sha1": "0cbeaa5f8f4a1b5a0a44670c9cca7a516c7a7804",
+          "size": 1748
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/usb_descriptor_video.v",
+          "type": "verilog",
+          "sha1": "62678f3a0a5f7d47c03d41bcebc252d45126e4c8",
+          "size": 55803
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usb_video/uvc_defs.v",
+          "type": "verilog",
+          "sha1": "d94986bfa5066e2c1e911c054fa3065012f430d3",
+          "size": 2698
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/usbuvcuart_top.v",
+          "type": "verilog",
+          "sha1": "dea2f3015e35d44cf4fec0c499a1c1b43a3817d0",
+          "size": 43712
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_byte_fifo.v",
+          "type": "verilog",
+          "sha1": "3fcadf4aee924fe45cc867bc5811880b53eb07b0",
+          "size": 1384
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_capture.v",
+          "type": "verilog",
+          "sha1": "aa746b08a459b455326bf07b4f5bc4cdfaa86392",
+          "size": 5949
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_control.v",
+          "type": "verilog",
+          "sha1": "59fb7ceb8154962923ec9962089ce017d76c31c3",
+          "size": 4524
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_packetizer.v",
+          "type": "verilog",
+          "sha1": "3affb68e37a7ba227ec837a304f9f672a57ad9e5",
+          "size": 7568
+        },
+        {
+          "path": "esp32t/src/rtl/USB/USBUVCUART/uvc_rgb_to_yuy2.v",
+          "type": "verilog",
+          "sha1": "679b0681590beac46e2752139427fc42f5f4ce26",
+          "size": 2885
+        },
+        {
+          "path": "esp32t/src/rtl/cartio/cartio_top.v",
+          "type": "verilog",
+          "sha1": "dd7e725d21d7ad893959ae72f9c148c6f47e82c5",
+          "size": 14543
+        },
+        {
+          "path": "esp32t/src/rtl/cartio/cartio_types.sv",
+          "type": "verilog",
+          "sha1": "c212b65a2cda1afffcfc3b32f36f62e1241dab13",
+          "size": 1818
+        },
+        {
+          "path": "esp32t/src/rtl/cartio/cartio_usb_simplex_fifo.sv",
+          "type": "verilog",
+          "sha1": "7b15d2fcf84b117051678891ce53b5a374ab2b06",
+          "size": 3991
+        },
+        {
+          "path": "esp32t/src/top.v",
+          "type": "verilog",
+          "sha1": "3092211dcf0b5b713b261d0a7634f26cf8c0918b",
+          "size": 31839
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_ALU.vhd",
+          "type": "vhdl",
+          "sha1": "8d5685c4be6bab3dc34bad950f21864aa1f82bf3",
+          "size": 12821
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_Pack.vhd",
+          "type": "vhdl",
+          "sha1": "79bf62f5f8d15ddd5081a3eb56059e935bec9de0",
+          "size": 10015
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/T80/T80_Reg.vhd",
+          "type": "vhdl",
+          "sha1": "e0cd7bec9b459eb8da429c4babcda3dc6a9c5b6d",
+          "size": 5650
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/gb_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "de1293111c0f2036436c98d3d8101607d08e6ca1",
+          "size": 14122
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/gb_statemanager.vhd",
+          "type": "vhdl",
+          "sha1": "897a254d38cd2ea9f9f915236038ddacbf9903bc",
+          "size": 5415
+        },
+        {
+          "path": "esp32t/src/Gameboy_MiSTer/rtl/reg_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "7f85dba28ff80b1527089af71cb96b1fd96c2d8f",
+          "size": 3074
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/MultiPortRamCtrl.vhd",
+          "type": "vhdl",
+          "sha1": "3d9ee03883e5d3efec118e42bf642d1fb61fc947",
+          "size": 6953
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/PSRAMBIST_Burst.vhd",
+          "type": "vhdl",
+          "sha1": "f46ef04293940c5f69a2ce5dfdb0fd6cc38ddd80",
+          "size": 6330
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/PSRAMController.vhd",
+          "type": "vhdl",
+          "sha1": "ce679eab291efcc60416e7382603ced97f0f1f71",
+          "size": 24314
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayBatteryBack.vhd",
+          "type": "vhdl",
+          "sha1": "07b53c845f2137aeefd415f8358afee3e32ef331",
+          "size": 763
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayBatteryFront.vhd",
+          "type": "vhdl",
+          "sha1": "d3c9d1bc4a5a2c6f0307866911416a3aff8d96a3",
+          "size": 1229
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayDebug.vhd",
+          "type": "vhdl",
+          "sha1": "ab0fc8c29c9ee42c03ebd5f0ecbc5d40b73311d1",
+          "size": 2152
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerBack.vhd",
+          "type": "vhdl",
+          "sha1": "defc3321279ea58a3a931f33c6af604c6a3bbff7",
+          "size": 751
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerFront.vhd",
+          "type": "vhdl",
+          "sha1": "bd27b140a2c1817c54a319cdacdd89383bbd1332",
+          "size": 756
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/overlayTimerNumber.vhd",
+          "type": "vhdl",
+          "sha1": "263d1aa2470619262f67d88a334d3242fb4102fc",
+          "size": 1853
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart_rx.vhd",
+          "type": "vhdl",
+          "sha1": "cd2558e6828cb4f7f9481e88d3eb86e067a3d056",
+          "size": 19532
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/uart/uart_tx.vhd",
+          "type": "vhdl",
+          "sha1": "99fd4662e18de62c2d91ad07b4e93da976b991fa",
+          "size": 22072
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/GBse.vhd",
+          "type": "vhdl",
+          "sha1": "85bd6046427677f1ab1c9e64300bff885418629b",
+          "size": 8743
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/T80.vhd",
+          "type": "vhdl",
+          "sha1": "a49194138c160a8d0c17b6f6e6c1c96fde2e7b07",
+          "size": 41332
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/T80/T80_MCode.vhd",
+          "type": "vhdl",
+          "sha1": "493185f973279d264590841e572ea4bfb042033d",
+          "size": 57201
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/bus_savestates.vhd",
+          "type": "vhdl",
+          "sha1": "f8feeb76ddd63bd617f3b55d2d4fc7ffd69699dc",
+          "size": 4529
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/gbc_snd.vhd",
+          "type": "vhdl",
+          "sha1": "a10363b3c4d33487fbf4bb433635f4fa9018b3ee",
+          "size": 66840
+        },
+        {
+          "path": "esp32t/src/rtl/EMU/CORE/speedcontrol.vhd",
+          "type": "vhdl",
+          "sha1": "c170f5216190d8802e5deaebc27679c6e0004ea9",
+          "size": 4269
+        },
+        {
+          "path": "esp32t/src/board/evt1_x2/evt1_x2.cst",
+          "type": "cst",
+          "sha1": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c",
+          "size": 10166
+        },
+        {
+          "path": "esp32t/src/board/evt1_x2/evt1_x2.sdc",
+          "type": "sdc",
+          "sha1": "66a8415cb6226958e4d9f22a5294b1090c0f7972",
+          "size": 5434
+        },
+        {
+          "path": "esp32t/src/rtl/BSP/tlv320regs.hex",
+          "type": "other",
+          "sha1": "2126a7a1cf7144e7ccc05e3a156f131c43e147ee",
+          "size": 319
+        }
+      ]
+    }
+  }
+}
