@@ -1,0 +1,11 @@
+{
+  "checkpoint": "CHR-R80",
+  "commit": "93c2827cbccfb333a70ca426cdcce7f1bb044744",
+  "workflow_run": 53044658675,
+  "job_id": 164252223514,
+  "windows_selftest": "PASS 45/45",
+  "fixture_scope": "synthetic vendor output and command/lock validation only",
+  "device_calls": 0,
+  "custom_firmware_load_authorized": false,
+  "stock_sram_rehearsal": "pending owner execution"
+}
