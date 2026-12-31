@@ -1,0 +1,11 @@
+{
+  "checkpoint": "CHR-R80A",
+  "commit": "eae3c0260de35e55478a79fcb0b9e4fc12decfd6",
+  "workflow_run": 53046179115,
+  "job_id": 164257278160,
+  "windows_selftest": "PASS 54/54",
+  "fixture_scope": "actual-format scan fixture; synthetic operation outputs; no programmer/device calls",
+  "stock_sram_rehearsal": "pending owner execution",
+  "stock_attempt_reserved": false,
+  "custom_firmware_load_authorized": false
+}
