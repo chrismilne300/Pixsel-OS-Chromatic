@@ -1,0 +1,123 @@
+{
+  "checkpoint": "CHR-R70",
+  "loader": {
+    "repository": "trabucayre/openFPGALoader",
+    "tag": "v1.2.0",
+    "commit": "befbab4f646207dbaf1daf8b144dd980ad283dd5",
+    "owner_executable_sha256": "8303ef37244ae860e07990c5daacc84311bf394715d03481b5367af258642e28",
+    "source_equivalence": "version/tag source and owner binary fingerprint only; no reproducible binary build",
+    "device": "GW5A-25 0x0001281b",
+    "memory_mode": "explicit WR_SRAM maps to MEM_MODE, not external flash; programSRAM calls reload before erase/write",
+    "software_checksum": "SKIPPED on GW5A by detectFamily()",
+    "failure_reporting": "eraseSRAM/writeSRAM false return from void programSRAM; exit zero insufficient; GW5A erase loop can continue indefinitely",
+    "recovery": "no-file reset dispatch calls Gowin::reset (RELOAD/NOOP); physical recovery not tested; no live command authorized"
+  },
+  "fork": {
+    "repo": "fredemmott/chromatic-flashgbx-fpga",
+    "commit": "dced03649d4f5accd95847531180d1219d0ba937"
+  },
+  "mcu": {
+    "repo": "ModRetro/oss-chromatic-console-mcu",
+    "commit": "63ed3b62b16768ad2415c9e3b865b438ca40fcc6"
+  },
+  "verified_git_blobs": [
+    {
+      "group": "loader",
+      "path": "src/gowin.cpp",
+      "blob_sha": "4c25190837300d599ba94ae27d250d6b6377bd45"
+    },
+    {
+      "group": "loader",
+      "path": "src/main.cpp",
+      "blob_sha": "2fed5fb58ba1a7ffade4d0e62d3a3dc0c4464329"
+    },
+    {
+      "group": "loader",
+      "path": "src/gwu2x_jtag.cpp",
+      "blob_sha": "764abad0f48c898583a580c98c4128db6ab73a76"
+    },
+    {
+      "group": "loader",
+      "path": "src/fsparser.cpp",
+      "blob_sha": "19820763b897696da6094b5d12bb0a1904de5d1b"
+    },
+    {
+      "group": "loader",
+      "path": "doc/vendors/gowin.rst",
+      "blob_sha": "a35f9565194eaa21a39320abc9c84fa9e1984cb2"
+    },
+    {
+      "group": "fork",
+      "path": "fifo1k.v",
+      "blob_sha": "a800312b2d824167c2e4dadc289462673430666f"
+    },
+    {
+      "group": "fork",
+      "path": "mem_system_top.sv",
+      "blob_sha": "5e07538f491c549638dd1438741bc88dc330cd16"
+    },
+    {
+      "group": "fork",
+      "path": "mm_burst_write.v",
+      "blob_sha": "027f325642f11a709f42403d07a6a437729ad12a"
+    },
+    {
+      "group": "fork",
+      "path": "mm_burst_read_to_stream.v",
+      "blob_sha": "6cae7ccaa2b225f1dcfd5fafdeef394732d51c7c"
+    },
+    {
+      "group": "fork",
+      "path": "qspi_slave.v",
+      "blob_sha": "f28f482be95263610f5777fdcb7047b0b070d96f"
+    },
+    {
+      "group": "fork",
+      "path": "usb_descriptor_video.v",
+      "blob_sha": "62678f3a0a5f7d47c03d41bcebc252d45126e4c8"
+    },
+    {
+      "group": "fork",
+      "path": "uvc_capture.v",
+      "blob_sha": "aa746b08a459b455326bf07b4f5bc4cdfaa86392"
+    },
+    {
+      "group": "fork",
+      "path": "MultiPortRamCtrl.vhd",
+      "blob_sha": "3d9ee03883e5d3efec118e42bf642d1fb61fc947"
+    },
+    {
+      "group": "mcu",
+      "path": "main.c",
+      "blob_sha": "01fe261264593787292a12a12e3188f90b9be2db"
+    },
+    {
+      "group": "mcu",
+      "path": "fpga_rx.c",
+      "blob_sha": "429026fc2dd709b00ade2a3d61128fe4709b753a"
+    },
+    {
+      "group": "mcu",
+      "path": "fw.c",
+      "blob_sha": "baf0664bf7b7e75da526cd2b8a8dc443b132f3a0"
+    },
+    {
+      "group": "mcu",
+      "path": "board.h",
+      "blob_sha": "7eaf69da5c4d5f8eb1e7de840709db0e226d5475"
+    }
+  ],
+  "official_recovery": {
+    "tag": "v18.14",
+    "url": "https://github.com/ModRetro/oss-chromatic-console-fpga/releases/tag/v18.14",
+    "asset": {
+      "name": "V18_14_14d4d7ba30da12477dd8f0af739b6e5ef7653805.fs",
+      "size": 7465794,
+      "digest": "sha256:3e37ee1f3b3aa8bce2075f6e8217053023114ce21c46492c65269577f0277fde",
+      "source_url": "https://github.com/ModRetro/oss-chromatic-console-fpga/releases/download/v18.14/V18_14_14d4d7ba30da12477dd8f0af739b6e5ef7653805.fs"
+    },
+    "verification": "GitHub release metadata only, binary not downloaded, no equivalence to currently installed flash proven"
+  },
+  "vendor_status_reference": "https://cdn.gowinsemi.com.cn/TN711E.pdf table 6 GW5A-25",
+  "no_device_calls": true
+}

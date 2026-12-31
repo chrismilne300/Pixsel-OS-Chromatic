@@ -1,0 +1,49 @@
+{
+  "source_blobs_verified": 17,
+  "candidate_source_sha_verified": 2,
+  "loader_sw_checksum_skips_gw5a": true,
+  "loader_zero_exit_not_sufficient": true,
+  "loader_gw5a_erase_loop_requires_host_timeout": true,
+  "identity_endpoint_single_domain": true,
+  "usb_to_mcu_control_crossing": "retained; USB host RTS/DTR and UART data can reach MCU EN/BOOT/serial pins; not needed for identity test",
+  "video_capture": "bundled bank metadata plus synchronized publication/consumption; physical timing/reset not proved",
+  "audio_crossing": "32-bit direct sample path; clock edge sync alone does not demonstrate multi-bit atomicity",
+  "qspi_crossing": "dual-clock data FIFO plus directly bundled QSPI address and separate CS synchronizer; no address snapshot at request latch found",
+  "qspi_hypothetical_schedule": [
+    {
+      "hypothetical_capture_ns_after_old_transaction": 100,
+      "next_address_bits_already_shifted": 0,
+      "captured_physical_address_22_0": "0x000400",
+      "expected_old_address": "0x000400",
+      "match": true
+    },
+    {
+      "hypothetical_capture_ns_after_old_transaction": 476,
+      "next_address_bits_already_shifted": 1,
+      "captured_physical_address_22_0": "0x000800",
+      "expected_old_address": "0x000400",
+      "match": false
+    },
+    {
+      "hypothetical_capture_ns_after_old_transaction": 1000,
+      "next_address_bits_already_shifted": 22,
+      "captured_physical_address_22_0": "0x000002",
+      "expected_old_address": "0x000400",
+      "match": false
+    },
+    {
+      "hypothetical_capture_ns_after_old_transaction": 2000,
+      "next_address_bits_already_shifted": 32,
+      "captured_physical_address_22_0": "0x000800",
+      "expected_old_address": "0x000400",
+      "match": false
+    }
+  ],
+  "version_identity_conflict": {
+    "candidate_reports": "18.14, debug=0",
+    "owner_stock_reports": "18.14",
+    "MCU_version_json_omits_debug_bit": true,
+    "updater_behavior": "not qualified for this diagnostic; vendor explicitly recommends changing version"
+  },
+  "hardware_calls": 0
+}

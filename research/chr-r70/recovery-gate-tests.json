@@ -1,0 +1,154 @@
+{
+  "checkpoint": "CHR-R70",
+  "fixture_kind": "synthetic only",
+  "passed": 29,
+  "total": 29,
+  "cases": [
+    {
+      "fixture": "coherent synthetic status",
+      "classification": "CONFIG_STATUS_REPORTED_OK_ONLY",
+      "reason": "status flags and bounded process receipt match policy; not software checksum or independent readback"
+    },
+    {
+      "fixture": "ansi formatting",
+      "classification": "CONFIG_STATUS_REPORTED_OK_ONLY",
+      "reason": "status flags and bounded process receipt match policy; not software checksum or independent readback"
+    },
+    {
+      "fixture": "CR progress",
+      "classification": "CONFIG_STATUS_REPORTED_OK_ONLY",
+      "reason": "status flags and bounded process receipt match policy; not software checksum or independent readback"
+    },
+    {
+      "fixture": "wrong loader",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "loader fingerprint mismatch"
+    },
+    {
+      "fixture": "wrong candidate",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "candidate fingerprint mismatch"
+    },
+    {
+      "fixture": "multiple targets",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "target not unambiguously one GW5A-25"
+    },
+    {
+      "fixture": "wrong target",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "target not unambiguously one GW5A-25"
+    },
+    {
+      "fixture": "flash mode",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "operation scope invalid"
+    },
+    {
+      "fixture": "persistent request",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "operation scope invalid"
+    },
+    {
+      "fixture": "exit failure",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "process failure or unknown termination"
+    },
+    {
+      "fixture": "boolean exit",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "process failure or unknown termination"
+    },
+    {
+      "fixture": "timeout",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "process failure or unknown termination"
+    },
+    {
+      "fixture": "unconfirmed termination",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "process failure or unknown termination"
+    },
+    {
+      "fixture": "stderr",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "missing output or nonempty stderr"
+    },
+    {
+      "fixture": "zero exit but FAIL",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "failure/error text"
+    },
+    {
+      "fixture": "no load",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "required parse/erase/load markers missing or repeated"
+    },
+    {
+      "fixture": "no write status",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "missing or duplicate after write sram status"
+    },
+    {
+      "fixture": "duplicate status",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "missing or duplicate after program sram status"
+    },
+    {
+      "fixture": "DONE missing",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "DONE_FINAL absent"
+    },
+    {
+      "fixture": "software CRC skipped + hardware CRC indicator missing",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "hardware CRC-comparison indicator absent"
+    },
+    {
+      "fixture": "CRC error bit with DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "configuration status flags require review"
+    },
+    {
+      "fixture": "serial CRC error bit with DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "configuration status flags require review"
+    },
+    {
+      "fixture": "ECC corrected bit with DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "configuration status flags require review"
+    },
+    {
+      "fixture": "ECC uncorrectable bit with DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "configuration status flags require review"
+    },
+    {
+      "fixture": "edit-mode bit with DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "configuration status flags require review"
+    },
+    {
+      "fixture": "flash operation marker",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "persistent operation marker"
+    },
+    {
+      "fixture": "missing load DONE",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "write success marker absent"
+    },
+    {
+      "fixture": "parse marker duplicate",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "required parse/erase/load markers missing or repeated"
+    },
+    {
+      "fixture": "wrong status ordering",
+      "classification": "REJECT_OR_REVIEW",
+      "reason": "status phase order invalid"
+    }
+  ],
+  "hardware_calls": 0
+}
