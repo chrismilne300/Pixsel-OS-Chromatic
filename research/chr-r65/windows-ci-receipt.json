@@ -1,0 +1,21 @@
+{
+  "checkpoint": "CHR-R65",
+  "workflow_run": 53011274302,
+  "job": 164141445509,
+  "head_sha": "733db1f90ff1d4db130342112392fba749f4ef09",
+  "conclusion": "success",
+  "total_windows_checks": 76,
+  "tests": {
+    "r03_sector": "19/19",
+    "r02": "16/16",
+    "r01": "18/18",
+    "gowin_preflight": "10/10",
+    "r04_manifest_and_pin": "3/3",
+    "r04a_compatibility": "4/4",
+    "r04b_regression": "5/5",
+    "actual_pinned_compatibility": "1/1"
+  },
+  "actual_fork_compiler_executed": false,
+  "hardware_calls": 0,
+  "zip_sha256": "541b33cb64ae6b78f978493431d72cec7b206b832129532c560d4c16ef03bb30"
+}
