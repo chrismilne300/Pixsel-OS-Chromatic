@@ -1,0 +1,28 @@
+name: CHR-R75B Windows stock reload offline gates
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r75/r75b/**'
+      - '.github/workflows/chr-r75b-stock-reload.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - shell: powershell
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Parse and run offline tests on Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r75/r75b/Stock-Reload-R75B.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          & $p -SelfTest
