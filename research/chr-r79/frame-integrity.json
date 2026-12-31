@@ -1,0 +1,78 @@
+{
+  "checkpoint": "CHR-R79",
+  "stock": {
+    "main_frames_crc_passed": 11072,
+    "main_frame_bytes": 67,
+    "main_terminator_crc_passed": true,
+    "slot_records": 3,
+    "slot_crc_passed": 2,
+    "slot_first_crc_not_validated": true,
+    "bsram_blocks": [
+      {
+        "sequence_columns": 28,
+        "frames_crc_passed": 7168,
+        "skip_record_count": 2
+      }
+    ],
+    "bsram_frames_crc_passed": 7168,
+    "bsram_terminator_crc_passed": 1,
+    "final_sequence_matches_known_format": true,
+    "header_and_slots_sha256": "e6462c42f1daac6794e184004f13ddcc9f0a0a6cc887c30c03f4a84184cebe7e",
+    "usercode": "1337d00d"
+  },
+  "candidate": {
+    "main_frames_crc_passed": 11072,
+    "main_frame_bytes": 67,
+    "main_terminator_crc_passed": true,
+    "slot_records": 3,
+    "slot_crc_passed": 2,
+    "slot_first_crc_not_validated": true,
+    "bsram_blocks": [
+      {
+        "sequence_columns": 3,
+        "frames_crc_passed": 768,
+        "skip_record_count": 2
+      },
+      {
+        "sequence_columns": 2,
+        "frames_crc_passed": 512,
+        "skip_record_count": 7
+      },
+      {
+        "sequence_columns": 17,
+        "frames_crc_passed": 4352,
+        "skip_record_count": 13
+      }
+    ],
+    "bsram_frames_crc_passed": 5632,
+    "bsram_terminator_crc_passed": 3,
+    "final_sequence_matches_known_format": true,
+    "header_and_slots_sha256": "e6462c42f1daac6794e184004f13ddcc9f0a0a6cc887c30c03f4a84184cebe7e",
+    "usercode": "50585276"
+  },
+  "comparison": {
+    "exact_size_hash_match": true,
+    "file_bin_equivalence": true,
+    "all_header_records_identical": true,
+    "all_pre_bsram_slot_records_identical": true,
+    "final_sequence_only_usercode_differs": true,
+    "main_frames_identical": 111,
+    "main_frames_different": 10961,
+    "main_bsram_frame_crcs_total": 34944
+  },
+  "pinned_openfpgaloader_1_2_0_calculated_finalization_word": {
+    "stock": "0000daa7",
+    "candidate": "000029ab"
+  },
+  "actual_file_embedded_usercode": {
+    "stock": "1337d00d",
+    "candidate": "50585276"
+  },
+  "vendor_comment_checksum": {
+    "stock": "7836",
+    "candidate": "435a"
+  },
+  "limitation": "First auxiliary slot CRC seed not independently recovered; exact stock equality. Calculated loader word is source-level reproduction, not hardware readback; actual impact not demonstrated.",
+  "device_calls": 0,
+  "hardware_authorized": false
+}

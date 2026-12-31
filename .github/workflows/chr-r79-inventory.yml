@@ -1,0 +1,25 @@
+name: CHR-R79 disconnected inventory self-test
+on:
+  push:
+    branches: ['dev/chr-r32']
+    paths:
+      - 'research/chr-r79/**'
+      - '.github/workflows/chr-r79-inventory.yml'
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Parse and test inventory without running executables or device operations
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = 'research/chr-r79/inventory/Collect-Programmer-Inventory.ps1'
+          $tokens = $null
+          $errors = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile($p,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -ne 0) { $errors | Out-String | Write-Error; exit 1 }
+          & $p -SelfTest
