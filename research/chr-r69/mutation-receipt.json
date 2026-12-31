@@ -1,0 +1,8 @@
+{
+  "power_enable_high": "REJECTED",
+  "control_enable_high": "REJECTED",
+  "address_pad_wrong_oen": "REJECTED",
+  "cart_state_initial_one": "REJECTED",
+  "rx_pop_bypass": "REJECTED",
+  "ping_response_corrupt": "REJECTED"
+}

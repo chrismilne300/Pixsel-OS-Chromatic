@@ -1,0 +1,25 @@
+# CHR-R69 — R67A visible synthesized netlist audit
+
+31 December 2026. Owner uploaded R06A `evt1_x2.vg` and `evt1_x2_syn.rpt.html`. Header, run and times match the prior R68 routed reports and exact R68 stdout hash. The synthesis report independently reports 14,331 logic, 7,692 FF, 46 BSRAM, 125 ports; the R68 routed report had 14,399 logic, 7,692 FF, 46 BSRAM. All 113 ordinary IBUF/OBUF/TBUF/IOBUF primitive counts at top match synthesis report (two additional special I/O buffers in report). This proves upload consistency, not signed provenance or equivalence to the separately generated .fs/.bin. Do not publish raw netlist, synthesis reports or Windows paths.
+
+## Digital findings
+- 33 individually enumerated cartridge output/bidirectional pad bits, plus CART_DET input. CART_PWR_EN and CART_CTRL_OE each use OBUF directly fed by GND. 16 address + 8 data + audio + reset pads are 25 TBUF + 1 IOBUF, each with data input GND and shared OEN. The five remaining clock/strobe/direction pads are OBUF driven from the same OEN net. FPGA outputs cannot transmit a programmable data pattern through these paths.
+- The OEN/strobe net is the output of LUT2 OR(legacy, state[2]). The state bit initializes 0, has CE=self and asynchronous clear; 0 is inductive in the modeled binary semantics. Hence pad behaviour is controlled by sampled board strap only. New board OFF: FPGA pads drive low. Legacy after strap latch: tri-state pads released, five control/direction outputs high. **Not all pads are high-Z and neither physical wiring nor power-rail behavior is established.** Gowin [UG304-1.3.8E](https://cdn.gowinsemi.com.cn/UG304E.pdf), sections 3.6.3/3.6.4, documents TBUF/IOBUF active-low output-enable.
+- Stable high (legacy) strap gives legacy FF trace 0,0,0,1,1,1,1 (initial plus six hClk edges after cartridge reset release). A real legacy board may therefore see low FPGA pad drive before the strap is latched. Additional reset synchronization and configuration behavior must be qualified; do not infer external electrical isolation from logical OE alone.
+- Native core's optimized module boundary has no cartridge data/control port or POWER_GOOD. CART_RST pad input has no subsequent sink in top; native CART_DET remains connected. Identity endpoint has no cart interface; all five CARTIO data/valid/flush nets connect only endpoint and USB module. Retained USB UVC/UAC/UART and board peripherals are not validated by this audit.
+
+## Actual gate-model execution
+Two-state zero-delay model extracts primitive instance pin maps and truth-table INIT values directly from uploaded netlist, not the source RTL. 110 visible cartridge module primitives; 140 endpoint primitives. 4,096 distinct six-edge strap/reset histories (24,576 edges), comparison against original strap-latch semantics and state-bit invariant; 65,536 opcode/argument pairs, 270 response pairs, 256 flush pairs, 65,010 silent pairs. One-cycle stall, coherent stream reset, receive permit and six timeout-boundary values checked. Exhaustive combinational pop cone: 33,554,432 combinations of 13 RX count bits, 11 TX free high bits, 1 permit. Pop = nonzero RX count AND TX free >= 4 AND permit. No claim about actual FIFO count generation or encrypted PHY operation. Six negative mutations independently rejected; see mutation-receipt.json.
+
+Important limitation: the synthesized parser uses both visible capture_reset and n19_7 from opaque USB PHY. Forcibly asserting reset while also forcing permit high and presenting a valid argument (an inconsistent hypothesized input, not an observed device state) clears waiting_arg but yields 270 response and 256 flush pairs. The coherent modeled reset/permit combo (reset=1, permit=0) suppresses all outputs. Need establish reset/permit coherence and safe reset behavior across the opaque boundary. This is not evidence of an actual reset glitch and cannot create cartridge access in this netlist.
+
+## Reproduction
+With original uploaded file names retained and Python 3:
+```
+python research/chr-r69/audit_synth_netlist.py evt1_x2.vg evt1_x2_syn.rpt.html 'gowin.stdout(4).log'
+python research/chr-r69/test_audit_negative.py evt1_x2.vg evt1_x2_syn.rpt.html 'gowin.stdout(4).log'
+```
+The negative test writes only disposable mutation files in a temporary directory and checks rejection. Neither command accesses a hardware device or a bitstream. Model omits timing, analog behavior, configuration startup/GSR, opaque cells, routed netlist and full USB bus. Vendor simulation/physical behavior not claimed.
+
+## Gate / next
+R68 reported STA PASS and R69 visible synthesized isolation PASS. Remain blocked: six clock relationships, opaque USB reset/permit coherence and retained subsystem CDC, startup/electrical safety for the actual board revision, independent Chromatic stock recovery, actual routed-bitstream verification. No load, no new build, no programming. USB03–08 remain locked. Kaico recovery/interface and physical sector reads are separate later gates (R35/R38/R63). Next CHR-R70 should inspect actual reset/clock-domain boundaries and the independent recovery path before requesting any new owner action. Zero physical SD reads.

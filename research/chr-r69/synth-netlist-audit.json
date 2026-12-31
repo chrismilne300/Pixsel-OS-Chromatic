@@ -1,0 +1,266 @@
+{
+  "checkpoint": "CHR-R69",
+  "hashes": {
+    "netlist": "221b90f43b022825dbc2876df54b7c3a4fde2818216938b4936aee2f49f4bbea",
+    "synthesis_report": "2ab2a5a732791b0f87466d73987d72032e2240da343451e6bd3331773c2767fa",
+    "stdout": "b83c0aa6e3bd1517454621d5a404c45d0c9c96695549230cffd83f59a4d0a08a"
+  },
+  "provenance": "Matching R06A run, timestamps, tool and target in owner uploads; not signed or bitstream-equivalence evidence",
+  "modules": 101,
+  "synthesis_resources": {
+    "logic": 14331,
+    "registers": 7692,
+    "bsram": 46,
+    "io_ports": 125,
+    "top_level_primitive_counts": {
+      "IBUF": 26,
+      "OBUF": 45,
+      "TBUF": 27,
+      "IOBUF": 15
+    }
+  },
+  "cartridge_pad_audit": {
+    "CART_PWR_EN": {
+      "primitive": "OBUF",
+      "instance": "CART_PWR_EN_obuf",
+      "input": "GND",
+      "oen": null
+    },
+    "CART_CTRL_OE": {
+      "primitive": "OBUF",
+      "instance": "CART_CTRL_OE_obuf",
+      "input": "GND",
+      "oen": null
+    },
+    "CART_CLK": {
+      "primitive": "OBUF",
+      "instance": "CART_CLK_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_CS": {
+      "primitive": "OBUF",
+      "instance": "CART_CS_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_RD": {
+      "primitive": "OBUF",
+      "instance": "CART_RD_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_WR": {
+      "primitive": "OBUF",
+      "instance": "CART_WR_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_DATA_DIR_E": {
+      "primitive": "OBUF",
+      "instance": "CART_DATA_DIR_E_obuf",
+      "input": "CART_CLK_d",
+      "oen": null
+    },
+    "CART_A[0]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[1]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s1",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[2]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s2",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[3]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s3",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[4]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s4",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[5]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s5",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[6]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s6",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[7]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s7",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[8]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s8",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[9]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s9",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[10]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s10",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[11]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s11",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[12]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s12",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[13]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s13",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[14]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s14",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_A[15]": {
+      "primitive": "TBUF",
+      "instance": "CART_A_15_s15",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[0]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[1]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s1",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[2]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s2",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[3]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s3",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[4]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s4",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[5]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s5",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[6]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s6",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_D[7]": {
+      "primitive": "TBUF",
+      "instance": "CART_D_7_s7",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_RST": {
+      "primitive": "IOBUF",
+      "instance": "CART_RST_iobuf",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    },
+    "CART_AUDIN": {
+      "primitive": "TBUF",
+      "instance": "CART_AUDIN_s0",
+      "input": "GND",
+      "oen": "CART_CLK_d"
+    }
+  },
+  "power_enable": "constant GND",
+  "control_oe": "constant GND",
+  "pad_mode_logic": "CART_CLK_d = legacy OR state[2]; state[2] initialized 0, CE=state[2], async clear; therefore zero inductive in binary model",
+  "new_board_post_configuration": "CART_CLK/CS/RD/WR/DIR low; all 26 bidir FPGA pads driven low; external electrical path not qualified",
+  "legacy_board_after_strap_latch": "CART_CLK/CS/RD/WR/DIR high; all 26 bidir pads released (OEN=1; Gowin UG304-1.3.8E sections 3.6.3 and 3.6.4)",
+  "legacy_stable_strap_latch_trace": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "primitive_reference": "https://cdn.gowinsemi.com.cn/UG304E.pdf (sections 3.6.3 and 3.6.4, 1.3.8E)",
+  "legacy_startup_note": "legacy initializes to 0, so bidirectional outputs may be driven low until synchronized strap sampled; electrical review remains open",
+  "native_core": "No synthesized cartridge data/control port on emu_system_top; CART_RST input dead; CART_DET retained for native detection",
+  "endpoint": "All CARTIO data/valid/flush nets link only endpoint and USB module; clock/PHY permit shared by retained board logic; no cartridge pin interface",
+  "logic_tests": {
+    "cart_interface_primitive_count": 110,
+    "strap_reset_sequences": 4096,
+    "strap_reset_edges": 24576,
+    "endpoint_primitive_count": 140,
+    "opcode_arg_pairs": 65536,
+    "expected_reply_pairs": 270,
+    "expected_flush_pairs": 256,
+    "timeout_boundary_values": 6,
+    "visible_usb_pop_truth_table_cases": 33554432,
+    "reset_and_coherent_permit_test": "PASS",
+    "inconsistent_reset_permit_response_pairs": 270,
+    "inconsistent_reset_permit_flush_pairs": 256
+  },
+  "qualification": {
+    "visible_post_synthesis_structure": "PASS",
+    "modeled_visible_endpoint_function": "PASS",
+    "board_electrical_and_startup": "OPEN",
+    "encrypted_USB_PHY_permit_and_reset": "OPEN",
+    "CDC": "OPEN",
+    "independent_recovery": "OPEN",
+    "routed_bitstream_equivalence": "NOT_ESTABLISHED",
+    "hardware_deployment": "BLOCKED",
+    "device_calls": 0,
+    "sd_card_access": "NOT_DEMONSTRATED"
+  }
+}
