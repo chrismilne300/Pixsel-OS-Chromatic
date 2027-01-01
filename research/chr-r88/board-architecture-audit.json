@@ -1,0 +1,241 @@
+{
+  "checkpoint": "CHR-R88",
+  "date": "2027-01-01",
+  "scope": "offline exact pinned public source comparison; no hardware action or programming qualification",
+  "sources": [
+    {
+      "repo": "ModRetro/oss-chromatic-console-fpga",
+      "ref": "a01aa375147943cbcd4a41f41585220d55e0c28a",
+      "path": "esp32t/src/board/evt1_x2/evt1_x2.cst",
+      "blob_sha": "5c1cf065cfa0b4c3a72de0050db7cfdbc7e2cc6c"
+    },
+    {
+      "repo": "ModRetro/oss-chromatic-console-fpga",
+      "ref": "a01aa375147943cbcd4a41f41585220d55e0c28a",
+      "path": "esp32t/src/top.v",
+      "blob_sha": "fa60189ec47c85caad67815f07bdb326cfab59cf"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "doc/MIGRATION.md",
+      "blob_sha": "052230b7eff4f546aee2aca475074b1093b97510"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "doc/GAME_LIBRARY.md",
+      "blob_sha": "6531040851e625c80eaaecad47983503ab8ea9f1"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "mcu/main/sd_card.c",
+      "blob_sha": "84e186e47b2ac1de46e0e840d7aecd028cbe305a"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "mcu/main/virtual_cart.c",
+      "blob_sha": "a1db25eb55961af51cf7c67b621e39a3d1df9fb3"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "fpga/esp32t/src/rtl/BSP/cart_bus_owner_mux.sv",
+      "blob_sha": "fc0d153035e2dca37b8001e05db4a3c71f35158c"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "chromatix/gateware/memory.py",
+      "blob_sha": "2754b5173b505c915363c739d5af65d15c23eca8"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "chromatix/gateware/vcart.py",
+      "blob_sha": "853b4ac9ef53a0fc43584d7ca4614ead9280cd20"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "chromatix.py",
+      "blob_sha": "4f3e24e69cf6b6b8969e67dcd57e4cf90db02b79"
+    },
+    {
+      "repo": "enjoy-digital/chromatix",
+      "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+      "path": "test/test_vcart.py",
+      "blob_sha": "fe9d55634e126714adf25d8f792151b307607e9c"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "fpga/esp32t/src/board/evt1_x2/evt1_x2.cst",
+      "blob_sha": "d408258f53446db8fb5751676da9d2c63bfa6d98"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "fpga/esp32t/src/top.v",
+      "blob_sha": "d6d3b3fd09d34dd39331c0cc1b26ad967ad00d95"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "fpga/esp32t/src/rtl/EMU/virtual_cart_cache.sv",
+      "blob_sha": "2ec2ffb14d88e499bc7347c6e93cce12e65a5fde"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "mcu/main/cart_bulk.h",
+      "blob_sha": "9455564a34f50152ebba7b4ce4230f7eaef4f385"
+    },
+    {
+      "repo": "cursedtoast2/ChroMagic",
+      "ref": "e611a1ef36eb9aa93f706d836f5b0e46129d7137",
+      "path": "NOTICE",
+      "blob_sha": "1ba6dcb1e338e12c937748ab6f231abc79371bd8"
+    }
+  ],
+  "additional_source": {
+    "repo": "enjoy-digital/chromatix",
+    "ref": "81ce56529a7ccd0cad45789e1e4d62238b063f0f",
+    "path": "chromatix_platform.py",
+    "sha": "9a61ab7588ace9a52e23792b45c248757a1a3726"
+  },
+  "pin_comparison": {
+    "stock_locations": 125,
+    "magic_locations": 129,
+    "common_count": 117,
+    "common_identical": 117,
+    "missing": [
+      "CART_PWR_EN",
+      "LINK_CLK_DIR_LV",
+      "LINK_SD_DIR_LV",
+      "VERSION_DET",
+      "CART_CTRL_OE",
+      "VERSION_DET2",
+      "DISPLAY_ID",
+      "CHG_EN_FPGA"
+    ],
+    "added": [
+      "HDMI_CLK_N",
+      "HDMI_CLK_P",
+      "HDMI_D_N[1]",
+      "HDMI_D_P[1]",
+      "HDMI_D_N[0]",
+      "HDMI_D_N[2]",
+      "HDMI_D_P[0]",
+      "HDMI_D_P[2]",
+      "HDMI_SBU1_HPD",
+      "VBUS_DET",
+      "HDMI_SBU2_CEC",
+      "USBC_FLIP"
+    ],
+    "relocated": [],
+    "markers": [
+      {
+        "signal": "CART_PWR_EN",
+        "stock_location": "M12",
+        "stock_explicit_io_attributes": [],
+        "ChroMagic_declared_loc": false,
+        "ChroMagic_top_reference": false,
+        "ChroMagic_location_used": false
+      },
+      {
+        "signal": "CART_CTRL_OE",
+        "stock_location": "C11",
+        "stock_explicit_io_attributes": [],
+        "ChroMagic_declared_loc": false,
+        "ChroMagic_top_reference": false,
+        "ChroMagic_location_used": false
+      },
+      {
+        "signal": "VERSION_DET",
+        "stock_location": "M8",
+        "stock_explicit_io_attributes": [
+          "IO_PORT \"VERSION_DET\" IO_TYPE=LVCMOS33 PULL_MODE=UP PULL_STRENGTH=WEAK; "
+        ],
+        "ChroMagic_declared_loc": false,
+        "ChroMagic_top_reference": false,
+        "ChroMagic_location_used": false
+      },
+      {
+        "signal": "VERSION_DET2",
+        "stock_location": "K6",
+        "stock_explicit_io_attributes": [
+          "IO_PORT \"VERSION_DET2\" IO_TYPE=LVCMOS18 PULL_MODE=UP PULL_STRENGTH=WEAK; "
+        ],
+        "ChroMagic_declared_loc": false,
+        "ChroMagic_top_reference": false,
+        "ChroMagic_location_used": false
+      }
+    ]
+  },
+  "chromatix_stock_missing_sites": [
+    {
+      "signal": "CART_PWR_EN",
+      "stock_location": "M12",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "LINK_CLK_DIR_LV",
+      "stock_location": "N6",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "LINK_SD_DIR_LV",
+      "stock_location": "L8",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "VERSION_DET",
+      "stock_location": "M8",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "CART_CTRL_OE",
+      "stock_location": "C11",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "VERSION_DET2",
+      "stock_location": "K6",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "DISPLAY_ID",
+      "stock_location": "J11",
+      "chromatix_location_text": false
+    },
+    {
+      "signal": "CHG_EN_FPGA",
+      "stock_location": "K11",
+      "chromatix_location_text": false
+    }
+  ],
+  "virtual_cart": {
+    "ChroMagic": {
+      "native_sd": true,
+      "requires_custom_mcu_and_fpga": true,
+      "rom_MAX_MiB": 4,
+      "save_MAX_KiB": 128
+    },
+    "ChromatiX": {
+      "native_sd_playback_in_pinned_main": false,
+      "virtual_cart_via_optional_host_debug": true,
+      "rom_MAX_MiB": 3.5,
+      "save_MAX_KiB": 128,
+      "debug_path_replaces_stock_mcu_CDC": true
+    }
+  },
+  "qualification": {
+    "source_comparison": true,
+    "hardware_equivalence": false,
+    "programming_authorized": false,
+    "device_operations": 0
+  }
+}
