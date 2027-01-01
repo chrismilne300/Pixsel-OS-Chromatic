@@ -1,0 +1,16 @@
+test_collector_complete_and_excludes_binary (test_r97.TestR97.test_collector_complete_and_excludes_binary) ... ok
+test_control_route_only (test_r97.TestR97.test_control_route_only) ... ok
+test_failed_batch_collects_partial (test_r97.TestR97.test_failed_batch_collects_partial) ... ok
+test_live_batch_refused (test_r97.TestR97.test_live_batch_refused) ... ok
+test_memory_declarations_only (test_r97.TestR97.test_memory_declarations_only) ... ok
+test_synth_anchor (test_r97.TestR97.test_synth_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK
+baseline exact source blob and transformation PASS
+control exact source blob and transformation PASS
+tmem exact source blob and transformation PASS
+line exact source blob and transformation PASS
+crc exact source blob and transformation PASS
