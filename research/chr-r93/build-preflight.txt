@@ -1,0 +1,15 @@
+CHR-R93 2027-01-01 — observed build environment
+Pinned Pixsel parent: 591a38891ed9c4aed72ecbcbb400669a285c04af
+Pinned Shiny Relay: f38b41dc689741e7a51eb4917077999e754c0600
+gw_sh absent
+idf.py absent
+rgbasm absent
+iverilog absent
+yosys absent
+/usr/bin/cc
+Python 3.12.16
+0ae24d078d8809f9e4ba68c3e0ca458f3b9d9a6cac1138680a6010fb3fa59da7  upstream/tools/everdrive_bridge.py
+839edd3a7ed9d3b417e7c1decf31af07b9a278492f026ec72ffddcc8463332d5  upstream/tools/everdrive_fat.py
+8bdb2c8ef5328663004a0299220f0118b7771ad31d073e80a9e0dccb3f6a1363  upstream/tools/test_everdrive.py
+Direct Git checkout unavailable: TLS certificate validation failure (not bypassed). GitHub connector used to retrieve pinned source.
+Build result: BLOCKED before synthesis/firmware compilation. No firmware binary or hardware package. No hardware operation.
