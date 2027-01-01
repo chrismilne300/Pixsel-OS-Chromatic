@@ -1,0 +1,6 @@
+PASS: exact source and three operation RHS changes; all other source unchanged
+PASS: symbolic state selector identity for all 32 values
+PASS: 1065 arithmetic pairs vs independent zlib
+PASS: 10000 deterministic arithmetic update sequences, independent ring CRC
+Candidate SHA256: 90a9acf7963fa8f6ae023a3d99084e7e076cf34cd00acffa15c69e3e665a011e
+PASS: altered input refused
