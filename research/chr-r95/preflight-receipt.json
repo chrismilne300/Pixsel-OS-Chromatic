@@ -1,0 +1,15 @@
+{
+  "checkpoint": "CHR-R95",
+  "stage": "fpga",
+  "created_utc": "2027-01-01T14:48:08.224736+00:00",
+  "source_commit": "f38b41dc689741e7a51eb4917077999e754c0600",
+  "status": "BLOCKED",
+  "compilation_attempted": false,
+  "device_calls": 0,
+  "firmware_loaded": false,
+  "hardware_qualified": false,
+  "timing_reviewed": false,
+  "pin_map_reviewed": false,
+  "recovery_qualified": false,
+  "error": "Gowin 1.9.12.04 Standard executable not found at C:\\Gowin\\Gowin_V1.9.12.04_x64\\IDE\\bin\\gw_sh.exe"
+}

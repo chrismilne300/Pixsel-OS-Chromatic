@@ -1,0 +1,16 @@
+test_actual_overlay_matches_native_test_hashes (test_build_r95.BuildTests.test_actual_overlay_matches_native_test_hashes) ... ok
+test_commands_are_build_only (test_build_r95.BuildTests.test_commands_are_build_only) ... ok
+test_fpga_output_requires_reports (test_build_r95.BuildTests.test_fpga_output_requires_reports) ... ok
+test_git_blob (test_build_r95.BuildTests.test_git_blob) ... ok
+test_gowin_exact_fingerprint (test_build_r95.BuildTests.test_gowin_exact_fingerprint) ... ok
+test_inputs_changed_fail_before_build (test_build_r95.BuildTests.test_inputs_changed_fail_before_build) ... ok
+test_manifest (test_build_r95.BuildTests.test_manifest) ... ok
+test_missing_mcu_output (test_build_r95.BuildTests.test_missing_mcu_output) ... ok
+test_source_mismatch_refused (test_build_r95.BuildTests.test_source_mismatch_refused) ... ok
+test_source_verified_mock_sequence (test_build_r95.BuildTests.test_source_verified_mock_sequence) ... ok
+test_usb_only_configuration (test_build_r95.BuildTests.test_usb_only_configuration) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.037s
+
+OK
