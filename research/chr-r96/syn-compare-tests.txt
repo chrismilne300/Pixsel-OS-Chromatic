@@ -1,0 +1,11 @@
+test_bad_counts (test_syn_compare.Tests.test_bad_counts) ... ok
+test_bad_xml (test_syn_compare.Tests.test_bad_xml) ... ok
+test_compare (test_syn_compare.Tests.test_compare) ... ok
+test_counts (test_syn_compare.Tests.test_counts) ... ok
+test_owner (test_syn_compare.Tests.test_owner) ... ok
+test_zip (test_syn_compare.Tests.test_zip) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
