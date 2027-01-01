@@ -1,0 +1,7 @@
+# CHR-R96A owner result — 2027-01-01
+
+BLOCKED: Gowin V1.9.12.04, same verified executable and Shiny Relay source as R95; exact process JSON SHA256 before/after unchanged, effective place_option 1, route 1, replicate_resources 1. No RTL changes, device calls, firmware load, timing/pin/recovery qualification. Evidence ZIP: 20 entries, 19 indexed original files SHA-256/size match, archive CRC clean, no expected collector files missing. Raw owner paths/logs remain private.
+
+PnR failed PR0004 with 2070 unrouted nets (R95 2233, reduction 163 / 7.30%). PnR elapsed 37m02s: placement 2m39s, routing 34m22s; full run about 40m44s. R95 PnR elapsed 34m45s. Logic 21968/23040 (+1), CLS 11297/11520 (-15), BSRAM 55/56 (unchanged), register 12030/23595 and DSP 11.5/28 unchanged. Clock relationship warnings remain 8. No qualified output.
+
+Ran syn_compare.py against both owner's ZIPs: all 111 hierarchy paths matched exactly on direct and total LUT, ALU, register and BSRAM counts. Synthesis unchanged on those measured metrics, so the placement change did not free synthesis resources. Not a proof of equivalent netlists. R96B (isolated replication-off) remains an unrun option; prefer next synthesis-only baseline/candidate measurement rather than repeated long placement experiments. CRC candidate remains research-only until HDL verification and synthesis comparison; preserve features and all hardware/recovery gates.
