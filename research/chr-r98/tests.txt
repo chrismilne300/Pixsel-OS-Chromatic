@@ -1,0 +1,14 @@
+test_failed_compilation_evidence (test_r98.TestR98.test_failed_compilation_evidence) ... ok
+test_live_build_refused (test_r98.TestR98.test_live_build_refused) ... ok
+test_log_gate (test_r98.TestR98.test_log_gate) ... ok
+test_preflight_failure_receipt (test_r98.TestR98.test_preflight_failure_receipt) ... R98 BUILD ONLY — keep Chromatic disconnected. Session: <temporary fixture>/CHR-R98-fpga-fixture
+STOP: Git for Windows required
+Finished. Do not flash. Run Collect-R98-Evidence.cmd.
+ok
+test_route_only (test_r98.TestR98.test_route_only) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK
+Exact original configuration blob and route-only edit PASS
