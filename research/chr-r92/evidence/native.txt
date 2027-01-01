@@ -1,0 +1,26 @@
+Verified 33 Shiny Relay files from f38b41dc689741e7a51eb4917077999e754c0600
+upstream ok [131072 + 0] OK reads=768 writes=264 exits=1 pending=0
+upstream torn [131072 + 0] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+upstream backup-diff [131072 + 0] X7 SAVE BACKUP FAILED reads=257 writes=0 exits=1 pending=0
+upstream hash-diff [131072 + 0] RECEIVED FILE HASH DIFFERS reads=512 writes=0 exits=1 pending=0
+upstream readback-diff [131072 + 0] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+upstream exit-lost [131072 + 0] X7 EXIT UNCONFIRMED reads=768 writes=264 exits=1 pending=1
+upstream log-corrupt [131072 + 0] X7 RECOVERY REQUIRED reads=0 writes=0 exits=0 pending=1
+upstream-pair ok [32768 + 32768] OK reads=768 writes=135 exits=1 pending=0
+pixsel ok [32768 + 32768] OK reads=768 writes=135 exits=1 pending=0
+pixsel torn [32768 + 32768] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+pixsel backup-diff [32768 + 32768] X7 SAVE BACKUP FAILED reads=257 writes=0 exits=1 pending=0
+pixsel hash-diff [32768 + 32768] RECEIVED FILE HASH DIFFERS reads=512 writes=0 exits=1 pending=0
+pixsel readback-diff [32768 + 32768] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+pixsel exit-lost [32768 + 32768] X7 EXIT UNCONFIRMED reads=768 writes=135 exits=1 pending=1
+pixsel log-corrupt [32768 + 32768] X7 RECOVERY REQUIRED reads=0 writes=0 exits=0 pending=1
+pixsel reject-header [32768 + 32768] INVALID ROM HEADER reads=0 writes=0 exits=0 pending=0
+pixsel reject-mapper [32768 + 32768] CHECK MAPPER AND SAVE reads=0 writes=0 exits=0 pending=0
+pixsel reject-save-size [32768 + 32768] CHECK MAPPER AND SAVE reads=0 writes=0 exits=0 pending=0
+pixsel reject-extension [32768 + 32768] CHECK X7 GAME NAME reads=0 writes=0 exits=0 pending=0
+pixsel ok [2097152 + 32768] OK reads=768 writes=4231 exits=1 pending=0
+PASS. Simulated FAT32 only. No physical X7, SD or Chromatic tested.

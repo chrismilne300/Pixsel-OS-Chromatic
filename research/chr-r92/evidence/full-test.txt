@@ -1,0 +1,6 @@
+test_upstream_journal_apply_readback_download (test_shiny.TransferTests.test_upstream_journal_apply_readback_download) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.158s
+
+OK

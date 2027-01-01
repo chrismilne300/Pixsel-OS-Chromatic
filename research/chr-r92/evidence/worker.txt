@@ -1,0 +1,10 @@
+download ok [1048576 + 32768] OK reads=768 writes=2151 exits=1 pending=0
+download torn [1048576 + 32768] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+download backup-diff [1048576 + 32768] X7 SAVE BACKUP FAILED reads=257 writes=0 exits=1 pending=0
+download hash-diff [1048576 + 32768] RECEIVED FILE HASH DIFFERS reads=512 writes=0 exits=1 pending=0
+download readback-diff [1048576 + 32768] x7: stopped; durable SRAM/sector journal retained; no reset or replay
+X7 WRITE STOPPED reads=512 writes=1 exits=0 pending=1
+download exit-lost [1048576 + 32768] X7 EXIT UNCONFIRMED reads=768 writes=2151 exits=1 pending=1
+download log-corrupt [1048576 + 32768] X7 RECOVERY REQUIRED reads=0 writes=0 exits=0 pending=1
+PASS. Generated X7 worker and actual controller. Simulated input, RTOS and card.

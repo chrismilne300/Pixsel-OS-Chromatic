@@ -1,0 +1,59 @@
+PIXSEL OS    /    CARTRIDGE MANAGER R92    /    EVERDRIVE GB X7
+Windows preview     1 January 2027
+
+FIRST RUN
+  1. Extract the entire ZIP into its own folder. Keep the Chromatic unplugged.
+  2. Open Start-Pixsel-X7.cmd. It needs Python 3.10 or newer. The card-reader
+     features use only the standard Python installation. No admin rights needed.
+  3. Choose 1. This tests a generated game and save in a temporary folder.
+     The expected last result is PASS. It does not test your hardware.
+
+TRANSFER A GAME AND SAVE
+  Use a spare or backed-up X7 microSD. Let the X7 finish saving in its menu,
+  switch the handheld off, then remove the card. Use a PC card reader.
+  Keep the original ROM, save and clock files on your PC.
+
+  For an original cartridge you can use GB Operator / Playback / Data.
+  Use Backup Game and Backup Save. Keep both files in the same PC folder
+  with matching base names, e.g. Adventure.gbc and Adventure.sav.
+  Only use the normal in-game save. An emulator save state is different.
+
+  2   Copy to X7
+      Pick the game. Confirm the matching .sav or .srm. Press Enter for a
+      fresh name with a short content ID. Choose the card root, e.g. E:\,
+      containing GBCSYS\SAVE. Check the names and drive before typing COPY.
+      A blank or uninitialised card is refused. No existing files are replaced.
+
+  3   Back up from X7
+      Choose the root, then a game on the card. Reads game, matching .srm
+      and any .rtc into a new PC folder. The cartridge may hold a newer save
+      in memory, so finish saving in the X7 menu before removing your card.
+
+  4   Verify
+      Eject the card safely and reinsert it before playing. Select the card
+      root, then verified.json from the Copy folder on the PC. This compares
+      both files with their original hashes. Playing can change the save.
+
+  Backups and receipts open in Explorer and stay under
+  %LOCALAPPDATA%\PixselStudios\CartridgeManager
+  Keep all originals until the new copy actually resumes your game.
+
+LIMITS
+  This is experimental software tested with generated files and simulated
+  drives on Linux. Real Windows and X7 hardware still need validation. A
+  folder named GBCSYS does not prove which cartridge a card belongs to.
+  Save imports must be raw and exactly match the header's RAM capacity.
+  A matching name and length cannot prove that the save is for that game.
+  Clock data is archived separately and is never converted or sent to X7.
+  Do not use a Kaico card or a card containing your only copy of a save.
+
+  A stopped copy can leave .part files or a new unpaired .srm. Keep the PC
+  plan.json and all source files. Do not play a partial copy. Inspect the
+  card before another attempt. These operations cannot make FAT32 immune
+  to disconnection or power loss.
+
+  5 is an optional developer path for ChroMagician protocol 2 on compatible
+  custom firmware with pyserial 3.5. It is for original cartridges only.
+  Skip it on stock Chromatic firmware. Direct Shiny Relay USB is a different
+  development path with a specific test-save requirement. This package never
+  installs firmware. No additional hardware or cable is needed for option 1.

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.gb
+*.gbc
+*.srm
+*.sav
+*.rtc
+*.part
+*.img
+*.bin
+*.fs
+Copy-*/
+Original-*/
+Backup-*/
+Shiny-*/

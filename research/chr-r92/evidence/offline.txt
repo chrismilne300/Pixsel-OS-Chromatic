@@ -1,0 +1,9 @@
+Copying and verifying Demo 20661694da.gbc
+Copying and verifying Demo 20661694da.srm
+Matched  Demo 20661694da.gbc
+Matched  Demo 20661694da.srm
+All files match this PC receipt.
+Backing up Demo 20661694da.gbc
+Backing up Demo 20661694da.srm
+PASS  |  2 MiB ROM and 32 KiB save round trip. Duplicate refused.
+Temporary files only. No physical cartridge, console or SD card accessed.
