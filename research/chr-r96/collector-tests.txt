@@ -1,0 +1,12 @@
+test_allowed_paths_checksums_and_exclusions (test_collect_r96_evidence.EvidenceCollectorTests.test_allowed_paths_checksums_and_exclusions) ... ok
+test_collection_retries_create_distinct_archives (test_collect_r96_evidence.EvidenceCollectorTests.test_collection_retries_create_distinct_archives) ... ok
+test_empty_refused (test_collect_r96_evidence.EvidenceCollectorTests.test_empty_refused) ... ok
+test_missing_early_build_evidence (test_collect_r96_evidence.EvidenceCollectorTests.test_missing_early_build_evidence) ... ok
+test_newest_and_explicit_selection (test_collect_r96_evidence.EvidenceCollectorTests.test_newest_and_explicit_selection) ... ok
+test_reparse_or_symlink_file_refused (test_collect_r96_evidence.EvidenceCollectorTests.test_reparse_or_symlink_file_refused) ... ok
+test_symlink_directory_refused (test_collect_r96_evidence.EvidenceCollectorTests.test_symlink_directory_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK

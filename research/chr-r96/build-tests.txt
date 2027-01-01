@@ -1,0 +1,26 @@
+test_a_identical (test_build_r96.Tests.test_a_identical) ... ok
+test_actual_owner_log (test_build_r96.Tests.test_actual_owner_log) ... ok
+test_b_one_boolean (test_build_r96.Tests.test_b_one_boolean) ... ok
+test_duplicate_boolean (test_build_r96.Tests.test_duplicate_boolean) ... ok
+test_exact_config (test_build_r96.Tests.test_exact_config) ... ok
+test_log_duplicate_override (test_build_r96.Tests.test_log_duplicate_override) ... ok
+test_log_valid (test_build_r96.Tests.test_log_valid) ... ok
+test_log_wrong (test_build_r96.Tests.test_log_wrong) ... ok
+test_pinned_config_required (test_build_r96.Tests.test_pinned_config_required) ... ok
+test_pinned_tcl_mock (test_build_r96.Tests.test_pinned_tcl_mock) ... ok
+test_preflight_failure (test_build_r96.Tests.test_preflight_failure) ... PIXSEL OS CHROMATIC R96 — BUILD ONLY. Keep Chromatic disconnected.
+Session: <temporary-test-session> 
+Experiment: Placement algorithm 1 only
+
+STOP: test missing compiler
+
+Report: <temporary-test-session>/R96-build-report.json 
+Do not load generated files. Run Collect-R96-Evidence.cmd.
+ok
+test_unrouted_rejected (test_build_r96.Tests.test_unrouted_rejected) ... ok
+test_wrong_config (test_build_r96.Tests.test_wrong_config) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.063s
+
+OK
