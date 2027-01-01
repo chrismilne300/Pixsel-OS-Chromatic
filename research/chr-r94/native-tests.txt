@@ -1,0 +1,6 @@
+Verified 34 pinned source inputs
+EverDrive image selection, busy-session and mode validation passed.
+EverDrive image selection, busy-session and mode validation passed.
+PASS: native mode-3 refusal before allocation/cycle; read-only mode and proxy preserved.
+PASS: six X7 worker calls refused before external I/O; destination disabled.
+PASS: source overlay; host native tests only; no firmware image.
